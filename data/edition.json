@@ -1,7 +1,7 @@
 {
  "editionDate": "2026-12-03",
  "issue": 29,
- "filedAt": "2026-12-03T01:02:01.241Z",
+ "filedAt": "2026-12-03T01:07:46.375Z",
  "papers": [
   {
    "id": "mint",
@@ -12,7 +12,7 @@
   },
   {
    "id": "indian-express",
-   "stories": 106,
+   "stories": 108,
    "feedsRead": 28,
    "feedsTotal": 28,
    "failed": []
@@ -26,7 +26,7 @@
   },
   {
    "id": "the-hindu",
-   "stories": 152,
+   "stories": 153,
    "feedsRead": 10,
    "feedsTotal": 10,
    "failed": []
@@ -40,7 +40,7 @@
   },
   {
    "id": "hindustan-times",
-   "stories": 116,
+   "stories": 113,
    "feedsRead": 8,
    "feedsTotal": 8,
    "failed": []
@@ -54,21 +54,21 @@
   },
   {
    "id": "financial-express",
-   "stories": 91,
+   "stories": 89,
    "feedsRead": 16,
    "feedsTotal": 16,
    "failed": []
   },
   {
    "id": "businessline",
-   "stories": 91,
+   "stories": 93,
    "feedsRead": 5,
    "feedsTotal": 5,
    "failed": []
   },
   {
    "id": "deccan-herald",
-   "stories": 141,
+   "stories": 139,
    "feedsRead": 17,
    "feedsTotal": 17,
    "failed": []
@@ -82,14 +82,14 @@
   },
   {
    "id": "tribune",
-   "stories": 138,
+   "stories": 132,
    "feedsRead": 17,
    "feedsTotal": 17,
    "failed": []
   },
   {
    "id": "new-indian-express",
-   "stories": 82,
+   "stories": 83,
    "feedsRead": 17,
    "feedsTotal": 17,
    "failed": []
@@ -97,42 +97,15 @@
  ],
  "topics": [
   {
-   "slug": "kharge",
-   "name": "Kharge",
-   "lead": "773d77e792",
-   "papers": [
-    "tribune",
-    "economic-times",
-    "indian-express",
-    "business-standard",
-    "hindustan-times",
-    "deccan-herald",
-    "telegraph",
-    "new-indian-express",
-    "times-of-india"
-   ],
-   "stories": [
-    "2bc585c6b1",
-    "9205dd5ab9",
-    "438287cb63",
-    "a90c573bae",
-    "3bac9ba020",
-    "7e133ff16c",
-    "b556a14d8e",
-    "d4d90a5881",
-    "ded27d664a",
-    "773d77e792"
-   ]
-  },
-  {
    "slug": "rajya-sabha",
    "name": "Rajya Sabha",
    "lead": "bf080745c8",
    "papers": [
     "business-standard",
     "telegraph",
-    "hindustan-times",
     "economic-times",
+    "hindustan-times",
+    "deccan-herald",
     "indian-express",
     "new-indian-express",
     "the-hindu",
@@ -145,13 +118,13 @@
     "e031982621",
     "28d6dd5836",
     "30926d1fd5",
-    "5daffde426",
+    "1dc95c27fd",
     "cd38618626",
-    "c1196bdcc0",
-    "fef6ef3523",
+    "792dada83e",
     "e7302f6581",
     "26ed416c70",
     "bf080745c8",
+    "ded27d664a",
     "2c4b7f8ff2",
     "48e2670f19"
    ]
@@ -171,12 +144,12 @@
     "businessline"
    ],
    "stories": [
-    "e1db2cc758",
     "0f47815c41",
     "ac2caade85",
     "01f0a1b357",
     "cf509c9626",
     "2b11247fa2",
+    "a263e1fa47",
     "6c9a3f70a2",
     "276e66527c",
     "d2a9c61012",
@@ -244,58 +217,29 @@
    ]
   },
   {
-   "slug": "jensen-huang-admits",
-   "name": "Jensen Huang admits",
-   "lead": "970f731c93",
+   "slug": "jensen-huang",
+   "name": "Jensen Huang",
+   "lead": "c0e86ae1d7",
    "papers": [
     "economic-times",
+    "mint",
     "business-standard",
-    "deccan-herald",
     "telegraph",
-    "new-indian-express",
+    "the-hindu",
     "hindustan-times",
-    "indian-express"
+    "tribune"
    ],
    "stories": [
-    "f372a79dc9",
-    "dd8a8253fe",
-    "57a76a165e",
-    "5edc3bf946",
-    "d544a35ad5",
-    "970f731c93",
-    "d9a3eef179",
-    "5c82bb4cb4",
-    "302b6e9678",
-    "7fee1c5e22",
-    "ccac26156d",
-    "a4e372d099"
-   ]
-  },
-  {
-   "slug": "kanimozhi",
-   "name": "Kanimozhi",
-   "lead": "d1507de0de",
-   "papers": [
-    "tribune",
-    "business-standard",
-    "hindustan-times",
-    "indian-express",
-    "telegraph",
-    "new-indian-express",
-    "times-of-india"
-   ],
-   "stories": [
-    "83d9c791b4",
-    "28caf18d3c",
-    "70075ee2e6",
-    "af261426fa",
-    "6fb57cdd5c",
-    "023a8e649c",
-    "b5e29241ea",
-    "b6b0bfce5a",
-    "d1507de0de",
-    "ca7e8498ff",
-    "346b7e1709"
+    "18b5e766cd",
+    "9201ebe919",
+    "e64aadfa2e",
+    "1b9fa1a626",
+    "31b0061cd3",
+    "8b5a99943c",
+    "2e0dd14288",
+    "3738b0d08b",
+    "62ca1a743f",
+    "c0e86ae1d7"
    ]
   },
   {
@@ -330,51 +274,30 @@
    ]
   },
   {
-   "slug": "jensen-huang",
-   "name": "Jensen Huang",
-   "lead": "c0e86ae1d7",
+   "slug": "jensen-huang-admits",
+   "name": "Jensen Huang admits",
+   "lead": "970f731c93",
    "papers": [
     "economic-times",
-    "mint",
     "business-standard",
     "telegraph",
-    "the-hindu",
-    "hindustan-times"
-   ],
-   "stories": [
-    "9201ebe919",
-    "e64aadfa2e",
-    "1b9fa1a626",
-    "31b0061cd3",
-    "8b5a99943c",
-    "2e0dd14288",
-    "3738b0d08b",
-    "62ca1a743f",
-    "c0e86ae1d7"
-   ]
-  },
-  {
-   "slug": "rohit-pawar",
-   "name": "Rohit Pawar",
-   "lead": "476abe35e2",
-   "papers": [
+    "new-indian-express",
     "hindustan-times",
-    "telegraph",
-    "economic-times",
-    "tribune",
-    "indian-express",
-    "deccan-herald"
+    "indian-express"
    ],
    "stories": [
-    "476abe35e2",
-    "434f115ebd",
-    "9423b4b7d9",
-    "f635ef8e77",
-    "fb4c29a7d7",
-    "b6c64a7739",
-    "629c72d849",
-    "0273e9d0d3",
-    "4f8857d8ea"
+    "b632f6da85",
+    "f372a79dc9",
+    "dd8a8253fe",
+    "57a76a165e",
+    "5edc3bf946",
+    "d544a35ad5",
+    "970f731c93",
+    "d9a3eef179",
+    "5c82bb4cb4",
+    "302b6e9678",
+    "ccac26156d",
+    "a4e372d099"
    ]
   },
   {
@@ -421,9 +344,141 @@
     "8fa9562d6e",
     "56ec709951"
    ]
+  },
+  {
+   "slug": "pernod-ricard",
+   "name": "Pernod Ricard",
+   "lead": "a98cc90491",
+   "papers": [
+    "economic-times",
+    "telegraph",
+    "mint",
+    "businessline",
+    "business-standard",
+    "times-of-india"
+   ],
+   "stories": [
+    "dbb2de2527",
+    "9165c24a9f",
+    "2c39659e06",
+    "354eb14f58",
+    "cecae6762b",
+    "344bffd1d8",
+    "a98cc90491"
+   ]
+  },
+  {
+   "slug": "aap-mlas",
+   "name": "AAP MLAs",
+   "lead": "a89155f976",
+   "papers": [
+    "new-indian-express",
+    "economic-times",
+    "hindustan-times",
+    "deccan-herald",
+    "the-hindu",
+    "tribune"
+   ],
+   "stories": [
+    "b706efe801",
+    "3b1c5477cb",
+    "02764a8af0",
+    "a89155f976",
+    "3e909675cc",
+    "9ea294a25d"
+   ]
+  },
+  {
+   "slug": "youth-congress-workers",
+   "name": "Youth Congress workers",
+   "lead": "d1507de0de",
+   "papers": [
+    "indian-express",
+    "hindustan-times",
+    "telegraph",
+    "new-indian-express",
+    "times-of-india"
+   ],
+   "stories": [
+    "28caf18d3c",
+    "70075ee2e6",
+    "af261426fa",
+    "6fb57cdd5c",
+    "023a8e649c",
+    "b5e29241ea",
+    "b6b0bfce5a",
+    "d1507de0de",
+    "2f0a96bc4b"
+   ]
   }
  ],
  "stories": [
+  {
+   "id": "2202e25947",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Blossoms Senior Secondary School celebrates Grandparents’ Day in Patiala",
+   "summary": "Blossoms Senior Secondary School, Patiala, celebrated Grandparents’ Day with enthusiasm and joy to honour the unconditional love, care, wisdom and invaluable contribution of grandparents in shaping young lives.",
+   "author": "Aman Sood",
+   "url": "https://www.tribuneindia.com/news/patiala/blossoms-senior-secondary-school-celebrates-grandparents-day-in-patiala",
+   "publishedAt": "2026-12-03T01:05:22.000Z"
+  },
+  {
+   "id": "b632f6da85",
+   "paper": "economic-times",
+   "section": "world",
+   "desk": "World",
+   "title": "Nvidia's Jensen Huang faces a widening inquiry as livid lawmakers demand answers",
+   "summary": "Nvidia CEO Jensen Huang faces mounting congressional scrutiny over alleged Chinese espionage links, possible diversion of AI chips to China and his relationship with US President Donald Trump.",
+   "author": "",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/nvidias-jensen-huang-faces-a-widening-inquiry-as-livid-lawmakers-demand-answers/articleshow/136396315.cms",
+   "publishedAt": "2026-12-03T01:03:27.000Z"
+  },
+  {
+   "id": "24c3d1cb5f",
+   "paper": "the-hindu",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Morning Digest: Delimitation Bills up for Rajya Sabha vote today; India and Bangladesh discuss border demarcation in riverine sectors, and more",
+   "summary": "Here is a select list of stories to start the day.",
+   "author": "",
+   "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-3-2026/article71770620.ece",
+   "publishedAt": "2026-12-03T01:02:18.000Z"
+  },
+  {
+   "id": "67712719b7",
+   "paper": "indian-express",
+   "section": "nation",
+   "desk": "Explained",
+   "title": "What next for delimitation Bills: the road before women’s seats are actually created",
+   "summary": "The Bill will have to go through state ratification before a Delimitation Commission is set up to redraw constituencies. Here is how the process works, and what will be different this time.",
+   "author": "",
+   "url": "https://indianexpress.com/article/explained/explained-politics/what-next-for-delimitation-bills-before-womens-seats-are-created-10988781/",
+   "publishedAt": "2026-12-03T01:00:52.000Z"
+  },
+  {
+   "id": "18b5e766cd",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "After 12-hour questioning, Nvidia CEO asked to testify before House Intelligence panel",
+   "summary": "Nvidia CEO Jensen Huang has been asked to appear before a classified US House Intelligence Committee hearing on December 9 over concerns that advanced AI chips were diverted to China.",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/ai-chip-smuggling/after-12-hour-questioning-nvidia-ceo-asked-to-testify-before-house-intelligence-panel",
+   "publishedAt": "2026-12-03T00:57:40.000Z"
+  },
+  {
+   "id": "e02f2b75fe",
+   "paper": "economic-times",
+   "section": "world",
+   "desk": "World",
+   "title": "Twitch CEO Dan Clancy to step down after nearly four years in top role",
+   "summary": "Twitch CEO Dan Clancy plans to step down after leading the Amazon-owned livestreaming platform for nearly four years.",
+   "author": "",
+   "url": "https://economictimes.indiatimes.com/news/international/business/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years-in-top-role/articleshow/136396184.cms",
+   "publishedAt": "2026-12-03T00:55:21.000Z"
+  },
   {
    "id": "8594b0fc0c",
    "paper": "times-of-india",
@@ -434,6 +489,17 @@
    "author": "Rema Nagarajan",
    "url": "https://timesofindia.indiatimes.com/india/2-common-meds-got-146-patents-in-18-years-50-of-patentees-foreign-applicants-study/articleshow/136396176.cms",
    "publishedAt": "2026-12-03T00:54:48.000Z"
+  },
+  {
+   "id": "c613dc2879",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Guru Ravidas shobha yatra gets warm welcome in Patiala",
+   "summary": "Weeks before the state goes to polls, the holy procession being organised by the Punjab Government under the leadership of Chief Minister Bhagwant Singh Mann to commemorate the 650th Parkash Purb of Sri Guru Ravidas Ji Maharaj…",
+   "author": "Aman Sood",
+   "url": "https://www.tribuneindia.com/news/chandigarh/guru-ravidas-parkash-purab-procession-gets-grand-welcome-in-patiala",
+   "publishedAt": "2026-12-03T00:54:09.000Z"
   },
   {
    "id": "9a79a431b5",
@@ -458,6 +524,17 @@
    "publishedAt": "2026-12-03T00:51:35.000Z"
   },
   {
+   "id": "2c65f1b2f2",
+   "paper": "hindustan-times",
+   "section": "opinion",
+   "desk": "Editorial",
+   "title": "India’s economy stays resilient amid inflation and external risks",
+   "summary": "Policymakers must continue to carefully plan and implement mitigation strategies for inflation and external demand risks",
+   "author": "",
+   "url": "https://www.hindustantimes.com/editorials/indias-economy-stays-resilient-amid-inflation-and-external-risks-101796236826783.html",
+   "publishedAt": "2026-12-03T00:50:49.000Z"
+  },
+  {
    "id": "00ca1453b6",
    "paper": "economic-times",
    "section": "world",
@@ -467,6 +544,17 @@
    "author": "",
    "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-passes-bill-to-compel-release-of-more-epstein-documents/articleshow/136396110.cms",
    "publishedAt": "2026-12-03T00:48:29.000Z"
+  },
+  {
+   "id": "0f20582e90",
+   "paper": "times-of-india",
+   "section": "world",
+   "desk": "Top stories",
+   "title": "US court clears way for firing squad execution of Fort Hood shooter Nidal Hasan",
+   "summary": "",
+   "author": "KANCHAN YADAV",
+   "url": "https://timesofindia.indiatimes.com/world/us/us-court-clears-way-for-firing-squad-execution-of-fort-hood-shooter-nidal-hasan/articleshow/136395764.cms",
+   "publishedAt": "2026-12-03T00:48:24.000Z"
   },
   {
    "id": "69ecddc674",
@@ -483,7 +571,7 @@
    "id": "4670ae7cab",
    "paper": "hindustan-times",
    "section": "opinion",
-   "desk": "Latest",
+   "desk": "Opinion",
    "title": "Acquitted but not freed: Paying for the State’s failure",
    "summary": "The right to liberty is among the most fundamental guarantees of the Constitution. Incarceration affects not only the individual but an entire family",
    "author": "",
@@ -513,6 +601,17 @@
    "publishedAt": "2026-12-03T00:42:46.000Z"
   },
   {
+   "id": "560db32435",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Russian drone offensive kills 17 across Ukraine, German embassy hit in Kyiv",
+   "summary": "Russian drone attacks across Ukraine on Wednesday killed at least 17 people, including eight in Kyiv and six at a Kharkiv bus station, and damaged Germany's embassy.",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/germany-embassy-kyiv/russian-drone-offensive-kills-17-across-ukraine-german-embassy-hit-in-kyiv",
+   "publishedAt": "2026-12-03T00:42:14.000Z"
+  },
+  {
    "id": "ade2ebe525",
    "paper": "indian-express",
    "section": "opinion",
@@ -527,7 +626,7 @@
    "id": "0192b861f2",
    "paper": "hindustan-times",
    "section": "opinion",
-   "desk": "Latest",
+   "desk": "Opinion",
    "title": "How Mahasagar vision is building strength in Indian Ocean, bloc by bloc",
    "summary": "At a time when multilateralism is being challenged and the international order has fractured India seeks to maintain a semblance of cooperative order in the IOR",
    "author": "",
@@ -571,7 +670,7 @@
    "id": "ab0bef38dc",
    "paper": "hindustan-times",
    "section": "opinion",
-   "desk": "Latest",
+   "desk": "Opinion",
    "title": "Historic delimitation bill will fix map, but imbalance will remain",
    "summary": "The delimitation bill is bold in scale and shrewd in its politics. It also clears the path for women’s reservation in legislatures",
    "author": "",
@@ -748,32 +847,10 @@
    "paper": "times-of-india",
    "section": "sport",
    "desk": "Sports",
-   "title": "EXCLUSIVE | 'I am not going to compromise on pace': Gurnoor Brar",
+   "title": "EXCLUSIVE | 'I am not going to compromise on pace... want to get more consistent': Gurnoor Brar",
    "summary": "In an exclusive chat with TOI, India seamer Gurnoor Brar reflects on an eventful New Zealand tour, where he made his Test debut following a last-minute call-up.",
    "author": "Sahil Malhotra",
    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/exclusive-i-am-not-going-to-compromise-on-pace-want-to-get-more-consistent-gurnoor-brar/articleshow/136368194.cms",
-   "publishedAt": "2026-12-03T00:30:00.000Z"
-  },
-  {
-   "id": "d87d02ae69",
-   "paper": "new-indian-express",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Adah Sharma: Trusting instincts, defying expectations",
-   "summary": "",
-   "author": "",
-   "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Dec/03/adah-sharma-trusting-instincts-defying-expectations",
-   "publishedAt": "2026-12-03T00:30:00.000Z"
-  },
-  {
-   "id": "b2eb664cf8",
-   "paper": "new-indian-express",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Out-of-the-box Hyderabad: 'Short circuit' route to discovery",
-   "summary": "",
-   "author": "",
-   "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Dec/03/out-of-the-box-hyderabad-short-circuit-route-to-discovery",
    "publishedAt": "2026-12-03T00:30:00.000Z"
   },
   {
@@ -788,6 +865,17 @@
    "publishedAt": "2026-12-03T00:30:00.000Z"
   },
   {
+   "id": "b2eb664cf8",
+   "paper": "new-indian-express",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Out-of-the-box Hyderabad: 'Short circuit' route to discovery",
+   "summary": "",
+   "author": "",
+   "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Dec/03/out-of-the-box-hyderabad-short-circuit-route-to-discovery",
+   "publishedAt": "2026-12-03T00:30:00.000Z"
+  },
+  {
    "id": "6fe9aec728",
    "paper": "new-indian-express",
    "section": "nation",
@@ -796,28 +884,6 @@
    "summary": "",
    "author": "",
    "url": "https://www.newindianexpress.com/cities/chennai/2026/Dec/03/a-temple-in-kancheepuram-for-an-ardent-vishnu-devotee",
-   "publishedAt": "2026-12-03T00:30:00.000Z"
-  },
-  {
-   "id": "d4a034fc96",
-   "paper": "new-indian-express",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Baoli Art Sangam brings heritage spaces alive through art",
-   "summary": "",
-   "author": "",
-   "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Dec/03/baoli-art-sangam-brings-heritage-spaces-alive-through-art",
-   "publishedAt": "2026-12-03T00:30:00.000Z"
-  },
-  {
-   "id": "fc0f50e75b",
-   "paper": "new-indian-express",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "From the theft & missions, to a relationship: GTA 6, a review",
-   "summary": "",
-   "author": "",
-   "url": "https://www.newindianexpress.com/cities/chennai/2026/Dec/03/from-the-theft-missions-to-a-relationship-gta-6-a-review",
    "publishedAt": "2026-12-03T00:30:00.000Z"
   },
   {
@@ -840,6 +906,39 @@
    "summary": "",
    "author": "",
    "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Dec/03/story-of-women-war-and-resilience",
+   "publishedAt": "2026-12-03T00:30:00.000Z"
+  },
+  {
+   "id": "d87d02ae69",
+   "paper": "new-indian-express",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Adah Sharma: Trusting instincts, defying expectations",
+   "summary": "",
+   "author": "",
+   "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Dec/03/adah-sharma-trusting-instincts-defying-expectations",
+   "publishedAt": "2026-12-03T00:30:00.000Z"
+  },
+  {
+   "id": "fc0f50e75b",
+   "paper": "new-indian-express",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "From the theft & missions, to a relationship: GTA 6, a review",
+   "summary": "",
+   "author": "",
+   "url": "https://www.newindianexpress.com/cities/chennai/2026/Dec/03/from-the-theft-missions-to-a-relationship-gta-6-a-review",
+   "publishedAt": "2026-12-03T00:30:00.000Z"
+  },
+  {
+   "id": "d4a034fc96",
+   "paper": "new-indian-express",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Baoli Art Sangam brings heritage spaces alive through art",
+   "summary": "",
+   "author": "",
+   "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Dec/03/baoli-art-sangam-brings-heritage-spaces-alive-through-art",
    "publishedAt": "2026-12-03T00:30:00.000Z"
   },
   {
@@ -1085,7 +1184,7 @@
    "publishedAt": "2026-12-03T00:12:31.000Z"
   },
   {
-   "id": "ed7faa4b91",
+   "id": "4dba29d3af",
    "paper": "indian-express",
    "section": "nation",
    "desk": "Explained",
@@ -1420,9 +1519,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Delimitation bill gets BJD support after Centre promises Odisha 32 Lok Sabha seats",
-   "summary": "The party had objected to a projected allocation of 31 seats, saying it wanted 32; it says the bill also advances its commitment to 33% reservation for women ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.telegraphindia.com/india/bjd-support-for-delimitation-bill-follows-centres-promise-of-32-seats-for-odisha-prnt/cid/2192446",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMTEzcWdOYmNNNWJNVzJFdXNjV1VuWXpXVWU1MlpqbFNGU0hNTTkyRm96cVNXVGNIb0czQ1JfbTZRUVh0dFIxSy1kSXY5R2JQdWFqb2Izbk9QM3BjUUd6dG1nZFVrUUJTNTBLU0ZwYnNKcXpVeHczbklPdHVtMDlvLUtoOEtKVkJMYTVuNFk1d29zd3VFLWk4a25seGVKbHlYTDNvcjFSN09fbHh6OHd5UWc4NnEtVnhINzRzTGdkZEh0U1pzRm9ETHY2Z0lmQmvSAdQBQVVfeXFMTmY1UGJndU1LMUxmQWhMRGpGc1phdW1sWWNraUVXeVhnelg0dXE5OHRucVlCeXdzRFdya2dqNzR0bldnOXd6QUpBYXhseGNJMi1CTU90YlB0bF9hM01sVXRuNlE3NUZTMTRLYmg1OElqamRvTnpzdUxnQl9nVmc4d21zVENSOTdHZ3FiTTdYR1JMY0lpSXltbVdLNmpfemxmTTZKMzFkNTJiQk9nVUxmTTNoYmI4R2tQUC1oNktFZ0JrVGtlTjNxSTVXeVV1YlYyTHNhLWw?oc=5",
    "publishedAt": "2026-12-02T23:49:41.000Z"
   },
   {
@@ -1481,28 +1580,6 @@
    "publishedAt": "2026-12-02T23:47:49.000Z"
   },
   {
-   "id": "57b480c437",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Man stabbed to death over old grudge in Delhi",
-   "summary": "A 25-year-old man, who had gone out to buy dinner, was stabbed to death by three teenagers over an old grudge. The police apprehended the accused and recovered a knife used in the crime, officials said on Wednesday.",
-   "author": "Tribune News Service",
-   "url": "https://www.tribuneindia.com/news/delhi/man-stabbed-to-death-over-old-grudge-in-delhi",
-   "publishedAt": "2026-12-02T23:47:28.000Z"
-  },
-  {
-   "id": "ce6284a234",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "US Treasury moves to block UAE branches of Pakistan’s United Bank Limited over Iran transactions",
-   "summary": "The US Treasury has moved to sever dollar access for the UAE branches of Pakistan's United Bank Limited, alleging they processed over USD 775 million for Iranian shadow banking networks.",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/iran-financial-networks/us-treasury-moves-to-block-uae-branches-of-pakistans-united-bank-limited-over-iran-transactions",
-   "publishedAt": "2026-12-02T23:47:06.000Z"
-  },
-  {
    "id": "377dbd5209",
    "paper": "telegraph",
    "section": "nation",
@@ -1534,39 +1611,6 @@
    "author": "",
    "url": "https://www.hindustantimes.com/world-news/us-news/bernie-sanders-calls-ai-a-national-emergency-urges-congress-to-pause-advanced-ai-development-101796251438389.html",
    "publishedAt": "2026-12-02T23:43:46.000Z"
-  },
-  {
-   "id": "939266510c",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "MCD to turn 869 garbage hotspots into green spaces in 100 days",
-   "summary": "The Municipal Corporation of Delhi (MCD) will transform 869 garbage-vulnerable points across the city into green, usable public spaces within 100 days under a Rs 9-crore initiative aimed at tackling recurring waste dumping,…",
-   "author": "Tribune News Service",
-   "url": "https://www.tribuneindia.com/news/delhi/mcd-to-turn-869-garbage-hotspots-into-green-spaces-in-100-days",
-   "publishedAt": "2026-12-02T23:42:28.000Z"
-  },
-  {
-   "id": "3c235c433f",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Delhi Govt seeks High Court review",
-   "summary": "The Delhi Government has approached the Delhi High Court, seeking a review and modification of its November 6 order exempting lawyers residing in the National Capital Region (NCR) from restrictions on the entry of non-BS-VI…",
-   "author": "Tribune News Service",
-   "url": "https://www.tribuneindia.com/news/delhi/delhi-govt-seeks-high-court-review",
-   "publishedAt": "2026-12-02T23:41:14.000Z"
-  },
-  {
-   "id": "4f964f8f32",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Properties worth Rs 75 cr attached by Enforcement Directorate in Unitech funds diversion case",
-   "summary": "The Enforcement (ED) has attached movable and immovable assets worth Rs 75.08 crore connected to various land aggregators, conduits and beneficiary entities involved in the alleged siphoning and diversion of funds of Unitech…",
-   "author": "Tribune News Service",
-   "url": "https://www.tribuneindia.com/news/delhi/properties-worth-rs-75-cr-attached-by-enforcement-directorate-in-unitech-funds-diversion-case",
-   "publishedAt": "2026-12-02T23:41:04.000Z"
   },
   {
    "id": "053fc4f898",
@@ -1624,17 +1668,6 @@
    "publishedAt": "2026-12-02T23:38:08.000Z"
   },
   {
-   "id": "532be54c6a",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Police thwart plot to kill rival gang member after arrest of 3 shooters in encounter",
-   "summary": "The Delhi Police arrested three alleged sharpshooters of the Naseeb Kulasi–Vicky alias Haddal–Bhau gang for their alleged involvement in a firing incident targeting the brother of a rival gang member at a sweet shop in Bawana’s…",
-   "author": "Rahul Gahlawat",
-   "url": "https://www.tribuneindia.com/news/delhi/police-thwart-plot-to-kill-rival-gang-member-after-arrest-of-3-shooters-in-encounter",
-   "publishedAt": "2026-12-02T23:36:52.000Z"
-  },
-  {
    "id": "986b74318b",
    "paper": "telegraph",
    "section": "nation",
@@ -1679,14 +1712,14 @@
    "publishedAt": "2026-12-02T23:30:00.000Z"
   },
   {
-   "id": "9fddbcc779",
+   "id": "d3f89f2b74",
    "paper": "financial-express",
    "section": "markets",
    "desk": "Markets",
    "title": "2 data centre stocks. One won a Rs 750.8 cr RBI deal, the other has a $1 bn order book",
    "summary": "",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMjYzUE5kV1JpQ3dxOVdTSlZGVGFlTmlxbUEwN3BQQ2pfa3gzdkcyVWh4SnZBNTNGVDRkVm5tUTNVR09DdW9qR1BXYmk2VGtLSlhTb0ctRkthOUNoTl9ZQXBDOXh1MVlWY19XN2pfblNRcGtrZGJrMFBsaTJyVjBUbzJVMVp3Q2ZKN1dpSWhjdmNUYk1MSHlHVXZvdnIyUkNzR25RZE04M1FYSFh2aHRERFg2ZmNKc2U3RWtZS29VMk1wbWdoLXdZVU9mdndfTEFmTHhQNm1vc1lzQ1VXS0wxNtIB5wFBVV95cUxQYlkyRy1IcFVQVnF5WWZfdEVFbFhsVGNRbXRieE5LZjZlcEdtSXB3ZmV2RFhhVE5CbFBVUkp0NDZzcmJ4eW9UbnJreUxPRWhNajhZOVBfNGlwbkhfMzVNWXhvM3l1U0RmMUhHWTlDbllBZ0hpM1R3cDZzR2N3TjhNQ3lKUVhWMUFSVDBPM2FSZlA1Q1dZLXdWMEZWR3hOZnBsWnh6dHgxMHdZeUJUUDk0Sm9wRG55aEFsOHJlbmNqZ3dBWXJiUHdyR0JLWUFSZzROanlmNDdTTENuaUtVSmJBbFN0WGZDRW8?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYlkyRy1IcFVQVnF5WWZfdEVFbFhsVGNRbXRieE5LZjZlcEdtSXB3ZmV2RFhhVE5CbFBVUkp0NDZzcmJ4eW9UbnJreUxPRWhNajhZOVBfNGlwbkhfMzVNWXhvM3l1U0RmMUhHWTlDbllBZ0hpM1R3cDZzR2N3TjhNQ3lKUVhWMUFSVDBPM2FSZlA1Q1dZLXdWMEZWR3hOZnBsWnh6dHgxMHdZeUJUUDk0Sm9wRG55aEFsOHJlbmNqZ3dBWXJiUHdyR0JLWUFSZzROanlmNDdTTENuaUtVSmJBbFN0WGZDRW_SAecBQVVfeXFMUGJZMkctSHBVUFZxeVlmX3RFRWxYbFRjUW10YnhOS2Y2ZXBHbUlwd2ZldkRYYVROQmxQVVJKdDQ2c3JieHlvVG5ya3lMT0VoTWo4WTlQXzRpcG5IXzM1TVl4bzN5dVNEZjFIR1k5Q25ZQWdIaTNUd3A2c0djd044TUN5SlFYVjFBUlQwTzNhUmZQNUNXWS13VjBGVkd4TmZwbFp4enR4MTB3WXlCVFA5NEpvcERueWhBbDhyZW5jamd3QVlyYlB3ckdCS1lBUmc0Tmp5ZjQ3U0xDbmlLVUpiQWxTdFhmQ0Vv?oc=5",
    "publishedAt": "2026-12-02T23:30:00.000Z"
   },
   {
@@ -1706,9 +1739,9 @@
    "section": "nation",
    "desk": "India",
    "title": "The curious case of Khushiram Bharati, a Samajwadi ticket aspirant in Uttar Pradesh",
-   "summary": "",
+   "summary": "After decades with the SP, Bharati hopes Akhilesh Yadav's PDA outreach will strengthen his claim, though party sources say he faces five other ticket aspirants ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdXhJNUtKdnpWVVo4MUdPMkN0cU1yMkswMDI4NkJoYWp5Ti1tSmVGclZpak9wYk1rSEF0b3JpS3RHUS1RWXhvdkVTT3NtV0VZYVhWTVoxbE5tUWdkZHV3NlV4TmNic29HZnh6dVdxYzd2ZzBld1Zyc0FZS094Qk16Z1ZMMl85OG9MWGtYZ05aQi1lTW8tMEhsaUZZVW92Z3hXMGhrSm5FbWFhd3NyNWRHbzRRX05kb1hsemZ0aDlEcWN4RWNST0VDcTZhY0p1dGxJWTJia9IB2gFBVV95cUxOWHdieHZGbFlWemxQbjNMWWx2aWdRNFlaRlduTXdYb0VSNmxkN0gxWWs1b3F1X3R2ZkFLOTRRalJSSmt3Z3pIVEVjVFBSclV1Qkh1dTYwLW1kQlpYVTJnYzN2MXFTY1h6UGhoYUlGU0xJNDBXWUtkSDBQZEF0WmRickZRYmVWamlHbVhMeVZydGg2V2RUZFBleDBuVzVudTE4cXl5RV9SNXBEMW15WHRydGNEMlVZeVdNdm93QXNuLWpKUzcxWHlfRF9SVVJZRHk4eDh3R1VZZHl4QQ?oc=5",
+   "url": "https://www.telegraphindia.com/india/khushiram-bharati-seeks-samajwadi-party-ticket-for-2027-uttar-pradesh-assembly-polls-prnt/cid/2192439",
    "publishedAt": "2026-12-02T23:27:15.000Z"
   },
   {
@@ -1721,17 +1754,6 @@
    "author": "",
    "url": "https://www.tribuneindia.com/news/world/iranian-envoy-visits-amu-highlights-significance-of-building-stronger-bridges-of-mutual-understanding/",
    "publishedAt": "2026-12-02T23:27:15.000Z"
-  },
-  {
-   "id": "af014a884d",
-   "paper": "financial-express",
-   "section": "markets",
-   "desk": "Markets",
-   "title": "Vishwas Refoils & Consumer Share Price",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjB3U085MU9sMXQwUHZkdE5aQ3dSYm1OdHhOMHNZNGlhNWRnenptOHVOZjZOQ0Z5bllhQklWY3l4M2E2VlNNblFhaFIxWXZyMFk1U3BWa09ta3M0RGNSZmh5T09hcnQ3Y09MRWM1LWgzcC1nek1TQ3FFX1Awc3ZaN3NJZlNxZWstbXZYT2xB?oc=5",
-   "publishedAt": "2026-12-02T23:25:56.000Z"
   },
   {
    "id": "8e1a0e7c08",
@@ -2196,17 +2218,6 @@
    "publishedAt": "2026-12-02T21:46:34.000Z"
   },
   {
-   "id": "792dada83e",
-   "paper": "deccan-herald",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Numbers tilt in govt's favour, women's quota linked bills likely to sail through Rajya Sabha",
-   "summary": "",
-   "author": "",
-   "url": "https://www.deccanherald.com/india/numbers-tilt-in-govts-favour-womens-quota-linked-bills-likely-to-sail-through-rajya-sabha-4239636",
-   "publishedAt": "2026-12-02T21:45:50.000Z"
-  },
-  {
    "id": "e25f6d2abc",
    "paper": "the-hindu",
    "section": "sport",
@@ -2482,17 +2493,6 @@
    "publishedAt": "2026-12-02T20:58:37.000Z"
   },
   {
-   "id": "7b6e34464c",
-   "paper": "deccan-herald",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Event management couple killed in head-on collision in Bengaluru",
-   "summary": "Event management couple killed in head-on collision",
-   "author": "",
-   "url": "https://www.deccanherald.com/india/karnataka/bengaluru/event-management-couple-killed-in-head-on-collision-in-bengaluru-4239832",
-   "publishedAt": "2026-12-02T20:58:37.000Z"
-  },
-  {
    "id": "8a0dfbfeb2",
    "paper": "the-hindu",
    "section": "nation",
@@ -2502,6 +2502,17 @@
    "author": "",
    "url": "https://www.thehindu.com/news/cities/Delhi/poll-officers-filed-1096-requests-to-delete-names-from-roll-data/article71770680.ece",
    "publishedAt": "2026-12-02T20:57:03.000Z"
+  },
+  {
+   "id": "71d52bfcfe",
+   "paper": "indian-express",
+   "section": "business",
+   "desk": "Business",
+   "title": "- The Indian Express",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUlnSFNid1IwalYtU2RsbUhZaTZUWF9UZEw5a2JEcmpuanY0WFZhSVZRbzA3bVItRWNIWXJ4RllnWElneU9nSnE4alZraU1PQndXVlpiTjVpUURwRWlEZFctdkUtVVpGLWcxejZmemIzdEt3UTJuY2M2M0RiaVlaZGZqOTcwVWx0TGlJb2dLYjQ4LTN6eWNV?oc=5",
+   "publishedAt": "2026-12-02T20:55:26.000Z"
   },
   {
    "id": "fee087b90d",
@@ -2601,17 +2612,6 @@
    "author": "TOI Science Desk",
    "url": "https://timesofindia.indiatimes.com/science/wildlife/an-octopus-pair-was-filmed-moving-out-of-the-sea-and-onto-a-rocky-shore-while-mating-scientists-documented-the-unusual-20-minute-encounter-for-the-first-time-in-a-mediterranean-species/articleshow/136372218.cms",
    "publishedAt": "2026-12-02T20:30:00.000Z"
-  },
-  {
-   "id": "bac693178a",
-   "paper": "indian-express",
-   "section": "opinion",
-   "desk": "Opinion",
-   "title": "- The Indian Express",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOWZFeDdDeW5KUWVHSzFraklYeENBYWQ2b0NwNHN0VWZUdUdCMDNNa3FFQVpQRnlicTZJcDVhd3Q2dGhRSnVEQndkSFA3Q1kwNnk4ZkVmMkY1NTR2M2otSW1ZYnJ2X0hrTkNMTTNTWV95anQzNnJCeEN2RVdUcXpLbTZxbU9WQnF6Vk9qY1ZENGhHYzE5b2wtY2pBUkM2VThVb0RnTklueUhCQzlnLVVPU0xrTGJuWTFjOEEwaG9hQUdCaWZocTd6TXdqRGtXd08welN1NEpn?oc=5",
-   "publishedAt": "2026-12-02T20:26:11.000Z"
   },
   {
    "id": "21f954b57f",
@@ -3483,6 +3483,17 @@
    "publishedAt": "2026-12-02T19:04:02.000Z"
   },
   {
+   "id": "99a51b73f8",
+   "paper": "hindustan-times",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "MCD to independently inspect swimming pools across Delhi from next year",
+   "summary": "",
+   "author": "",
+   "url": "https://www.hindustantimes.com/cities/delhi-news/mcd-to-independently-inspect-swimming-pools-across-delhi-from-next-year-101796238190581.html",
+   "publishedAt": "2026-12-02T19:03:10.000Z"
+  },
+  {
    "id": "944dd8d201",
    "paper": "the-hindu",
    "section": "nation",
@@ -3657,17 +3668,6 @@
    "author": "",
    "url": "https://www.livemint.com/companies/read-our-warren-buffett-coverage-the-legacy-quips-and-reaction-11796237134934.html",
    "publishedAt": "2026-12-02T18:45:34.000Z"
-  },
-  {
-   "id": "e1db2cc758",
-   "paper": "business-standard",
-   "section": "markets",
-   "desk": "Markets",
-   "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTc4OWFJdnBvakNzaXBVbTFjOU1HZGdfLVZhdXRySEVudjBrVGF6OV9aRG1MQTkxamFraS1FQWF0Y080Z1B1VV9YRzRvQVFtcE1DaTN4cF8yRUVMQjU4Q2JpeldGcmdBSE12b3FYM193NlJ3enAtU2M5c25WTW5lY01IRmNvQWR5Q05vY004T3FHdGFhV185SGdjUTNGRGVVWXltMDVxcG54azg4UXdqMWEzeXF4dEFpVnc?oc=5",
-   "publishedAt": "2026-12-02T18:45:00.000Z"
   },
   {
    "id": "152f2caed2",
@@ -3868,14 +3868,14 @@
    "publishedAt": "2026-12-02T18:32:07.000Z"
   },
   {
-   "id": "5f313b1723",
+   "id": "cd7eb98621",
    "paper": "business-standard",
    "section": "markets",
    "desk": "Markets",
    "title": "Quarterly results of companies",
    "summary": "",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb0F5RmpEM2liQkdXR0c4X1NfVUJfR3Ztam5DQnk4Z0FDUDljbHk0MzkzZ3FNMndGOENIZGtrQjZ0MEMyWU5qVWUxM0QwbnRRbFRQTkZqd3NRVW1NN2w3THlrUnlZeTJEX29renpRck5HSnNPQUllaHc2RWsxdTEtX1lERmhIaURzN3lR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVV5bkdqY3c4czYtdmNJaGRrSk1QbGlaYmlQVzd0TnBQXzg4WFNUcV84VV9yR3YyZmtYQ3F3N1JXSi1EQ2s2cVhVU2JLc1gzWFRxTGY1ZmFhcnptU3VUMHQta1FET190cmd6OFdBQ3RhbFFsMERCbWhiRW9ObkxVZjN6NG9rZHc2U1Fr?oc=5",
    "publishedAt": "2026-12-02T18:32:00.000Z"
   },
   {
@@ -4240,6 +4240,17 @@
    "author": "",
    "url": "https://economictimes.indiatimes.com/news/politics-and-nation/delimitation-bill-passed-in-ls-rahul-gandhi-hails-unity-of-congress-mps/articleshow/136387223.cms",
    "publishedAt": "2026-12-02T18:10:49.000Z"
+  },
+  {
+   "id": "9750db8e08",
+   "paper": "deccan-herald",
+   "section": "business",
+   "desk": "Business",
+   "title": "Business Companies - Explore Top Enterprises and Corporations",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93b2Z4Mkxtc0FLY1RfUGk5QXdEVDFEd2dMajVQRXRxNUhoQWQ5NjRzLWt4THlQemZFU2E0VXU3bmZkNnlxUGh3TVhPS0laSU5UWHlEbUVMazZLbm8?oc=5",
+   "publishedAt": "2026-12-02T18:10:32.000Z"
   },
   {
    "id": "22f7e94147",
@@ -4940,9 +4951,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Former Gram Panchayat chief shot dead at wedding in Karnataka’s Bidar",
-   "summary": "",
+   "summary": "BJP MLA Prabhu Chavan son allegedly shoots dead Deepak Patil Chandori at a wedding in Bidar following a political fallout.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDhvQjMtd2JNQ3BXVGhMVm9VOVljQjNoSGxFd2o4Wk1ma2sxZ205amprU0NmRkIwYWJzZlZraFlRZkdlUVViNjdWbm1RSUtsUUtfT3hXR2pLcGYzUFhvejdHbUNIZ09pZExSQTNIUHdFTlgyeW9sWWFFUFdHYWZxYk1ZelNkUkhvSFdiOG9FcDhZYl9wUXJvN3BLNGJjelhzcnJfVmVvNFV6S2VqX010OWF4ckhid2huSWFsNTVB?oc=5",
+   "url": "https://www.deccanherald.com/india/karnataka/former-gram-panchayat-chief-shot-dead-at-wedding-in-karnatakas-bidar-4239794",
    "publishedAt": "2026-12-02T17:23:22.000Z"
   },
   {
@@ -4999,17 +5010,6 @@
    "author": "",
    "url": "https://www.hindustantimes.com/trending/kerala-photographer-in-uae-wins-ajman-photography-award-for-viral-floating-cargo-ship-video-i-never-expected-anything-like-this-101796230941775.html",
    "publishedAt": "2026-12-02T17:19:36.000Z"
-  },
-  {
-   "id": "bdd65ad28f",
-   "paper": "deccan-herald",
-   "section": "business",
-   "desk": "Business",
-   "title": "Companies",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tcmVlUzBNNFByVUlDOU1nUVlMblp1LThsamRobXItWnZHSXZyQzMxNVBQMDN2M2dqTkpwb19xMWV3VFMtZk5QX05qZk1zajlPWmdZaVA5VFJQZlE1RXRjeDVn?oc=5",
-   "publishedAt": "2026-12-02T17:16:21.000Z"
   },
   {
    "id": "4227df96ad",
@@ -5292,9 +5292,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Electoral victory not an unlimited mandate to exercise power, says Justice Nagarathna",
-   "summary": "Supreme Court judge B V Nagarathna warned at a Delhi lecture that electoral majorities cannot determine the extent of their own authority without restraint.",
+   "summary": "",
    "author": "",
-   "url": "https://www.deccanherald.com/india/electoral-victory-not-an-unlimited-mandate-to-exercise-power-says-justice-nagarathna-4239737",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXl0ZHdxSGxXV1R6Q0NXalZPclRaM3NIdjJrOTI1S2VPak5QNXU0Q3J0TXkyakxrMWFhS0NkSVRpTkhhbVRCdENIQk5tai1PMGFLTW1PTWFqMWpMOFFjTWtVeWZOZE16c01DY3pFb0FyUWs0RmtkTHVtNHRtU0xrWGx2SXFCbi1XTkl5SmMxbGRWc2dZSHRSSWktbUFybkxQUU82MG5sSFZPMG9qMDJWcnJhak5pMjhwU3VwSjRZMHQ3WjhFaFE?oc=5",
    "publishedAt": "2026-12-02T16:57:08.000Z"
   },
   {
@@ -5340,17 +5340,6 @@
    "author": "",
    "url": "https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece",
    "publishedAt": "2026-12-02T16:46:04.000Z"
-  },
-  {
-   "id": "267aed781e",
-   "paper": "times-of-india",
-   "section": "world",
-   "desk": "Top stories",
-   "title": "'Not returning on Dec 16': Hasina reveals fresh timeline for Bangladesh return",
-   "summary": "Sheikh Hasina's scheduled return to Bangladesh has been delayed, originally set for December 16, now rescheduled before December 31.",
-   "author": "INDRAJIT KUNDU",
-   "url": "https://timesofindia.indiatimes.com/world/south-asia/not-returning-on-december-16-hasina-reveals-fresh-timeline-for-bangladesh-return/articleshow/136384203.cms",
-   "publishedAt": "2026-12-02T16:46:02.000Z"
   },
   {
    "id": "466d12c360",
@@ -5406,17 +5395,6 @@
    "author": "",
    "url": "https://www.newindianexpress.com/india/2026/Dec/02/lab-suspends-indefinite-dharna-ahead-of-hill-council-polls-candidates-back-lab-kda-demands-in-affidavits",
    "publishedAt": "2026-12-02T16:42:40.000Z"
-  },
-  {
-   "id": "ed489b4267",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "Russian drone offensive kills 17 across Ukraine, German embassy hit in Kyiv",
-   "summary": "Russian drone attacks across Ukraine on Wednesday killed at least 17 people, including eight in Kyiv and six at a Kharkiv bus station, and damaged Germanys embassy. President Volodymyr Zelenskyy ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/world/russian-drone-offensive-kills-17-across-ukraine-german-embassy-hit-in-kyiv/",
-   "publishedAt": "2026-12-02T16:42:00.000Z"
   },
   {
    "id": "c1181f8b0e",
@@ -6018,9 +5996,9 @@
    "section": "nation",
    "desk": "India",
    "title": "NIA arrests 2 in Kerala over Bangladesh human trafficking, illegal entry case",
-   "summary": "",
+   "summary": "The National Investigation Agency (NIA) on Wednesday arrested two accused, Harun Rasid Mondal and Rana Mondal, from Kozhikode, Kerala, in a case related to a human trafficking and illegal entry ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzJaTC1LZ2NrU3dkZmplaFVzWjJNTlkwTmZhZFhIVEVDemdlX2k1bzA1a09TX0pCUms0ZFUwUGdpM0tDY3hRR1NIWVRwb2QtNGlpczZiaVFTWW16TVppTlJSM0dmUVczWXgxSTdHTWdTRVd6TmtNVDZSY0Z6TFBlS3VJdXpJbDdQWlZvRHhGTndqQTZ4YkZoa3ZXb1VFNWVDb0JEcFp2RGRXQkV0SjZaZWV1di1qMThN0gG8AUFVX3lxTE5vWGZ3bm5ONExXZVlWTjdMVTIxQWJad2RZS042bFZYSFc0X0tkVEQ2OWN2eHpMNmZNVWZYa2pkakstU1RnbV9BcHZBeW1FT0EtbmR6OEQzQXZ4Y0djakpmbGFpcFp4Q3JoRGt5Z0NmVXdRR2tWWm5zOW8yZTRyYUZHeUdXSExqQjY5eTBGSnQ2V0tnaU9Bc3BkdTlxdjdGRlpnS2J3Z0xIODZpcWdZNGVOVUROZWdWYTFsN1Js?oc=5",
+   "url": "https://www.tribuneindia.com/news/india/nia-arrests-2-in-kerala-over-bangladesh-human-trafficking-illegal-entry-case/",
    "publishedAt": "2026-12-02T15:59:34.000Z"
   },
   {
@@ -6200,6 +6178,17 @@
    "publishedAt": "2026-12-02T15:39:25.000Z"
   },
   {
+   "id": "0523bcd50f",
+   "paper": "businessline",
+   "section": "opinion",
+   "desk": "Opinion",
+   "title": "India’s growth defies global headwinds",
+   "summary": "Robust trends in investment, consumption underscore resilience in the face of energy constraints",
+   "author": "",
+   "url": "https://www.thehindubusinessline.com/opinion/indias-growth-defies-global-headwinds/article71770226.ece",
+   "publishedAt": "2026-12-02T15:39:14.000Z"
+  },
+  {
    "id": "7c5791c2d2",
    "paper": "mint",
    "section": "nation",
@@ -6297,6 +6286,17 @@
    "author": "",
    "url": "https://www.business-standard.com/companies/news/pernod-ricard-moves-allahabad-hc-over-customs-guarantees-for-scotch-imports-126120201285_1.html",
    "publishedAt": "2026-12-02T15:31:07.000Z"
+  },
+  {
+   "id": "cb23616019",
+   "paper": "businessline",
+   "section": "opinion",
+   "desk": "Opinion",
+   "title": "Is SEBI moving too fast?",
+   "summary": "circumspection. As opposed to eternal vigilance on surveillance and adjudication, fast paced regulatory changes may not be a virtue",
+   "author": "",
+   "url": "https://www.thehindubusinessline.com/opinion/is-sebi-moving-too-fast/article71770208.ece",
+   "publishedAt": "2026-12-02T15:30:24.000Z"
   },
   {
    "id": "25f542072d",
@@ -6909,9 +6909,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Doctors versus AAP MLA: Jammu medics say Mehraj Malik intimidated them",
-   "summary": "The indefinite strike follows the legislator’s December 1 visit to GMC Doda, during which he questioned doctors’ attendance and conduct. Hospital staff have sought an FIR and a public apology ...",
+   "summary": "",
    "author": "",
-   "url": "https://indianexpress.com/article/india/doctors-versus-aap-mla-jammu-medics-mehraj-malik-10988778/",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSFZFRnBGWUpLMVo2SWJNemdqOGM5R0E5UUxVampQcmI1ZlpFYW1IcXZKeU5scVJfYmE0ZktXcHZZQlM5WlE2UW9VMm8xRVB1bElwTjdhSEtxSXlCQklTY3E5MENfNkRyZzRxeV8yaEx0Q1luOXFTcHEwLUEyM3piaTRrMzlFdW56dnZfSjhqR1JxaWwtaXZnVlRHOE5RY0HSAaYBQVVfeXFMUHBuR2NUaXYxc0ZyUUctMFFXZWJ2TFJMemFiT1FfeFlqRjlER3lWdXBhMTJxdV9NbXN6emhaUVdwR1lMajBoWUNkbG1yVTRfMWM0SjBHOTRHMmtsUW52T3Z3bTROUWRGRkthQnRfUHZfeHpRQlJUT2xGSjBxWXcyMTBZMDVSbGktUDZpeVcxRHJULWNpd09HemhVZ203SmI0SjJNemp1UQ?oc=5",
    "publishedAt": "2026-12-02T14:44:59.000Z"
   },
   {
@@ -7298,6 +7298,17 @@
    "author": "",
    "url": "https://www.newindianexpress.com/india/2026/Dec/02/chhattisgarhs-1st-elections-after-sir-poll-schedule-for-17-local-bodies-announced",
    "publishedAt": "2026-12-02T14:14:10.000Z"
+  },
+  {
+   "id": "5f2a70d401",
+   "paper": "indian-express",
+   "section": "nation",
+   "desk": "India",
+   "title": "Delhi lawyer kept notes indicating transactions worth over Rs 150 crore: ED to court in betting app case",
+   "summary": "A 43-year-old Delhi-based lawyer, who was recently arrested by the Enforcement Directorateon money laundering charges in the Mahadev betting app case, allegedly maintained handwritten notes indicating ...",
+   "author": "",
+   "url": "https://indianexpress.com/article/india/delhi-lawyer-himanshu-shekhar-mahadev-betting-app-ed-notes-150-crore-foreign-trips-10988706/",
+   "publishedAt": "2026-12-02T14:14:01.000Z"
   },
   {
    "id": "02ce9c0c12",
@@ -7734,10 +7745,21 @@
    "section": "world",
    "desk": "World",
    "title": "Poverty in France reaches record levels as millions struggle ahead of presidential election",
-   "summary": "About 5.6 million people live in poverty in metropolitan France, the highest number in 20 years in the world’s seventh-largest economy, despite President Emmanuel Macron’s vow to tackle poverty when ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.tribuneindia.com/news/world/poverty-in-france-reaches-record-levels-as-millions-struggle-ahead-of-presidential-election/",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORUNxNEx2Y3ZDR2hrd3pZbEt6b1U0N3pneHNqLTI1SnUwd3AyalYyVW1WY1dOelY5WEwtaTFzS2M1eFFRX255aVpJbldQVUxGeTJBTkdmNmJhMGdkemdRX19IN3pEd2x4a25lWUZZNTRZSnRvQkJTVjk0XzF2UHUyZ3d2a2duaE40UDhxd0ZybUV2ZHIxcTFlVTZ1X2pGbjFPbm1rSEZGcm5yZG1wX1JRbmp5eThDOWtRWWF2UmVpZ1Q5R21kaXJPU1JKaWTSAdABQVVfeXFMTVAtV1Z4UzM3Y05FWVh0ZFNtcEUxQ0xSelNMZGJnOHloSUNRaFc2LWFnRnFzc1ZzQnNsMFVUMHZodGYxUEdBbFVDbnJEUHJDVGlPV1laR293cDFxQldkczhiTE1FUnUzZUR2dXEwTkpmbUd0MzhsTXdSbW5zZk44RnpINExKYWd2ZUFKRjJFdWdMNXkxb2J2cmVUVG1yUDQ0V1QxLXZyQ1lZWkpCS3VBNWpKelJyRzIxV3dRcHBsSVZ1VF93RFF4YWRnaTlxM0VUeA?oc=5",
    "publishedAt": "2026-12-02T13:47:58.000Z"
+  },
+  {
+   "id": "792dada83e",
+   "paper": "deccan-herald",
+   "section": "nation",
+   "desk": "India",
+   "title": "Numbers tilt in govt's favour, women's quota linked bills likely to sail through Rajya Sabha",
+   "summary": "The Modi govt secures majority to pass women's reservation bills in Rajya Sabha. PM Modi urges unanimous support, criticising Congress for its past stance. Voting dynamics include NCP chief’s ...",
+   "author": "",
+   "url": "https://www.deccanherald.com/india/numbers-tilt-in-govts-favour-womens-quota-linked-bills-likely-to-sail-through-rajya-sabha-4239636",
+   "publishedAt": "2026-12-02T13:45:00.000Z"
   },
   {
    "id": "aa76bb357b",
@@ -8273,9 +8295,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Open dissent in NCP(SP): MLA Rohit Pawar resigns from party posts over delimitation Bill",
-   "summary": "",
+   "summary": "MLA Rohit Pawar on Wednesday resigned from his organisational posts, opposing the party’s stand on the delimitation Bill, which he said was “inconsistent with the principles of democracy and the ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGhteUNjMEFKMzF6dGpvU202R3g4WjctZE9LS3RoclIxOXB3a3hwN3pwV0N3cWNKalFKbXNUNUxSU2s3MnRQWnAtUkEtOHhuVjV5TnZ0NE1WM0tXWGE3RjZHZFI2ZFJwWFI1NUFfUjZtSFZJMzNzVHZVdEhzbGVuTXJhVl8wYmJuWFowb1N0Sm42eW43UU9IOEw1R3FkcDM0MmhFeFM0LTRoOFlCbnBYWGRhRkpLXzAzYjNURlN6elc0V3F60gHIAUFVX3lxTE14N1dWRVRSSmpzam9vemRNWl95SkdjdVRGWURPMGEtRGFtVm9mTzk5T0p5OEF6ai16UExfZlZHQnV2bWZiMGNtMkFWc2I2UnNnNzR4YllwWXR1RDYwYmhPYUlIZzkweW5iOUlOLWs2WVgxU3BaeUFLalpGeUZJS2FYaFdhb1FSMWRDZkJHZ1g5dEtYYWYwVEE0RVBtbEIzVzhPb0xDZTJJbjZQQVkybDlwckRYT0lxd3N5TkZBNDlvb0xTRDVtMGJQ?oc=5",
+   "url": "https://www.tribuneindia.com/news/india/open-dissent-in-ncpsp-mla-rohit-pawar-resigns-from-party-posts-over-delimitation-bill/",
    "publishedAt": "2026-12-02T13:06:34.000Z"
   },
   {
@@ -8331,6 +8353,17 @@
    "summary": "Bengaluru police arrested three suspects for uploading videos featuring weapons and minors to build an online image and create fear.",
    "author": "",
    "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-three-arrested-for-weapon-brandishing-videos-featuring-minors-4239831",
+   "publishedAt": "2026-12-02T12:59:00.000Z"
+  },
+  {
+   "id": "7b6e34464c",
+   "paper": "deccan-herald",
+   "section": "nation",
+   "desk": "India",
+   "title": "Event management couple killed in head-on collision in Bengaluru",
+   "summary": "Driver attempts to overtake KSRTC bus, crosses divider near Makali and hits truck, leaving husband and wife dead.",
+   "author": "",
+   "url": "https://www.deccanherald.com/india/karnataka/bengaluru/event-management-couple-killed-in-head-on-collision-in-bengaluru-4239832",
    "publishedAt": "2026-12-02T12:59:00.000Z"
   },
   {
@@ -8917,6 +8950,17 @@
    "publishedAt": "2026-12-02T12:09:15.000Z"
   },
   {
+   "id": "b71641816e",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "India",
+   "title": "Warren Buffett, the billionaire investor leaves behind a legacy that'll keep compounding",
+   "summary": "THE TRIBUNE, India’s oldest, daily English-language newspaper, was first published on February 2, 1881, in Lahore (now in Pakistan), and save for 40 days in the immediate aftermath of Partition, has ...",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/india/warren-buffett-the-billionaire-investor-leaves-behind-a-legacy-thatll-keep-compounding/",
+   "publishedAt": "2026-12-02T12:09:00.000Z"
+  },
+  {
    "id": "42f34130d1",
    "paper": "tribune",
    "section": "nation",
@@ -9137,25 +9181,14 @@
    "publishedAt": "2026-12-02T11:54:31.000Z"
   },
   {
-   "id": "ceb76e4bac",
-   "paper": "deccan-herald",
-   "section": "nation",
-   "desk": "India",
-   "title": "Across communities, united by Konkani music",
-   "summary": "The first World Konkani Music Mega Convention in Mangaluru featured a record-breaking singing marathon celebrating the language's rich musical traditions and dialects.",
-   "author": "",
-   "url": "https://www.deccanherald.com/india/karnataka/across-communities-united-by-konkani-music-4239703",
-   "publishedAt": "2026-12-02T11:54:00.000Z"
-  },
-  {
    "id": "312a6ee346",
    "paper": "financial-express",
    "section": "markets",
    "desk": "Markets",
    "title": "Tesla-SpaceX Merger Talks Heat Up: Will Elon Musk drop a hint at shareholder meeting?",
-   "summary": "",
+   "summary": "Tesla and SpaceX shares got a lift this week after reports that the two Elon Musk-led companies are closing in on a merger.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX25pQTRnUW5hT3RDWWt1OHVISmxISzN1bFpTWTVmUjluVDNGOGU4bEx0bmNsdEplWndpX1p0endxc295R1RJV3FjWm9TYnNvREVkRTZCQXpmNzZEYVJSWm5CbWpDRmcwd0dpSG5NQWRDdmJ1MjlVeF94MjQ4WHlqZXVERWlZWWhGcTVZWjl1OHRpNXVwVkhCQzBrTERTaW9xQl96OC1mdDczWVJKUkJVT2lKYnV2cUVTZGM4UzZfUk8yb2doaHVmUW5FMFdOQ0NxM3VrSE9n0gHcAUFVX3lxTE1aOHhTYU1md2w1VWtCTThWTVJidlc0OTRwQ1dmMzNURlMxQVczaTZZU1lJaV9NRnhBUUVzTHNqREVpTk5KNDVTTjhGYVVOV00zS2xWbEhXNmN6SHdOb0Nvb2ZRMTBiS3lzSmlHMWhFT1BmQkV2V2l2OUJEWlVhNWZ2TlJzbE5ZTWxpWFlaOXNpODQ1elhxNUhCdVlPSUUxM0ljWExOdzIwRXYyekNEUVp6X09CV1lQNnZqSy1EQ3piejZPRmk1bzM0VDlRcU9RQVhRSHNObGhWRThaREQ?oc=5",
+   "url": "https://www.financialexpress.com/market/global-markets/tesla-spacex-merger-plans-will-elon-musk-drop-a-hint-at-shareholder-meeting/4399947/",
    "publishedAt": "2026-12-02T11:53:43.000Z"
   },
   {
@@ -9621,17 +9654,6 @@
    "publishedAt": "2026-12-02T11:22:53.000Z"
   },
   {
-   "id": "02effd7f2d",
-   "paper": "deccan-herald",
-   "section": "nation",
-   "desk": "India",
-   "title": "Waris Punjab De expels MP Sarabjeet Khalsa for backing women's quota-linked delimitation bills",
-   "summary": "Chandigarh: Akali Dal (Waris Punjab De) leader Sarabjeet Singh Khalsa, who was among the nine opposition MPs who backed women's quota-linked delimitation bills in the Lok Sabha, was expelled from the ...",
-   "author": "",
-   "url": "https://www.deccanherald.com/india/punjab/waris-punjab-de-expels-mp-sarabjeet-khalsa-for-backing-womens-quota-linked-delimitation-bills-4239583",
-   "publishedAt": "2026-12-02T11:21:00.000Z"
-  },
-  {
    "id": "4a86d8395a",
    "paper": "economic-times",
    "section": "nation",
@@ -9868,9 +9890,9 @@
    "section": "business",
    "desk": "Business",
    "title": "Inside the TSF Group: 4 listed “TVS stocks” untouched by family feud",
-   "summary": "TSF Investments, Wheels India, Sundaram Finance and India Motor Parts — are separate from the TVS family feud involving the Venu Srinivasan branch.",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/business/industry-inside-the-tsf-group-4-listed-tvs-stocks-untouched-by-family-feud-4399887/",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQjZYa3FPZ2RTeHA4NGhJcG94VkljdEJLSzc3ZGpRU1B5XzFtT2pXOUtZaTA4UXQ3cEdYSm51eEQ0Z1Q0MFRmTldZbUpacVRNTmlGeEZNRm9GdUJ5V25vX0VjVF9qOTVWNEtselJBRG9hTktNVU1zNHNVVi1iQnRPV2lzbUJ2bDQzYmZiTE9QWHdXdjVLQkVBbzE5SnZhM3JLc1hsWC1yTTVqZGxMVEdzXzlXWFJncVN5YXczWTZpcml3M1nSAcoBQVVfeXFMTVZxNGdxVFk3RHVGSXJxWG8zMTVtVnlOZE0tWkJtamExMDBIYjhpRXBpU3dGY0VtSE5ESllXNWhqZ2s3SzJ1aEpSUjFrekhuUkNsNXFJTlJoWlFQRUNNeDF3cFlLM2xOSXlLODlVMElldHZiejFaQU5DUkd6cUhPczFQRzItM1p6VUU0VjZURHQ0b0NzQzZtVkhHc1FGS3dmZzlCS2VEb0N5ZFZvSzljT21zbGJLZi1ob2lOVHAwNTVaNDAyRFR1M3JVZw?oc=5",
    "publishedAt": "2026-12-02T10:59:51.000Z"
   },
   {
@@ -9982,17 +10004,6 @@
    "author": "",
    "url": "https://www.thehindubusinessline.com/markets/market-sell-off-continues-sensex-falls-852-points-it-stocks-lead-losses/article71768795.ece",
    "publishedAt": "2026-12-02T10:55:12.000Z"
-  },
-  {
-   "id": "4a6e18568d",
-   "paper": "financial-express",
-   "section": "business",
-   "desk": "Business",
-   "title": "Leverage Edu Included in 2027 GSV 150 List of Education Companies",
-   "summary": "Companies operating across the education and workforce development sectors have been included in the 2027 GSV 150, a list compiled by GSV Ventures that recognises businesses working in learning and ...",
-   "author": "",
-   "url": "https://www.financialexpress.com/business/leverage-edu-included-in-2027-gsv-150-list-of-education-companies-4400279/",
-   "publishedAt": "2026-12-02T10:55:00.000Z"
   },
   {
    "id": "325fb9d644",
@@ -10286,10 +10297,21 @@
    "section": "markets",
    "desk": "Markets",
    "title": "Nomura sees 26% upside in this NBFC with multiple businesses; initiates coverage with Buy",
-   "summary": "Nomura initiates coverage on Aditya Birla Capital with a Buy rating and Rs 520 target, implying 26% upside. The brokerage sees growth potential across lending, housing finance, life and health ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/market/nomura-sees-26-upside-in-this-nbfc-with-multiple-businesses-initiates-coverage-with-buy-4399876/",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOWNyNkY1VnBhWFFzSlllQkhxQ1pEd1B4bjF2VWVneG9RQUtCZ0JfcnBzbjl0YXE5YU5rUVFzMnlRdG5YakFqWTRKcnBKVnVmejBXUExmdGRDSjQ0UzVhaVpuaVNqY0lCMG10aWZpQnJOM09CalRtY1l1RGJjcGY2TnBuOG4zTTg4QS1fcWgzSnF2eEhHTmUycngwSldHZFpDek9udkZGWEREWUw2ZW1kVk9YMjhJU3B6ZFJiaGU1T0VPNUxQRWM4N0JBMUtxZVltV3fSAdgBQVVfeXFMT050MzJFSHpGVDYtOEpsUWFuODNZVnhFZTlVbnkwZ0ZRN2R3dEhPVXlLQ2RhVFQweFo3YXk5SlpaOUpjZlVWR2hZUkt6SUF3Y2VfdDlLLV9Tc1hPRkRIbThHOXJDeFBNd2gxejY5RkVnVW43Mm9OMGNrZWJJcHUwQWZaOHVKMEp4OHlaTlRLQUZEeHp3M1RrVmxfem96eEozRTE5ZmY5RDZjb3R1eDdGazNua1U3SGxSeXl4TlUyaHU5THB0WDhVS01zaDNtMnExN2JCZ2ZkWkd1?oc=5",
    "publishedAt": "2026-12-02T10:28:30.000Z"
+  },
+  {
+   "id": "4cfb8003a0",
+   "paper": "indian-express",
+   "section": "sport",
+   "desk": "Sports",
+   "title": "Gukesh vs Sindarov Highlights, Game 7 World Championship: Sindarov holds Gukesh to a hard-fought draw",
+   "summary": "Follow live move-by-move updates from Game 7 of the 2026 World Chess Championship in Geneva as D Gukesh plays for survival vs Javokhir Sindarov.",
+   "author": "",
+   "url": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-7-live-score-updates-world-championship-10988649/",
+   "publishedAt": "2026-12-02T10:28:00.000Z"
   },
   {
    "id": "d1507de0de",
@@ -10334,6 +10356,17 @@
    "author": "",
    "url": "https://economictimes.indiatimes.com/industry/energy/dhruv-sharma-on-bengals-solar-future-et-bengal-ascends-2026/videoshow/136369591.cms",
    "publishedAt": "2026-12-02T10:23:00.000Z"
+  },
+  {
+   "id": "2f0a96bc4b",
+   "paper": "indian-express",
+   "section": "nation",
+   "desk": "India",
+   "title": "Youth Congress defaces Kanimozhi Delhi home, Pune NCP-SP office; targets rebel TMC MPs",
+   "summary": "Congress youth workers on Wednesday launched a protest outside DMK leader Kanimozhi's residence in Delhi and painted 'Ghaddar' graffiti outside her residence.",
+   "author": "",
+   "url": "https://indianexpress.com/article/india/congress-workers-deface-dmk-mp-kanimozhi-house-in-delhi-traitor-graffiti-delimitation-10988401/",
+   "publishedAt": "2026-12-02T10:21:00.000Z"
   },
   {
    "id": "e536d78e95",
@@ -10462,9 +10495,9 @@
    "section": "business",
    "desk": "Business",
    "title": "Shops, offices, pod hotels: Anand Vihar Namo Bharat station may get a commercial hub",
-   "summary": "",
+   "summary": "NCRTC invites bids for a major commercial development above Anand Vihar Namo Bharat station in Delhi, offering shopping, dining, offices, entertainment, and sustainable features close to commuters.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMVhVMkF5RFdDZ09SZXlia0I5ZGZXZ3kwZjkyS1hpU2JHeVh5LTRZMndtTFY3TC1rV0U4TS1CTnJuM29zbGN3NG8wR1lWS21uUDV4SnBheFJ3TkM4Q3VJT1ZvMTVwTFRpcnljaFkwUFBGVXV0bkwyLVNTQzhQa1h2eHFQcVM1R1JISklMMEZWd2ZXem1lSUQyeTBLYURGOGxYSkpMV3ZIcFA2VTB4WUZHMFJFek1fT1NHUlFuaWE0UzNWVGkwdjNjejlmeEUyajNHU3RFRzdGQlA3RENGRU9TNUNacU9OaWfSAecBQVVfeXFMTjFYVTJBeURXQ2dPUmV5YmtCOWRmV2d5MGY5MktYaVNiR3lYeS00WTJ3bUxWN0wta1dFOE0tQk5ybjNvc2xjdzRvMEdZVkttblA1eEpwYXhSd05DOEN1SU9WbzE1cExUaXJ5Y2hZMFBQRlV1dG5MMi1TU0M4UGtYdnhxUHFTNUdSSEpJTDBGVndmV3ptZUlEMnkwS2FERjhsWEpKTFd2SHBQNlUweFlGRzBSRXpNX09TR1JRbmlhNFMzVlRpMHYzY3o5ZnhFMmozR1N0RUc3RkJQN0RDRkVPUzVDWnFPTmln?oc=5",
+   "url": "https://www.financialexpress.com/business/infrastructure-shops-offices-pod-hotels-anand-vihar-namo-bharat-station-may-get-a-commercial-hub-4399857/",
    "publishedAt": "2026-12-02T10:11:17.000Z"
   },
   {
@@ -10693,9 +10726,9 @@
    "section": "business",
    "desk": "Business",
    "title": "Inflation vs growth: Is RBI poised to front-load a 50 bps hike or opt for 25 bps in Dec?",
-   "summary": "Will the central bank raise the repo rate by 25 or 50 basis points amid rising inflation and strong GDP growth?",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/business/banking-finance-inflation-vs-growth-is-rbi-poised-to-front-load-a-50-bps-hike-or-opt-for-25-bps-in-dec-4399829/",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRW5GcGs0eHFjYU5aM0FLeExtV2JQSEZGVUI5Y1g3TTRfUTFvYW1QMHpnUXZsall3UWhrRzcya1Z6RVlLRHJaRmFBTkN2SG1Ba0J0OVpUTEN1Y0g1ZFV3ZDh6Wk5GYWtKaWsxZmctZzZuN3gzd3lqNUpaNFctd2RfNDJsQk9oeWJFdEdhTWtLS2xvM3U3dlJUYTNZYmV0enRlcUVPNkRYQjBZMFp5dUNmUHJOeGJ2Mk5WSzhsaXFvVi1sU18zejlHdmtoeE5BNWVJeVRDNklKQURYdHA2aHliUEp5YUhQZXFE0gHvAUFVX3lxTE9TUEVJUm5YOC15YVg5TzlyNE5CLVdQemw0azdGbjZpdi0zZWFPcVJKaTFCZTIwUVZ3cWZCV0UyZnF0a0RFN0FJeU9xOE9fcnB3M2d5WlRXbjBNWXRCMm9vSXgwX1RQaTQ4TF81cnN4S1lKYXFGX2UzLVJaTU0tQ1BuSDliSGlTT3dlbHp0R2FtaXdNeS1mUVNrVFMxd3R1Tmo3b2hwek1UZkZ2QnFyc3gxdjF0UUJZRXhiR1A1aGY4c2xYVEMxV1Mwd25fdmdNSTBCcjZXNmNzZ0VPSTZsZVo4UVN6cExuUjlNeFRDZlAw?oc=5",
    "publishedAt": "2026-12-02T09:54:39.000Z"
   },
   {
@@ -11012,9 +11045,9 @@
    "section": "world",
    "desk": "World",
    "title": "Warren Buffett: The oracle who never lost sight of the ordinary",
-   "summary": "",
+   "summary": "Warren Buffett lived by this philosophy, building wealth patiently, nurturing lasting friendships and eventually giving away much of his fortune. The billionaire investor, widely known as the “Oracle ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeVZrY0RLUGx4RVVHUEstclFkY0NKWEJMQ0ZVQ042Q09KcEpJNVZ2dVplajRSQWhRSEY2eVZ0RkZBejhDT211elJ3TVpBUkVudl9na3BFMWFGazA0VGg5U2trdFJCTmlXRlZyWHRkdXFYOXoyOGplYUlMVXZPWXd4ZTdJTnNfUUl2aGlBX3hGNjR1by0xUW5iVnRzMEZQV0xPMmlaTE1R0gGqAUFVX3lxTE15N3oyMkY3ejdmY1hSaUs1TU9KQzl4cF94TG9VWHN5RHUyQTJDb3IwQzhfN0w1ZEZCWE9CYUhOME9iRk44VnFPSFR1VkpvQ25GY0VNbFFpQkgtRFgyTjN5TmRGTjVrLXpBV0xYRDBhWHliYkVGN3I4aG8xWGdhNEVlbC1ySmt4MVpBVlNHYWl0ZFFvcThBMU45VkZOOFZsYmJ3NHAxZkxiNjF3?oc=5",
+   "url": "https://www.tribuneindia.com/news/world/warren-buffett-the-oracle-who-never-lost-sight-of-the-ordinary/",
    "publishedAt": "2026-12-02T09:33:45.000Z"
   },
   {
@@ -11408,9 +11441,9 @@
    "section": "world",
    "desk": "World",
    "title": "Pakistan’s food insecurity crisis deepens as up to 19 million face hunger during lean season",
-   "summary": "A recent Food Security Outlook warns that crisis-level hunger could persist until May 2027 across large parts of Balochistan, mountainous and rainfed districts of Khyber Pakhtunkhwa (KP), and parts of ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.tribuneindia.com/news/world/pakistans-food-insecurity-crisis-deepens-as-up-to-19-million-face-hunger-during-lean-season/",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT01OZ2t6TUJsZnRET3VMZ1pXVE5FRThWYXdQbnM1TDlZdG1WUWZhdm0xcUV6NFowYUVLbUtqRHFEYTQ2S01KRDVPcVBXMG1QYXFibVBIbzdHaWVvMU5YcFlZM2VWQUUwT1N2Q3ZGOXlyaEhDcXQyb25BUDhVMEdYWGRmaG5BRU9Ga3JDUjZBZE1Rd2RCdGJvV2FlaUE5Ty1wcGhvX1ZZVXg1MVpLUnFKQ01JY1poR3pqdHJwWlRUM2Q3STZIUW5HeDdMRF_SAdABQVVfeXFMTXN3Y3Q1d3I4TEdveEo3U0l2MktNWkV3Y0ZxV0x3Q2t6WVNqZ3FrUUlzdGRCeWtYdm5hcXlVYWxBeG1rVUN4M2V4ODNZd2tNRkpKTjlZUG55dGpxek42aUZ5VFVOdUdZdlIyRFpPT1pPV25weGF1V3F1TU1DRUxsUWR4NF9VSy1fcmZRR3BYNnB1S1ZCam1RZzhMRlliSHgyZnRaZm1Fd1h0UmRIcDdUcHN4SjBrRW01U3ZRdlY4TTFqN0h3UFdweGkyaVREZWVkQQ?oc=5",
    "publishedAt": "2026-12-02T09:07:15.000Z"
   },
   {
@@ -11705,9 +11738,9 @@
    "section": "nation",
    "desk": "India",
    "title": "'India making steady progress towards better health, greater equity': JP Nadda on UNDP report",
-   "summary": "As India entered the high human development category for the first time, ranking 127 out of 193 countries, Union Health Minister JP Nadda on Wednesda ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.newindianexpress.com/india/2026/Dec/02/india-making-steady-progress-towards-better-health-greater-equity-jp-nadda-on-undp-report",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZm5FOHZHT0VTZFNiMFJiNGozdWxZZVZWRDZCQ3VrNC1kVWlMamVCZXdVSUg2UmI4Q3Y0TTFJOE1ETjQ2SlNYNUlObHNYWERzM082WUZMbGRSdC12ZGg3dmtSZnUySmJQdHloTlc4cU13c05ubHdNN3M4aV8tb2Zsdkxody1SeDNzLXNoUHl4VFN4YndWY0pJdjltNHNBaS1uUFlZa0RycFI3ZkczcjZSSGNER19vUEpfSEV1WFJCMlFHU1o5YmJGLUNaYnJESzU3Q3dZMmJTONIB5AFBVV95cUxPVjdXR0xvYldsdDU5cmJHQ1JvR3dKeXc2andVUU5mOUNGVEhoa0V3b1NCdGVVemNMdUtkeGc2ZlpGUms3QUJZbzh3aXpYSGpHeF80MUpTQ2lyXzg4ZV9LR3BIZTh5NmxmTlZsS2pzejgwYkdpM09BQ2hOcGVqT3YzMXBXTVBHcEdmUnQ2S1JiUXlsRE5WYzctbFBmSWR1dV9nN3V1R3RyYXA4X1U1Z3FJMngtQmQzSW50cFNIZlBEaUlIaW1DVThHdFBaaFhQSFFfaWxoaWFwZWx0TTlKQU1RN2tMQTc?oc=5",
    "publishedAt": "2026-12-02T08:48:24.000Z"
   },
   {
@@ -11826,9 +11859,9 @@
    "section": "nation",
    "desk": "India",
    "title": "BJD extends support to 132nd Amendment Bill, rules out political alliance with BJP",
-   "summary": "",
+   "summary": "In a significant political development, the Biju Janata Dal (BJD) has decided to extend its support to the Constitution (132nd Amendment) Bill, 2026, following the Centre’s acceptance of Odisha’s ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0RsbThURDJGZjFMVTJ3RVF3aHh5YkJrNnpFdnZ2RG9va2l0ZWtVaUt6NS1xSzVDVUtTMGRFWTMtZWo0REVaclowZ25jTEllZ21GN3JoOWdYM1BKVTZvMGdDZ25ONXNDc3h3Q0F1NTR1TnBsYUQ5RnRIUExFSnZrMHh3Yzl5NTFrNVdlT1lZSW4tLWhlRmhxTGVrLUZsS2t6czlIVWwtX1hlZDhMLUQ5MVVlei1PRlFYTkpxT0h5a9IBwwFBVV95cUxPVlZxbXh1M1RZcXhxeFlqMnlhWUs1bUZIS0ZYdzhGQmFvRVlOc3Z1T2RhQjFZZHBzajNzRUlEYWd2ZWRqUkJPbGlqUGd1UzF2UWZtdTBRNmVvTGlCZ1NyYkY3ZW5TdVRFNzN3Ql9oV0R4YWZDTkprMEZxSEgtY0xVSUVRMkhMclg2OEhqd01RNjUzOGJ2LXBLZFVhSVkzR1dvcjN2a2RlN3RLS3BSVldER2dUb3JJTTlKdlpPMnFFeHNVUGM?oc=5",
+   "url": "https://www.tribuneindia.com/news/india/bjd-extends-support-to-132nd-amendment-bill-rules-out-political-alliance-with-bjp/",
    "publishedAt": "2026-12-02T08:36:42.000Z"
   },
   {
@@ -11892,9 +11925,9 @@
    "section": "nation",
    "desk": "India",
    "title": "No question of allying with BJP but BJD will back Delimitation Bill in Rajya Sabha",
-   "summary": "Party cites reservation for women as key reason, says Naveen Patnaik convinced Amit Shah that seats be increased to 32 instead of 31 ...",
+   "summary": "",
    "author": "",
-   "url": "https://indianexpress.com/article/india/delimitation-bill-rajya-sabha-bjp-bjd-10988151/",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLVhjbV9hWjU3VVFza19pMFAwa0g1dVZaWmdyQ1JxM3daS3ZsdHdjUFZJTXNYRUx3N0xLTXdEdm9Rdk5VR1NtaDExcXY2aUtKQXpGQ0xIZXZmenhsSnJuSFBDTUxuc3hCd1pyWHVsbXQ3Rkhwb3NmVnhMZzJibmd1VHN2OVJ3QzF4eVB2SGJNYlHSAZcBQVVfeXFMUGxETnR2dmluQ0ozc29sZ1JvOFdWZ2g3UUZSU1lobk1WRjBNcHdSMlEzU1k1TmswNTJpZHN2bHk0VlR3Y2puazdfMVZqZ1JQR04tampBTmRCcUhHS2RvX25SanpiTWV5bEwtYXZNTHNvcEZPY3VIUEpMOFFTVmswN05VYTc2Uko5TFJZMHFSUnRFSVAzZkRVWQ?oc=5",
    "publishedAt": "2026-12-02T08:33:43.000Z"
   },
   {
@@ -11980,9 +12013,9 @@
    "section": "nation",
    "desk": "India",
    "title": "DRDO initiates development of tethered UAS for battlefield surveillance",
-   "summary": "The Defence Research and Development Organisation (DRDO) has initiated a project to design and develop a battlefield surveillance and targeting system based on a tethered unmanned aerial system (UAS) ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.tribuneindia.com/news/india/drdo-initiates-development-of-tethered-uas-for-battlefield-surveillance/",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNck81MEJWa2ZFbHRLM2VYVV9FbEYydlllUlRNSEg1LUF1RnVQRDhZbE93MG5iWDVrSVF6dk94ZXgxRTFlSzhoMWhsT0xLa1ZmR3ItcDB1ejZnNF9BYldaUHFZLVRpd3p4NHdVV3h1OG5WWGtEeE4tOE9wWGw3UXB3clBHOGFia2pTekhBOGxXUDh2dGI0Y19KTVo4UGhXMVk3THdFeUJFbVpSUl94UUpyWVN30gG2AUFVX3lxTFB3ZGdFdWJkdU1GSWVxOXUzUUFxMlhlM1d0OVpuX0JWamd4eHhmdjFqcVI2djcxaVJlcWJ6eldzOHlqX2dRRXJhNXMyZC1ERERFYUNJSFFTS2xncE5SLWxsdHdGbzlmUHdrUnJiYllqV1dHb0MyeG9Dc1NueVYxOE1UX1o3cDR6Q3RmMXZud2dyaUszU3pGU0JYZmM4bGFtRmtTSmV4SnlJTXZ1WFI5Tkg0TjdNV29B?oc=5",
    "publishedAt": "2026-12-02T08:29:44.000Z"
   },
   {
@@ -12138,6 +12171,17 @@
    "author": "",
    "url": "https://economictimes.indiatimes.com/news/politics-and-nation/tamil-nadu-first-stalin-rejects-congress-charge-says-dmk-backed-delimitation-to-protect-states-seats/articleshow/136365740.cms",
    "publishedAt": "2026-12-02T08:19:49.000Z"
+  },
+  {
+   "id": "1b06a6429f",
+   "paper": "new-indian-express",
+   "section": "nation",
+   "desk": "India",
+   "title": "Congress launches sharp attack on Dehradun MLAs after RTI reveals Rs 40 crore unspent",
+   "summary": "DEHRADUN: With Uttarakhand’s 2027 Assembly election approaching, fresh scrutiny is falling on the work of sitting legislators and the development projects under ...",
+   "author": "",
+   "url": "https://www.newindianexpress.com/india/2026/Dec/02/congress-launches-sharp-attack-on-dehradun-mlas-after-rti-reveals-rs-40-crore-unspent",
+   "publishedAt": "2026-12-02T08:19:00.000Z"
   },
   {
    "id": "31d7037cd8",
@@ -12376,9 +12420,9 @@
    "section": "business",
    "desk": "Business",
    "title": "L&T bags Rs 5,000-10,000 crore order for Bengaluru airport’s Terminal 2 expansion project",
-   "summary": "",
+   "summary": "L&T bags Rs 5,000-10,000 crore order for Bengaluru airport's Terminal 2 expansion, taking its passenger handling capacity to 45 million annually.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdXl6NnBWOU90NjR6NkN0X01lSUNjd3RUamVoMk5Vc0dZcnR3bHVya3BwMVhqYjA2cjgyMW5SSk5VSmFPeDBGV1BibFZHZ0w3WG9XSUFFbmN1WVhTYUZ5c3JqQTcyb2NOclRoVUFUUnlaVmZIeXhLaTlxOURxZ2dmUWZycTd0aXJsY0pOVUV1SV9nc2xwaEphWFFnYU0zMXhOZzlUeU03WXR5bFJPaFA2S0taU3ZBd2FLZjg2amczVmVvTmp5bDBiNnU1VHdCNEc3QzQtcFBsMGJpNjYtb2VWUzl30gHoAUFVX3lxTE4xSXRLRDllMFozTmNxVE1wdS1veWtEbFZuNDRKZWs2YjBLV0FxNXZPSFlCdEtLMGJ4T2tqNVhTdURrZUJnS3V6TUtTOXhuOHlzOVdMakJzWXUwNHo2dng0eVBlNzRhd0hoNVFnWm5nQ1cyaV9WVmtrSV9Uc0JKNHNzbWJPbXNvTHpLbGR4Xy1MbVM4aGdpazlObFIyQVVkanVVQ2xhZG9kb1BQZkVRTjFtRTV4Q3pEVThtcHNxRlphZ1FBLWQxajBEckRkaGxLVTRNamk2aEw0UHFWVHgtVjZnejd3V3I5X0U?oc=5",
+   "url": "https://www.financialexpress.com/business/industry/lampt-bags-rs-5000-10000-crore-order-for-bengaluru-airports-terminal-2-expansion-project/4399722/",
    "publishedAt": "2026-12-02T07:57:25.000Z"
   },
   {
@@ -12486,9 +12530,9 @@
    "section": "markets",
    "desk": "Markets",
    "title": "Kaynes, Dixon to Syrma: Why Jefferies flags higher capex & backs component plays",
-   "summary": "",
+   "summary": "Jefferies flags rising capex and delayed returns for Kaynes, Dixon and Syrma as India's electronics component manufacturing sector expands under ECMS.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWp4NXZjS1FmZjlZUGpFTU9odE1LMUJka1V3NnhVMnR5Zm5xS0hiaVlKUkNIN0hmRFJWWjMyYnN2dW9jampDcTRRRDZ1LWFRQldIenV6WTVTRGtNTUliUnZPTG9UQ0dITG9vTzBnLVplQk5MeFI5N1BtYlhfQ3BkbHdyMjBWdER6bU5YN0tqdms1RjV4bjZLRkdRNUthVWRkVVQtWUJ6NThfbU9XcHFiT0FDT2N2Y0hWY3NTQkQyNHpJbnpIck9CStIBzwFBVV95cUxPNnBNV3VLU0J6U2M0c1lEb0JFXzUtUHhTeVp1WUtEaVNwcW1jSUo5dHpKNUZQTTI2Z2ZZN21tdTRmaVdJYlBTWC0xS2xLWHpLSDBSZkg5dmdPR0Z4UFZOOFRUMC1zRDVYVHBwNEMtWFJBbjJ5ZFQxZ3NSbWpfMDRUTGFJNVdjQmMwVThlY1RDZjZIcUVRMXhSTDlNaWdWRUxVUVRhYVZTLUtRODd6Y2RqWG96RTdjcVRlYTB6MktGZ3liWElLOU9LbV94eXFBQkk?oc=5",
+   "url": "https://www.financialexpress.com/market/kaynes-dixon-to-syrma-why-jefferies-flags-higher-capex-amp-backs-component-plays-4399682/",
    "publishedAt": "2026-12-02T07:50:32.000Z"
   },
   {
@@ -12519,9 +12563,9 @@
    "section": "markets",
    "desk": "Markets",
    "title": "8 ‘Buy’ recommendations by Nomura with 10% to 43.5% upside potential",
-   "summary": "",
+   "summary": "Vodafone Idea, Indus Towers and Tata Steel feature among Nomura's top stock picks, with the brokerage seeing up to 43.5% upside.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORnA2bjAxVzNJS1hNTjJYTlByRU9QSTVxd2loa1U5N3BFbU5PRGstNTJQQ3cxM3ZFOGRzSklyQmZpaGhiNk03Wjl1NVRfUWJ4ZXFXWVhaSUVsOTlHWFNPVTMtMjQ1ZTNROEVCQnhRVF9rNVEzZGR4R3JUOXYzdXM5eHJ3TnRoSV9udFRrc2E1aEJQQkZfOGhib3FCR0lYdVZydm1DenoxWU8xcEx4ZTdSdm9STdIBugFBVV95cUxNeHEwNXFvZkpndHhvVDVISHhqbjR6U0dEclNRMzN6ZFNBR0p3NFZQZEY3WHRoVEhtUVpKa2FwR3BTVXpBc2lYMVR4Qk45aFdJMDc3TzAyZm8wbmNudTViQUdEQ1hmRV83bzREZGozQ0pvMU9jTUZMZjVMNExmeGdYenBIOWt5NWN3b1ZqYWVCSUJxeFBRZ0VFZnE1SjJVZXlkTi1lNUx3UlNjS09PWW9mOHlxTHlIWnE1LXc?oc=5",
+   "url": "https://www.financialexpress.com/market/8-buy-recommendations-by-nomura-with-10-to-43-5-upside-potential-4399714/",
    "publishedAt": "2026-12-02T07:48:40.000Z"
   },
   {
@@ -12701,6 +12745,17 @@
    "publishedAt": "2026-12-02T07:33:16.000Z"
   },
   {
+   "id": "99a2811f2e",
+   "paper": "financial-express",
+   "section": "markets",
+   "desk": "Markets",
+   "title": "Monomark Engineering (India) Share Price Announcement",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaG1xY0dZWXRtY1d1eEdHbTZJN0hEaUtPbWRRLVl1ZlJ0Zm9pMVVJNkZYQ1RQc0s3UWM2RkdiYjc2Vkt2WmdBSWZvLUtXUDVPSHZsZ3J4dENaSXBsTzNTMWVUQUx0d1JTaVRqclFCNzJkZ3RYbDdpYlZBZnh5ZG1jbDFJYWtGVVJoWmp5NFQ2aGE5TWpGWG5DLXdmV0ZoNjQ?oc=5",
+   "publishedAt": "2026-12-02T07:33:03.000Z"
+  },
+  {
    "id": "c12f9c38da",
    "paper": "business-standard",
    "section": "markets",
@@ -12761,9 +12816,9 @@
    "section": "markets",
    "desk": "Markets",
    "title": "EMS stocks: JP Morgan upgrades Syrma SGS, Avalon; names Dixon, Amber top picks",
-   "summary": "JP Morgan has turned less cautious on two EMS stocks after a sharp correction, but Dixon Technologies and Amber Enterprises remain its preferred bets.",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/market/ems-stocks-jp-morgan-upgrades-syrma-sgs-avalon-names-dixon-amber-top-picks-4399701/",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFI2Qk1PclE2MmpXRVdpUGUxbXFFa3ROZkFJazVzN3R1SnAwRGN5WWQ2eGR2anlraVNnS1pad2VIY3FYTGROVGNRWFAtTW5qYkZ0UURFYXJuMzBzS1ZXRm9sMDN2WGRid2tkUjRoa0ZXRWhEV2dJRGNQSldBbFd5SU1JUDRlcnJlQzl3U0ZVZFJXUGxCX3QwamRXb2I0MjFDVUJ6NTVLcVJzLWxoSXlneU5KN0s4SFpDczM1bklaZznSAccBQVVfeXFMTmpLZ0FRVm16MThUUXlBTEo1dWNCSnRpYnNmYTVFZExMWHRsTEZ2bUVEQ3F1R2xya2QxODBzSTlGMGxTRTZuS1NYcW0wTzNIeXJ4S3N1bUlnRThzSFZINkZNa0dFcFJMbmlhN1VySUNGUmQzb0doVHZKNHJZTWYtM01BSG1qS2gwNmxuc2V6REJneTZGTEtxbFM2N1VWQWJKRWR1dmpsRE9IQVhMVWZYYTFpUHlib2dTd1FRT25XSVRtUm5LU3o3OA?oc=5",
    "publishedAt": "2026-12-02T07:31:20.000Z"
   },
   {
@@ -13234,9 +13289,9 @@
    "section": "nation",
    "desk": "Explained",
    "title": "Nvidia to SpaceX, why tech giants want to take data centres into space",
-   "summary": "The interest in orbital data centres comes as electricity, water and land availability on Earth are major constraints on the expansion of the AI industry. Are such centres feasible? What hurdles do ...",
+   "summary": "",
    "author": "",
-   "url": "https://indianexpress.com/article/explained/explained-ai/nvidia-spacex-why-data-centres-into-space-10987933/",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUGxla0ExcFFibmsxVFBjVGw3a2RYNWo5RTd6Z2Vrb1c1akd6bmhwQlZtZ1AwdEFPNHVSYW0yRUlQZWJUTTBxQUk3QnJIMkc1bm1UUUNFM0FKYlZtRXU0MGZZeTVoNXJoQkl5SGVWMUxMYW8zT1hVc1BtMkZmNVJKLXNYSEJvcEdYRG1MSHZSMHdyWWxCWHlFbjZpMGtJSVUtUGdjUGNKRE1rdno00gGzAUFVX3lxTE42eVRzVEpaX2N5M3NDN1RxV3RpeTVHck4wY0t3LVBoeHFGRW5ERG9TRnU4WTVtOWc3elg3VjNrTGdQY1Y5SHhmQjRBRXZVbUpDUjRCMGYzU0xiV0VBdnNPNWZsYzNLeDRveUt6OFlPbDhnSDR5MzY2MkJ1R244anF0LTEyWnh0V2o3d0VuYkpHY2Q3bmpaNkJZejRiUW02ZTdqRzlPR1JoWTVtWkg4Q2RrRWs4?oc=5",
    "publishedAt": "2026-12-02T07:09:36.000Z"
   },
   {
@@ -13801,17 +13856,6 @@
    "publishedAt": "2026-12-02T06:18:09.000Z"
   },
   {
-   "id": "8c21752f06",
-   "paper": "indian-express",
-   "section": "nation",
-   "desk": "India",
-   "title": "Delhi lawyer kept notes indicating transactions worth over Rs 150 crore: ED to court in betting app case",
-   "summary": "A 43-year-old Delhi-based lawyer, who was recently arrested by the Enforcement Directorateon money laundering charges in the Mahadev betting app case, allegedly maintained handwritten notes indicating ...",
-   "author": "",
-   "url": "https://indianexpress.com/article/india/delhi-lawyer-himanshu-shekhar-mahadev-betting-app-ed-notes-150-crore-foreign-trips-10988706/",
-   "publishedAt": "2026-12-02T06:15:00.000Z"
-  },
-  {
    "id": "8e5b453170",
    "paper": "times-of-india",
    "section": "business",
@@ -13889,17 +13933,6 @@
    "publishedAt": "2026-12-02T06:08:11.000Z"
   },
   {
-   "id": "ea30252215",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "India",
-   "title": "Man kills father with spade to avenge mother’s murder in Jharkhand",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaVZyN01yOEJsdTZfc0J1ajlPQ0JMQ0pqZnlTMC0zYk1KelBZalIzY1BVSkRUdjRlNFplVUtVVkpBZ2ItbWw3eU04MWNhclE5bkY3WlQzSUE0QmtZR1JXRlMydjRZaXBOT1AzQmliU1FVNHZ0NDlMYTZaVmFXaXpLQ01GVWhDSWw5Zk1MZWdhcjd5VXU2NnF0Ymk3UHYzbXl5amlyQjE1cGZEQdIBrgFBVV95cUxOdHlQWjRfNVAwYTRNOWN4RGl0OHRUdjFfelc0enladWJtN045VUVoRTg0QlNVOUZyWFdvV1N1YWVjbkswUm5GNWhxNEU0OHpQaFFGeVFMQWRYYkYwbmRCdDZkR2VnNl9JZHhOYUVvNHRkZ3ZkMF9RWlp2T1BQZnVCUHlhTjhRQ1hmZWZPVjBvazlZdXhPYTI4dkV6aFdFZjNJeElUak1hT0ZSUHdiVVE?oc=5",
-   "publishedAt": "2026-12-02T06:07:02.000Z"
-  },
-  {
    "id": "47cef3f013",
    "paper": "business-standard",
    "section": "markets",
@@ -13938,9 +13971,9 @@
    "section": "markets",
    "desk": "Markets",
    "title": "Gold price rises on MCX despite global weakness; silver trades lower",
-   "summary": "",
+   "summary": "In the domestic market, gold futures on the Multi Commodity Exchange (MCX) were trading near ₹1,25,050 per 10 gram, while silver futures were trading near ₹1,53,050 per kg ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLTJXTElPZFdfaUhFeXI0Q2FUd21hZ3dJZlJGSW8tdndLZ1h2NlVyOExONlhHYXNtb3hKc0pjUkk3dm94amZxVGlyVmlHc1hxeVJ1WFA0cVpvMFJINktmb0VvZVBvdDRKQUZCeHhNZzQ4M3NHYndDbkxJTzZEbkdTMzVLdW9UVVl3WjVGVmdlN05YbjViNWpSaElpWldwUWxUek16Z2YyUGR5MmhlUElsemVka295WGVGMjNZWnd3dmFHT3RZS2tzYVE4d2kxZlc5Wk1ZaXd2R07SAd4BQVVfeXFMTUFjM1hVeWtxbjBIUWsxbnB5QjVoUmdydzRNWlhGS0djbjdQQ1h5RFdYeW1rdEZyQkcxWkpHX0lpUlF6QXJSa3p0MWhmRlVTX3pQMEVDdlBGUnNtR2NjZHc0T01WdG9mNTNiUmh4TjFHenBSaUFncVlENVljTE53ZGNJczlrZXFHUnMzNTJrY3pVRGdrYldWQi1EQllfdzNoWmhFWkNycldqNFZXanVRbDRHaGNOQ3hoRi1oWU1DWGRtMG9OdVZHS1pKVElQZGxER2QtdmtqbVRVcVZ3bW9B?oc=5",
+   "url": "https://www.business-standard.com/markets/commodities/gold-price-rises-on-mcx-despite-global-weakness-silver-trades-lower-126120200321_1.html",
    "publishedAt": "2026-12-02T06:00:35.000Z"
   },
   {
@@ -14092,9 +14125,9 @@
    "section": "markets",
    "desk": "Markets",
    "title": "MTAR Technologies share price surges 33% in one week; here's why",
-   "summary": "At 10:37 AM on Tuesday, MTAR Technologies quoted 4 per cent higher at ₹7,317.55 compared to a 1.2 per cent decline in the BSE Sensex. The average trading volume at the counter more than doubled with a ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.business-standard.com/markets/news/mtar-technologies-share-price-surges-33-in-1-week-here-s-why-126120200281_1.html",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOanY5TFV0a25LMGdIajEweWhqTHN6Y2tveFBvTWZnaUZWQ3drQU9iTWMwSlRuZ1BfeDBXVnh6OThodXFETHJ2RmJ3MVFySTVzV2NHLW41Z05yRllfYnpkbFFGdEZNUEpoQlRaYXIwbVVNS1hZWWNPaWxRb0NEaTlvLXlYZHFyVWJId1A5U1ZDcWFSM0xwVS1ZXzFZaEdwVFV3ZHNxLVJYTEo1dlJtdDZDT2xTSzFpQ1lUQUlCdUtqVm1ZaDJTV0HSAcsBQVVfeXFMTkZNTFdQLUFVbXNVNkpQVnlLRUxlTDZxaUREcDJLVGZqSS1YbGNINHZfc3MtSHZDaDRFaDVnSGM2a0VjMW9sSThWUE5iRG03RmJldGZ2alV6cFUwdE5rNXAtZVJUT25oekJSSGMzb0xjQXFIRUFaRGhMUzE1LUk0S1B6VGt4NVhlbTdaeWJKekFyX2t5SWFTRlM3MHByMmpwNGh2RnlOYnVQck1JZk5IYXBuV3loNFk0ZlZkVjNESVlUZjBkbDBhVmQ1QjA?oc=5",
    "publishedAt": "2026-12-02T05:46:13.000Z"
   },
   {
@@ -14162,6 +14195,17 @@
    "author": "TOI Science Desk",
    "url": "https://timesofindia.indiatimes.com/science/discovery/meet-aaryav-srivastava-the-canadian-student-who-built-a-robot-at-15-to-detect-and-filter-microplastics-from-water-more-than-100-trials-later-his-prototype-earned-him-a-regional-conservation-award/articleshow/136342177.cms",
    "publishedAt": "2026-12-02T05:41:27.000Z"
+  },
+  {
+   "id": "131e8730eb",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "India",
+   "title": "Snakes of democracy: Youth Congress targets Sule, Kanimozhi, Owaisi after delimitation vote",
+   "summary": "The political fallout of the passage of the delimitation Bills in the Lok Sabha spilled onto social media on Wednesday, with the Indian Youth Congress (IYC) branding several Opposition leaders as ...",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/india/snakes-of-democracy-youth-congress-targets-sule-kanimozhi-owaisi-after-delimitation-vote/",
+   "publishedAt": "2026-12-02T05:40:55.000Z"
   },
   {
    "id": "c4ee4e303d",
@@ -14345,9 +14389,9 @@
    "section": "world",
    "desk": "World",
    "title": "Foreign Secy Vikram Misri joins 55th National Day celebrations at UAE Embassy in New Delhi",
-   "summary": "",
+   "summary": "According to an official release, the event celebrated the UAEs achievements under the leadership of His Highness Sheikh Mohamed bin Zayed Al Nahyan, UAE President, and highlighted the strategic ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaGEzZmpXa2ctZXJiMFhMc293VGYtelByb0xpaWR4SHdaci01R2s0U2dheXF3T3QySkd3LXJVbk15dU9XMmNocTBxV0VZelEwcmpJQlN5WEdZVWZwLVRQS1c1aXdRTzhkX05HdEVhYkJRckYxMDl4RUZtVWlQNnNiTDZadEZ4ZUdqZmIxQzhkS213dEE5ejFpUzItbGI5b1RxLTBKTnNSek5HekhYU2JVaU9OVWJORzluUU1ZanJYUkUzX2VtUjVlajQzSdIBzwFBVV95cUxOY1UyWmpGdkFLS0JoY2dESHdEa2llVG5vbnc0NXRTd2FTSjRKUnB3cEFpMHRmcmFZN1ZNaXJPSmNrZDZnU3lISEtfclN6d1lnZktRLVU4WTRuLWt3MjV3Q3hvY0Q3ZTV5UTVJU2dDcHZCaWhhdjhHTnpmRS1UTnNNMU1iOFJOc1dNMUNna2F2VTBQMWJWQVRxdmZpUDNINzNQZmxhV2E0eTRpQlpDNVhoMFZzd3NxbHJVUVNwZXhpVHoxemxKa0hnVHcteEtlWTA?oc=5",
+   "url": "https://www.tribuneindia.com/news/world/foreign-secy-vikram-misri-joins-55th-national-day-celebrations-at-uae-embassy-in-new-delhi/",
    "publishedAt": "2026-12-02T05:27:15.000Z"
   },
   {
@@ -14591,17 +14635,6 @@
    "author": "",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWRVU1ZhZXh3dnVod2R3TEhXSk12cUpqcjhzdHZLZm9RVDNfQ1FUSFk5LUZTOExMQTFHUTI4UDc4VGdjaVBmOFNWblhIMGVJVkNfNURqX2pNRTFkY1lDMjhhWWxRS01fWkhHSURJdHdpR3hDWnN5SlhkU2FmT21vQm5JX2VEbWRSRlA2WnlJdXc1VGxtY2lMMWxfTEdwZVhSQmFDekVKbTJoSGhvcnlvOXY5dGdtQm1hbkp3NF9OTWVjemVja1JZbl8xa05RQdIB0gFBVV95cUxNeXlKZ1ZRelQyZWh5MWQ5Z0FFVUt5T3ZqV19Za0ZvUXJfUUVodVoycldPU0M0eGUwWFBZYW51STM3WWwzVkVJYkdHS3hqRXRaY2NkazlyS0EtRHl0dV84Rk42SUxvLTB2bzB5M1VrVkhWZ21wcldwVFlSWVdjT2NEcWtWS2xBOC1xWjY2ekR3eHBnZG0xVVZrMF9nWEYwT19hQ2M4aEJhdE0tckN5MmZqdUxQSDNHOGtNajRTYzVsWHc2M0xya2RBSzFpVUVaUkp5QlE?oc=5",
    "publishedAt": "2026-12-02T05:05:07.000Z"
-  },
-  {
-   "id": "4cfb8003a0",
-   "paper": "indian-express",
-   "section": "sport",
-   "desk": "Sports",
-   "title": "Gukesh vs Sindarov Highlights, Game 7 World Championship: Sindarov holds Gukesh to a hard-fought draw",
-   "summary": "Follow live move-by-move updates from Game 7 of the 2026 World Chess Championship in Geneva as D Gukesh plays for survival vs Javokhir Sindarov.",
-   "author": "",
-   "url": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-7-live-score-updates-world-championship-10988649/",
-   "publishedAt": "2026-12-02T05:05:00.000Z"
   },
   {
    "id": "0a3186c748",
@@ -15187,17 +15220,6 @@
    "publishedAt": "2026-12-02T04:29:37.000Z"
   },
   {
-   "id": "773d77e792",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "India",
-   "title": "‘Listen to me first’: Shah, Kharge spar in Rajya Sabha over delimitation talks",
-   "summary": "The delimitation debate in the Rajya Sabha on Wednesday witnessed a heated exchange between Union Home Minister Amit Shah and Leader of Opposition Mallikarjun Kharge, with the two trading charges over ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/india/listen-to-me-first-shah-kharge-spar-in-rajya-sabha-during-debate-on-delimitation-talks",
-   "publishedAt": "2026-12-02T04:28:00.000Z"
-  },
-  {
    "id": "333d106831",
    "paper": "new-indian-express",
    "section": "business",
@@ -15412,9 +15434,9 @@
    "section": "business",
    "desk": "Business",
    "title": "Welspun Corp shares rise 2%; associate bags ₹1,140 cr order from Arabian Oil Company",
-   "summary": "",
+   "summary": "Welspun Corp shares rose 2% after EPIC won Rs 1,140 crore Aramco pipe contracts; see the timeline and FY27-FY28 impact.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMVRndjhpUWFnRlhSUWo2RExWUW5BNG1abEk4OG1VS0gtckFsaVdEdXdkVWhhcEVCUWtBYW1qVE9VZlZ6cDc1NmF0Wjkxd1pZd2piYlhHZTFPMmdUTGdaMHVJN25aZzFTMGxPV1g2dk9ONHBQUllMa0hzckx0R2dnTDdXQWdtVnNKLU1nZzItdkw1NnN3c3N6d0hzWjVMVEkwcnFNREkyRWNyZVNHNnQyS2l1WUtaQlkyam1pUnFxSWlWMVdFb0k0TTJZM3R3Q3RxZ09uNHRwY9IB3gFBVV95cUxOdnZfaDBnODNWcDQ2aTI0QTdDM05GNHJJVlRXWHZwemNUX0dKT2RtSVZXeWxhR2ZLQ28zMm5ZNUZDZV9WZmhOaHhzbElYOTRzM05laDAxalpjZTF5MVNRRWpNVHlvMHFfVUJZeXc0WHJkRlNnNk9CY1lndG5NSUtBTVFZZEdPUDRocHpnU2V2Z24yc3F0Z1FFZ1lYV0dKc2lNdVcxaEFtaUg3MzYtU28yeHFtNWhISlRjeU5LMXIwR1BzYUdXbXhuaE5ESW53a2QtMjNoYVZEUGpmSjFOQlE?oc=5",
+   "url": "https://www.financialexpress.com/business/industry-welspun-corp-shares-rise-2-associate-bags-1140-cr-order-from-arabian-oil-company-4399533/",
    "publishedAt": "2026-12-02T04:15:57.000Z"
   },
   {
@@ -16006,9 +16028,9 @@
    "section": "world",
    "desk": "World",
    "title": "Warren Buffett's children already have 20 yrs of experience in philanthropy",
-   "summary": "Susie, Howard and Peter Buffett will jointly decide how to distribute their father's remaining wealth through a new charitable trust, with all three required to agree unanimously on donations ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.business-standard.com/world-news/warren-buffett-s-children-already-have-20-yrs-of-experience-in-philanthropy-126120200085_1.html",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQWNZMHVwTG1idHhRZG05Ri1UU1pJbVVzb2RBallIZ1JmUWNFS2M4NkFIMGV1WXhxdVhCMWZsZXlud040UmVMZDk3cEhnWFYtbXljQ2Zsc1E5M1Y4N19uTkpSN1ZUOXNZb2xaMlRfVmFMNXIzRXY4U2hVZVJqNThsaTR4UF9WVlMtczB0bzVLeTBFc0JuQ1N2dHBjdm9SZWxaak5WdW0yVUNUSml2RGF5MkpYVG8yTUFpZ2Fkai16aUFtWFFCdG5FcGFJc3BianBURDV4SFRuY9IB3AFBVV95cUxQZ1FMZEdvS3Bkd3RHNDBCa2lueEpiWjhWd2NWOWp3WGM5XzVmSFgtYXpwU29EQ2RaeGk2ZWpObElIVnVuTzFsNWQ0TTFzbExTS2F6TFBhenJOSk5NQVNlaWZhS3c2STkwVTdRaWRudVZNTU9oVjhKZDdqMDNHMTFlOXJHaVJHVnY4R0k3cjJDT0dmaDNQSDhxZV9vZjVLaU9VTUxxZUdZdERtQ2pXVGx2VzdaX0RwbTU4Nmo2a2tUeGVmT1BkOWtKUlU0Rm9RdXZBRjVkTEozUnF3RVNE?oc=5",
    "publishedAt": "2026-12-02T03:06:59.000Z"
   },
   {
@@ -16364,17 +16386,6 @@
    "publishedAt": "2026-12-02T02:11:43.000Z"
   },
   {
-   "id": "94205f9b6d",
-   "paper": "economic-times",
-   "section": "world",
-   "desk": "World",
-   "title": "US Senate panel may subpoena Lutnick over Nvidia CEO's alleged China-linked affair",
-   "summary": "Senator Tim Scott is considering a subpoena for Commerce Secretary Howard Lutnick to testify about Jensen Huang's affair. Lutnick's withdrawal from the Senate Banking Committee hearing raises concerns about his accountability.",
-   "author": "",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-panel-may-subpoena-lutnick-over-nvidia-ceos-alleged-china-linked-affair/articleshow/136354636.cms",
-   "publishedAt": "2026-12-02T02:08:23.000Z"
-  },
-  {
    "id": "6c0e16a428",
    "paper": "the-hindu",
    "section": "world",
@@ -16452,15 +16463,15 @@
    "publishedAt": "2026-12-02T01:52:53.000Z"
   },
   {
-   "id": "e6e35be025",
-   "paper": "economic-times",
-   "section": "world",
-   "desk": "World",
-   "title": "Google defends decision to sell AI chips to rivals, says research leadership remains priority",
-   "summary": "Amin Vahdat, Google's infrastructure chief, emphasized the company's commitment to AI research remains a top priority.",
+   "id": "a0bbf33f02",
+   "paper": "business-standard",
+   "section": "markets",
+   "desk": "Markets",
+   "title": "गिरते बाजार में झूमा टाटा ग्रुप स्टॉक, 4% उछला भाव; छुआ 52-वीक का हाई",
+   "summary": "लोगों की खर्च करने की क्षमता बढ़ने, महंगे और प्रीमियम प्रोडक्ट्स की बढ़ती मांग और संगठित रिटेल की ओर ग्राहकों के बढ़ते रुझान से रिटेल सेक्टर को फायदा मिलने की उम्मीद है ...",
    "author": "",
-   "url": "https://economictimes.indiatimes.com/news/international/business/google-defends-decision-to-sell-ai-chips-to-rivals-says-research-leadership-remains-priority/articleshow/136354058.cms",
-   "publishedAt": "2026-12-02T01:47:36.000Z"
+   "url": "https://hindi.business-standard.com/markets/stock-market/trent-share-price-jumps-4-percent-hits-52-week-high-tata-group-stock-retail-sector-outlook-id-17950532654/",
+   "publishedAt": "2026-12-02T01:52:00.000Z"
   },
   {
    "id": "07ec6b9212",
@@ -16958,17 +16969,6 @@
    "publishedAt": "2026-12-02T00:05:35.000Z"
   },
   {
-   "id": "81de06ef44",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "India",
-   "title": "India's submarine push: 2 key projects nearing finish line, says Navy Chief Admiral Krishna Swaminathan",
-   "summary": "Indian Navy Chief Admiral Krishna Swaminathan on Wednesday said two separate projects to make conventional submarine are at a very mature state and should get concluded very, very soon. He added ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/india/indias-submarine-push-2-key-projects-nearing-finish-line-says-navy-chief-admiral-krishna-swaminathan/",
-   "publishedAt": "2026-12-02T00:03:00.000Z"
-  },
-  {
    "id": "a7fde5bb79",
    "paper": "mint",
    "section": "business",
@@ -17143,28 +17143,6 @@
    "author": "",
    "url": "https://hindi.business-standard.com/economy/international/warren-buffett-dies-at-96-berkshire-hathaway-investment-journey-and-legacy-id-17950532556/",
    "publishedAt": "2026-12-01T21:41:00.000Z"
-  },
-  {
-   "id": "346b7e1709",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "India",
-   "title": "'Snakes of democracy': Youth Congress targets Sule, Kanimozhi, Owaisi after delimitation vote",
-   "summary": "The political fallout of the passage of the delimitation Bills in the Lok Sabha spilled onto social media on Wednesday, with the Indian Youth Congress (IYC) branding several Opposition leaders as ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/india/snakes-of-democracy-youth-congress-targets-sule-kanimozhi-owaisi-after-delimitation-vote/",
-   "publishedAt": "2026-12-01T21:39:00.000Z"
-  },
-  {
-   "id": "3d0619c058",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "India",
-   "title": "'Rahul Gandhi wasted 3 hours': Kiren Rijiju blames LoP for Modi not replying in Lok Sabha",
-   "summary": "Ahead of the crucial debate on the delimitation Bills in the Rajya Sabha today, Union Parliamentary Affairs Minister Kiren Rijiju on Wednesday blamed Leader of Opposition Rahul Gandhi for Prime ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/india/rahul-gandhi-wasted-3-hours-kiren-rijiju-blames-lop-for-modi-not-replying-in-lok-sabha/",
-   "publishedAt": "2026-12-01T21:33:00.000Z"
   },
   {
    "id": "31274d41f5",
@@ -17436,9 +17414,9 @@
    "section": "opinion",
    "desk": "Opinion",
    "title": "University within a university",
-   "summary": "",
+   "summary": "A university has departments, boards of studies, committees of courses, academic councils and other statutory bodies for a reason. They exist to ensure that aca ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZFFPQllSMU5MY183TzI1RHFDTE1jbF93WTNHb0hKUWhXVEpIamtncXN4RHpmSHhlTzdIemxyVEFHbzJoN1hoUmNSRjVvZk5hM3ZEQ2xORXVTQjNwU2xJM19RNy1FX0c3azFyNm5uVjN2MmpycWJlZlNXdWFKdVB6NmNYVGFKR3dEUl9R0gGYAUFVX3lxTE9LaE1VQVM5VGxNZngwNHBFcG9MWm5IWm9wMzlTMktacWJnZXdBdHlMa3JfZUszOE1IR3Q0ZGItQlppRGVFZFZyc2NGdzRxT1ItU1hYZzh0dkxjUEozZG5mVEMxS3dsbzdrdFBIOTZEZERzVGx1bGJoMEE4c2gwZjFhU1kydDd2U3MtNDY3N0JUdDZvVUhXaEwt?oc=5",
+   "url": "https://www.newindianexpress.com/opinion/2026/Dec/01/university-within-a-university",
    "publishedAt": "2026-12-01T18:30:00.000Z"
   },
   {
@@ -17623,9 +17601,9 @@
    "section": "opinion",
    "desk": "Opinion",
    "title": "Reprieve on the oil front?",
-   "summary": "",
+   "summary": "Global oil prices dropped 23% in November, benefiting India by narrowing its trade deficit and containing inflation, but ongoing West Asia conflicts and maritime risks keep energy costs volatile.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWEZXNXViSktPMnJXeExvdkNqOVJaNGpMeFZtdGpDS2JqOHpzY0plRU5EelcwcDFZN0NFcFRSVUVtQzB6NUoteXpta29aMUcwOFQ1Q2xfSDZWV3VSQWZHVlhfT2NXVmZEN3gxdVFLdC1FbjhmMmVWWENiN2ZtV0tQR9IBhwFBVV95cUxPQWhqQUNhNDNOS0dWV0tKLXBXVzd2eFhseGgxb1hGNmZmMWcxSEhCLXBzS3pZNWM3MUxzWVhoNkZSSUxCSkMyRHBadmdyanNiVkdZaFh6TWZrbVBPenZXWnpMcUYzalBaS0RtYXJiZ3k5VEluakFqUWw4UkxvdkJWZUtiSGVMaHc?oc=5",
+   "url": "https://www.financialexpress.com/opinion/reprieve-on-the-oil-front/4399286/",
    "publishedAt": "2026-12-01T16:27:50.000Z"
   },
   {
@@ -18069,39 +18047,6 @@
    "publishedAt": "2026-12-01T01:30:31.000Z"
   },
   {
-   "id": "22b0eb6b02",
-   "paper": "hindustan-times",
-   "section": "opinion",
-   "desk": "Editorial",
-   "title": "Backing victims’ rights in sentence remission",
-   "summary": "In deciding against the release of Singh and centering the victims of crime the apex court has taken a step forward in bringing more transparency to the process",
-   "author": "",
-   "url": "https://www.hindustantimes.com/editorials/backing-victims-rights-in-sentence-remission-101796068645110.html",
-   "publishedAt": "2026-12-01T00:55:30.000Z"
-  },
-  {
-   "id": "dfb9030ffd",
-   "paper": "hindustan-times",
-   "section": "opinion",
-   "desk": "Editorial",
-   "title": "Delimitation bill’s lessons for Oppn",
-   "summary": "The split within the INDIA bloc is indicative of a deeper problem — short-termism and alliance mismanagement despite facing a relentless foe",
-   "author": "",
-   "url": "https://www.hindustantimes.com/editorials/delimitation-bill-s-lessons-for-oppn-101796068641228.html",
-   "publishedAt": "2026-12-01T00:50:50.000Z"
-  },
-  {
-   "id": "9812802e27",
-   "paper": "hindustan-times",
-   "section": "opinion",
-   "desk": "Opinion",
-   "title": "Cultural wisdom as a bridge between India’s past &future",
-   "summary": "The Kashi Tamil Sangamam provides a meaningful platform for reaffirming India’s civilisational unity and passing its values on to future generations",
-   "author": "",
-   "url": "https://www.hindustantimes.com/opinion/cultural-wisdom-as-a-bridge-between-india-s-past-future-101796068641620.html",
-   "publishedAt": "2026-12-01T00:45:27.000Z"
-  },
-  {
    "id": "6966156bb3",
    "paper": "indian-express",
    "section": "opinion",
@@ -18111,28 +18056,6 @@
    "author": "",
    "url": "https://indianexpress.com/article/opinion/columns/regional-cinema-has-an-audience-in-india-but-where-are-the-screens-10986388/",
    "publishedAt": "2026-12-01T00:45:00.000Z"
-  },
-  {
-   "id": "1c681c1fb5",
-   "paper": "hindustan-times",
-   "section": "opinion",
-   "desk": "Opinion",
-   "title": "As war evolves with tech, so must military thinking",
-   "summary": "“New and emerging technologies” in the military capture developments from unmanned systems, data, AI, cyber, space-based capabilities, hypersonic systems",
-   "author": "",
-   "url": "https://www.hindustantimes.com/opinion/as-war-evolves-with-tech-so-must-military-thinking-101796068654557.html",
-   "publishedAt": "2026-12-01T00:41:07.000Z"
-  },
-  {
-   "id": "6eba2e1283",
-   "paper": "hindustan-times",
-   "section": "opinion",
-   "desk": "Opinion",
-   "title": "The real challenge within Bangladesh’s polycrisis",
-   "summary": "Dhaka’s response to political violence amid unrest over its fraying industrial strength suggests a lack of political confidence and strategic foresight",
-   "author": "",
-   "url": "https://www.hindustantimes.com/opinion/the-real-challenge-within-bangladesh-s-polycrisis-101796068641599.html",
-   "publishedAt": "2026-12-01T00:35:47.000Z"
   },
   {
    "id": "c6fd956509",
@@ -18619,17 +18542,6 @@
    "publishedAt": "2026-11-30T08:30:15.000Z"
   },
   {
-   "id": "5d60afa1b3",
-   "paper": "financial-express",
-   "section": "opinion",
-   "desk": "Opinion",
-   "title": "Consumer internet: Beyond clicks and carts",
-   "summary": "The consumer internet industry is shifting focus from user acquisition to monetisation through AI, data, and fulfilment, driving growth in advertising and commerce with sustainable value in India’s ...",
-   "author": "",
-   "url": "https://www.financialexpress.com/opinion/consumer-internet-beyond-clicks-and-carts/4397753/",
-   "publishedAt": "2026-11-30T08:30:00.000Z"
-  },
-  {
    "id": "548c58c196",
    "paper": "mint",
    "section": "opinion",
@@ -18795,10 +18707,5 @@
    "publishedAt": "2026-11-30T01:30:50.000Z"
   }
  ],
- "weather": {
-  "city": "Delhi",
-  "sky": "Overcast",
-  "high": 22,
-  "low": 13
- }
+ "weather": null
 }
