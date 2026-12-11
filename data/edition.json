@@ -1,7 +1,7 @@
 {
  "editionDate": "2026-12-12",
  "issue": 38,
- "filedAt": "2026-12-11T18:38:28.975Z",
+ "filedAt": "2026-12-11T18:43:18.719Z",
  "papers": [
   {
    "id": "mint",
@@ -19,14 +19,14 @@
   },
   {
    "id": "economic-times",
-   "stories": 171,
+   "stories": 173,
    "feedsRead": 9,
    "feedsTotal": 9,
    "failed": []
   },
   {
    "id": "the-hindu",
-   "stories": 187,
+   "stories": 190,
    "feedsRead": 10,
    "feedsTotal": 10,
    "failed": []
@@ -40,24 +40,28 @@
   },
   {
    "id": "hindustan-times",
-   "stories": 141,
+   "stories": 142,
    "feedsRead": 8,
    "feedsTotal": 8,
    "failed": []
   },
   {
    "id": "business-standard",
-   "stories": 154,
-   "feedsRead": 24,
+   "stories": 153,
+   "feedsRead": 23,
    "feedsTotal": 24,
-   "failed": []
+   "failed": [
+    "World: Not an RSS or Atom document"
+   ]
   },
   {
    "id": "financial-express",
-   "stories": 92,
-   "feedsRead": 16,
+   "stories": 91,
+   "feedsRead": 15,
    "feedsTotal": 16,
-   "failed": []
+   "failed": [
+    "Opinion: Not an RSS or Atom document"
+   ]
   },
   {
    "id": "businessline",
@@ -68,21 +72,21 @@
   },
   {
    "id": "deccan-herald",
-   "stories": 143,
+   "stories": 145,
    "feedsRead": 17,
    "feedsTotal": 17,
    "failed": []
   },
   {
    "id": "telegraph",
-   "stories": 87,
+   "stories": 88,
    "feedsRead": 16,
    "feedsTotal": 16,
    "failed": []
   },
   {
    "id": "tribune",
-   "stories": 138,
+   "stories": 147,
    "feedsRead": 17,
    "feedsTotal": 17,
    "failed": []
@@ -186,6 +190,7 @@
    ],
    "stories": [
     "44d9430214",
+    "a6a54bb7d2",
     "86f5167ef7",
     "a459fdb81d",
     "8e0fc95f56",
@@ -198,7 +203,6 @@
     "8c23fcb633",
     "c5a65394d8",
     "a6b16952cb",
-    "8dc7c61eb9",
     "28e4060057",
     "9cab167b95",
     "32a6f3b370",
@@ -207,14 +211,17 @@
     "bf6b904a04",
     "6ec49e2df2",
     "2c48b76e2a",
-    "a509cf1299",
     "f5d718c8eb",
+    "4e26cb9e9e",
     "ade004345d",
     "3fc774621f",
     "c5da1aa1a0",
     "65d95ee42f",
+    "f1269a0459",
     "56a3cfac15",
+    "ceb38f28d0",
     "299bc96217",
+    "abed165a7a",
     "00a0521521",
     "a4a8054d0f"
    ]
@@ -235,7 +242,6 @@
    ],
    "stories": [
     "86b802108b",
-    "73333bc0fe",
     "eefaf45604",
     "bdd4d260cd",
     "17740db4a3",
@@ -244,6 +250,7 @@
     "6c290d6110",
     "eed01dfc96",
     "a45e25548e",
+    "42df2e4757",
     "526058b67c",
     "d79dfb1e5e",
     "82ba205ab3",
@@ -354,9 +361,32 @@
    ]
   },
   {
+   "slug": "iran-war",
+   "name": "Iran war",
+   "lead": "5d8a0b4977",
+   "papers": [
+    "business-standard",
+    "tribune",
+    "businessline",
+    "hindustan-times",
+    "the-hindu",
+    "economic-times",
+    "mint"
+   ],
+   "stories": [
+    "3d1276aec2",
+    "6d0eb0b69f",
+    "a3496db626",
+    "5d8a0b4977",
+    "50626fca60",
+    "133f6a746b",
+    "fd54736714"
+   ]
+  },
+  {
    "slug": "putin",
    "name": "Putin",
-   "lead": "7433a3b74d",
+   "lead": "de658c9751",
    "papers": [
     "hindustan-times",
     "telegraph",
@@ -367,13 +397,11 @@
     "deccan-herald"
    ],
    "stories": [
-    "04f4a29ad4",
+    "0a8437ffc2",
     "de658c9751",
     "444b62cbb9",
     "dd43b30d41",
-    "7433a3b74d",
     "12449451f9",
-    "7e5be7de67",
     "46152e5847",
     "326ed51bc8"
    ]
@@ -391,6 +419,7 @@
     "deccan-herald"
    ],
    "stories": [
+    "4cebd8a993",
     "da5ac2fa82",
     "4e6a3100cf",
     "a92fc4b660",
@@ -433,43 +462,96 @@
     "a18eabf8c5",
     "9e7f2a5dab"
    ]
-  },
-  {
-   "slug": "jinnah",
-   "name": "Jinnah",
-   "lead": "18594f77fd",
-   "papers": [
-    "deccan-herald",
-    "times-of-india",
-    "telegraph",
-    "hindustan-times",
-    "tribune",
-    "economic-times"
-   ],
-   "stories": [
-    "ccf83c8d4f",
-    "48a616af36",
-    "d44d7586bf",
-    "5f7924744a",
-    "57c52fb1ff",
-    "18594f77fd",
-    "a8c2fec34a",
-    "653b85fdb8",
-    "b501d5feeb"
-   ]
   }
  ],
  "stories": [
   {
-   "id": "c69385e211",
-   "paper": "tribune",
+   "id": "19f5106f10",
+   "paper": "the-hindu",
    "section": "nation",
    "desk": "Latest",
-   "title": "Check city-wise weather forecast today for North India",
-   "summary": "Northern India is experiencing varied temperatures. Punjab and Haryana cities report highs around 38-39°C. Delhi also sees 39°C.",
-   "author": "Tribune News Service",
-   "url": "https://www.tribuneindia.com/news/weather-report/check-city-wise-weather-forecast-today-for-north-india",
-   "publishedAt": "2026-12-11T18:32:09.000Z"
+   "title": "Kerala High Court seeks State’s response to plea against closure of co-operative bank corruption case",
+   "summary": "Petitioner alleges that the Muvattupuzha Special Court ignored 10 points identified for further investigation into the alleged ₹3.5-crore irregularity",
+   "author": "",
+   "url": "https://www.thehindu.com/news/national/kerala/keralam-high-court-seeks-states-response-to-plea-against-closure-of-co-operative-bank-corruption-case/article71802960.ece",
+   "publishedAt": "2026-12-11T18:39:24.000Z"
+  },
+  {
+   "id": "1408e3866b",
+   "paper": "economic-times",
+   "section": "opinion",
+   "desk": "Editorial",
+   "title": "Variety is the spice of airways life",
+   "summary": "SpiceJet's troubles highlight the growing concentration in India's aviation market, where IndiGo and Air India together control more than 90% of domestic traffic.",
+   "author": "",
+   "url": "https://economictimes.indiatimes.com/opinion/et-editorial/variety-is-the-spice-of-airways-life/articleshow/136665481.cms",
+   "publishedAt": "2026-12-11T18:38:53.000Z"
+  },
+  {
+   "id": "ee33e24f38",
+   "paper": "hindustan-times",
+   "section": "nation",
+   "desk": "India",
+   "title": "India admitted as full member state Ancient Civilizations Forum: Shekhawat",
+   "summary": "",
+   "author": "",
+   "url": "https://www.hindustantimes.com/india-news/india-admitted-as-full-member-state-ancient-civilizations-forum-shekhawat-101797014296013.html",
+   "publishedAt": "2026-12-11T18:38:15.000Z"
+  },
+  {
+   "id": "d25c5b598a",
+   "paper": "mint",
+   "section": "markets",
+   "desk": "Markets",
+   "title": "Wheat sinks to contract lows on fund selling, corn and soy also down",
+   "summary": "GLOBAL-GRAINS/ (UPDATE 2):GRAINS-Wheat sinks to contract lows on fund selling, corn and soy also down",
+   "author": "",
+   "url": "https://www.livemint.com/market/wheat-sinks-to-contract-lows-on-fund-selling-corn-and-soy-also-down-11797014101552.html",
+   "publishedAt": "2026-12-11T18:35:01.000Z"
+  },
+  {
+   "id": "4f7a34daff",
+   "paper": "the-hindu",
+   "section": "opinion",
+   "desk": "Latest",
+   "title": "Economic realities could transform India-Canada ties",
+   "summary": "The two countries must turn economic complementarities into a lasting partnership",
+   "author": "",
+   "url": "https://www.thehindu.com/opinion/op-ed/economic-realities-could-transform-india-canada-ties/article71805336.ece",
+   "publishedAt": "2026-12-11T18:33:52.000Z"
+  },
+  {
+   "id": "7e8da53ff6",
+   "paper": "economic-times",
+   "section": "opinion",
+   "desk": "Editorial",
+   "title": "As care economy joins the gig cycle",
+   "summary": "India's growing gig economy is creating new services that help people manage everyday responsibilities, from attending a child's school event to handling shopping and laundry.",
+   "author": "",
+   "url": "https://economictimes.indiatimes.com/opinion/et-editorial/as-care-economy-joins-the-gig-cycle/articleshow/136665360.cms",
+   "publishedAt": "2026-12-11T18:32:21.000Z"
+  },
+  {
+   "id": "ff210c57e2",
+   "paper": "times-of-india",
+   "section": "world",
+   "desk": "World",
+   "title": "Quote of the day by Brittany Mahomes: \"At the end of the day, my kids are watching me, and I want them to know that…\"",
+   "summary": "",
+   "author": "TOI World Desk",
+   "url": "https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-brittany-mahomes-at-the-end-of-the-day-my-kids-are-watching-me-and-i-want-them-to-know-that-why-children-learn-more-from-what-parents-do-than-what-they-say/articleshow/136663859.cms",
+   "publishedAt": "2026-12-11T18:31:00.000Z"
+  },
+  {
+   "id": "c7d19f8e7c",
+   "paper": "hindustan-times",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "ED arrests Punjab doctor for turning rehab centres into ₹417-cr drug racket",
+   "summary": "",
+   "author": "",
+   "url": "https://www.hindustantimes.com/cities/chandigarh-news/ed-arrests-punjab-doctor-for-turning-rehab-centres-into-rs-417-cr-drug-racket-101797013854470.html",
+   "publishedAt": "2026-12-11T18:30:54.000Z"
   },
   {
    "id": "af8f6ee93b",
@@ -488,9 +570,9 @@
    "section": "opinion",
    "desk": "Opinion",
    "title": "Sharpening Kerala model for Nipah",
-   "summary": "",
+   "summary": "In May 2018, a 28-year-old man reached a hospital in Kozhikode with fever, disorientation and failing breath. His father and aunt arrived the same morning, similarly ill. His brother, relatives said, ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONmV1a2NJaUYtaEh3c0Q0bFVuTFJud2NfRG9yd0tPZVNJeWJDbndWUEhWYkQ2S2Rib0dFX1E1TkYwU1dHbEJCTXhodGxGUTJQbVB6ckhweEpmaFJKX25xVlNUOFZ4Z1ZXRzRUZUFnbEczZ3Z3MmRZVHRUdUNSQ3J3ZHByb2N2dmN4dVo4WWcyMNIBnAFBVV95cUxNYkpBcWhCWHhaYXcwT3NOa1dDWDh1bHMtVGJzQ2V6bENXTnp6OE9GNEdPdFNsc0o1VUNYbDYzWHFYX1dtamY3aXZnSUhpUUpQMHRMLWhBcExKOHZ6MWVIZ2VXRXR3NVV3a2NESDdlV3ZUMlVMZko3NllybWxBNnpMZVhiNUtpSWJBZGJDODYwaEZhN2RJLU1OMk9Ua2Y?oc=5",
+   "url": "https://www.newindianexpress.com/opinion/2026/Dec/11/sharpening-kerala-model-for-nipah",
    "publishedAt": "2026-12-11T18:30:00.000Z"
   },
   {
@@ -516,13 +598,35 @@
    "publishedAt": "2026-12-11T18:29:14.000Z"
   },
   {
+   "id": "b15e46b5ad",
+   "paper": "hindustan-times",
+   "section": "world",
+   "desk": "World",
+   "title": "Oklahoma Senator James Lankford sparks outrage with bomb decorated as Christmas tree: ‘It’s despicable’",
+   "summary": "Oklahoma Senator James Lankford has faced criticism after decorating a bomb casing in his Washington office with Christmas lights and ornaments.",
+   "author": "",
+   "url": "https://www.hindustantimes.com/world-news/us-news/oklahoma-senator-james-lankford-sparks-outrage-with-bomb-decorated-as-christmas-tree-it-s-despicable-101797006655076.html",
+   "publishedAt": "2026-12-11T18:26:11.000Z"
+  },
+  {
+   "id": "7509860d57",
+   "paper": "hindustan-times",
+   "section": "world",
+   "desk": "World",
+   "title": "Netflix lands US rights to FIFA World Cup 2030 and 2034 as rival broadcaster voices disappointment",
+   "summary": "The reported deal is significantly higher than the $485 million Fox spent to acquire the rights to the 2026 World Cup.",
+   "author": "",
+   "url": "https://www.hindustantimes.com/world-news/us-news/netflix-lands-us-rights-to-fifa-world-cup-2030-and-2034-as-rival-broadcaster-fox-voices-disappointment-101797011444409.html",
+   "publishedAt": "2026-12-11T18:26:08.000Z"
+  },
+  {
    "id": "847a97098f",
    "paper": "times-of-india",
    "section": "world",
-   "desk": "Top stories",
-   "title": "US couple cleared land for fence; court overturns neighbours' $66,090 awards",
+   "desk": "World",
+   "title": "Arkansas appeals court reverses ruling over three-acre land dispute, $66,090 in awards",
    "summary": "In a significant turn of events, an Arkansas court overturned an earlier decision that awarded title to a contested land strip.",
-   "author": "TOI WORLD DESK",
+   "author": "TOI World Desk",
    "url": "https://timesofindia.indiatimes.com/world/us/an-arkansas-couple-bought-land-in-2022-and-cleared-a-strip-to-build-a-fence-their-neighbours-claimed-three-acres-and-won-66090-in-damages-and-legal-fees-but-an-appeals-court-has-reversed-both-awards/articleshow/136615396.cms",
    "publishedAt": "2026-12-11T18:26:00.000Z"
   },
@@ -536,6 +640,17 @@
    "author": "",
    "url": "https://www.thehindu.com/news/cities/Visakhapatnam/vizag-mp-flags-public-inconvenience-during-underground-cable-works/article71805312.ece",
    "publishedAt": "2026-12-11T18:25:42.000Z"
+  },
+  {
+   "id": "7b11e2e221",
+   "paper": "hindustan-times",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "A reading list for freethinkers and rationalists",
+   "summary": "Most Indians are religious, yet India has a long history of sceptics. For the contemporary sceptic, here’s a reading list that spans various genres",
+   "author": "",
+   "url": "https://www.hindustantimes.com/books/a-reading-list-for-freethinkers-and-rationalists-101797013290805.html",
+   "publishedAt": "2026-12-11T18:24:30.000Z"
   },
   {
    "id": "c4594df1c3",
@@ -571,15 +686,37 @@
    "publishedAt": "2026-12-11T18:23:08.000Z"
   },
   {
+   "id": "2652c617fc",
+   "paper": "financial-express",
+   "section": "markets",
+   "desk": "Markets",
+   "title": "Govt raises Rs 4,510 crore from SAIL offer for sale",
+   "summary": "SAIL’s 7% OFS closed at ₹155.75 a share for ₹4,510 crore after strong institutional bidding, lifting FY27 disinvestment proceeds to ₹55,757 crore.",
+   "author": "",
+   "url": "https://www.financialexpress.com/market/govt-raises-rs-4510-crore-from-sail-offer-for-sale-4407880/",
+   "publishedAt": "2026-12-11T18:23:04.000Z"
+  },
+  {
    "id": "9a53055355",
    "paper": "times-of-india",
-   "section": "tech",
-   "desk": "Top stories",
-   "title": "2.6-million-year-old elephant remains found with hundreds of stone tools",
+   "section": "world",
+   "desk": "World",
+   "title": "2.6 million year old elephant remains in Ethiopia reveal clues to early toolmaking",
    "summary": "",
-   "author": "TOI SCIENCE DESK",
+   "author": "TOI Science Desk",
    "url": "https://timesofindia.indiatimes.com/science/discovery/2-6-million-year-old-elephant-carcass-discovered-in-ethiopia-with-hundreds-of-stone-tools-scientists-uncover-clues-suggesting-early-human-relatives-made-tools-around-the-animal-to-access-its-remains/articleshow/136629811.cms",
    "publishedAt": "2026-12-11T18:23:00.000Z"
+  },
+  {
+   "id": "4cebd8a993",
+   "paper": "the-hindu",
+   "section": "opinion",
+   "desk": "Latest",
+   "title": "Checks on squares: On Sindarov’s chess victory",
+   "summary": "Sindarov is at the centre of Uzbekistan’s rise in chess",
+   "author": "",
+   "url": "https://www.thehindu.com/opinion/editorial/checks-on-squares-on-sindarovs-chess-victory/article71804659.ece",
+   "publishedAt": "2026-12-11T18:22:40.000Z"
   },
   {
    "id": "f70ea19619",
@@ -646,17 +783,6 @@
    "author": "",
    "url": "https://www.deccanherald.com/world/rest-of-world/thirteen-people-die-in-somalia-after-helicopter-crash-defence-ministry-says-4251242",
    "publishedAt": "2026-12-11T18:15:44.000Z"
-  },
-  {
-   "id": "055b4954d6",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Managing Monthly Expenses in Delhi NCR: Rent, Commuting and Everyday Costs for Salaried Professionals",
-   "summary": "For Salaried professionals in Delhi NCR, managing a monthly salary means balancing several essential expenses at once.",
-   "author": "Sponsored",
-   "url": "https://www.tribuneindia.com/partner-exclusives/managing-monthly-expenses-in-delhi-ncr-rent-commuting-and-everyday-costs-for-salaried-professionals",
-   "publishedAt": "2026-12-11T18:15:21.000Z"
   },
   {
    "id": "32d4c8af7d",
@@ -802,12 +928,12 @@
    "publishedAt": "2026-12-11T18:06:27.000Z"
   },
   {
-   "id": "04f4a29ad4",
+   "id": "0a8437ffc2",
    "paper": "deccan-herald",
    "section": "world",
-   "desk": "Latest",
+   "desk": "World",
    "title": "Putin proposes New Year ceasefire in Ukraine in phone call with Trump, Kremlin says",
-   "summary": "",
+   "summary": "Kremlin aide Yuri Ushakov says Vladimir Putin proposed a large scale prisoner swap and frontline truce during a call with Donald Trump.",
    "author": "",
    "url": "https://www.deccanherald.com/world/russia/putin-proposes-new-year-ceasefire-in-ukraine-in-phone-call-with-trump-kremlin-says-4251231",
    "publishedAt": "2026-12-11T18:05:46.000Z"
@@ -1209,39 +1335,6 @@
    "publishedAt": "2026-12-11T17:47:38.000Z"
   },
   {
-   "id": "8b6c9f5c46",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "“Exciting time for the relationship:” Indian Consul General in Toronto says diaspora excited to meet PM Modi",
-   "summary": "Mahaveer Singhvi, Consul General Of India In Toronto says the diaspora is eager to hear from the Prime Minister",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/canada-visit/exciting-time-for-the-relationship-indian-consul-general-in-toronto-says-diaspora-excited-to-meet-pm-modi",
-   "publishedAt": "2026-12-11T17:47:21.000Z"
-  },
-  {
-   "id": "d0145935c6",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "“Going to see a festival”: Alberta-India Chamber of Commerce Prez on PM Modi’s Canada visit, says “great start to a reset”",
-   "summary": "Describing Prime Minister Narendra Modi's upcoming visit and his engagement with the Indian diaspora in Canada as a festival-like celebration, Anupam Srivastav, President of the Alberta-India Chamber of Commerce, on Friday…",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/bilateral-trade-agreement/going-to-see-a-festival-alberta-india-chamber-of-commerce-prez-on-pm-modis-canada-visit-says-great-start-to-a-reset",
-   "publishedAt": "2026-12-11T17:47:15.000Z"
-  },
-  {
-   "id": "7433a3b74d",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "Latest",
-   "title": "Trump says Russia’s Putin has agreed to two separate holiday ceasefires with Ukraine",
-   "summary": "Russian President Vladimir Putin has agreed to a holiday ceasefire later this month, with Moscow and Kyiv weighing additional days around the Christmas holiday, US President Donald Trump said on Friday following what he called a…",
-   "author": "Reuters",
-   "url": "https://www.tribuneindia.com/news/world/trump-says-putin-has-agreed-to-two-separate-holiday-ceasefires-with-ukraine",
-   "publishedAt": "2026-12-11T17:47:11.000Z"
-  },
-  {
    "id": "12449451f9",
    "paper": "tribune",
    "section": "world",
@@ -1328,6 +1421,17 @@
    "author": "",
    "url": "https://www.financialexpress.com/business/news/goldman-sachs-flags-indias-ai-opportunity-can-it-turn-market-size-into-global-power/4407835/",
    "publishedAt": "2026-12-11T17:44:20.000Z"
+  },
+  {
+   "id": "0a2b0432c4",
+   "paper": "deccan-herald",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "RTI activist murder case: Special court rejects anticipatory bail for BJP MLA Prabhu Chavan",
+   "summary": "",
+   "author": "",
+   "url": "https://www.deccanherald.com/india/karnataka/bengaluru/rti-activist-murder-case-special-court-rejects-anticipatory-bail-for-bjp-mla-prabhu-chavan-4251207",
+   "publishedAt": "2026-12-11T17:43:47.000Z"
   },
   {
    "id": "a811ac86bf",
@@ -1460,17 +1564,6 @@
    "author": "",
    "url": "https://www.livemint.com/news/trends/indian-woman-quits-paris-job-over-burnout-mom-s-sweet-note-wins-hearts-actor-viraj-ghelani-recalls-similar-experience-11797006389640.html",
    "publishedAt": "2026-12-11T17:40:11.000Z"
-  },
-  {
-   "id": "40e078bc30",
-   "paper": "tribune",
-   "section": "business",
-   "desk": "Latest",
-   "title": "IT sector, global capability centres insufficient to meet India’s rising employment requirements: CEA Nageswaran",
-   "summary": "Chief Economic Adviser (CEA) V Anantha Nageswaran on Friday called for greater emphasis on trade skills, people-oriented services and agro-processing to generate sustainable employment, saying the information technology (IT)…",
-   "author": "Aditya Rangroo",
-   "url": "https://www.tribuneindia.com/news/business/it-sector-global-capability-centres-insufficient-to-meet-indias-rising-employment-requirements-cea-nageswaran",
-   "publishedAt": "2026-12-11T17:39:00.000Z"
   },
   {
    "id": "ff4fddddc6",
@@ -1616,17 +1709,6 @@
    "publishedAt": "2026-12-11T17:34:19.000Z"
   },
   {
-   "id": "6159ef9480",
-   "paper": "tribune",
-   "section": "sport",
-   "desk": "Latest",
-   "title": "Kishan or Shreyas? Ishan’s extended nets stint sparks No. 4 debate ahead of 1st ODI against Sri Lanka",
-   "summary": "Ishan Kishan’s hour-long net session alongside Virat Kohli on Friday perhaps offered a strong indication that the left-hander could walk in at No. 4 in the first of the three ODIs against Sri Lanka here.",
-   "author": "PTI",
-   "url": "https://www.tribuneindia.com/news/cricket/kishan-or-shreyas-ishans-extended-nets-stint-sparks-no-4-debate-ahead-of-1st-odi-against-sri-lanka",
-   "publishedAt": "2026-12-11T17:33:29.000Z"
-  },
-  {
    "id": "d149f951d0",
    "paper": "hindustan-times",
    "section": "world",
@@ -1638,28 +1720,6 @@
    "publishedAt": "2026-12-11T17:33:14.000Z"
   },
   {
-   "id": "d87cf86b7a",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Young dancers set the stage ablaze at Jashn-e-Punjab",
-   "summary": "Khalsa College Girls Senior Secondary School, Amritsar, won the Giddha category, while Nankana Sahib Public School, Ludhiana, emerged victorious in the Bhangra category at the grand finale of The Tribune Jashn-e-Punjab…",
-   "author": "Tribune News Service",
-   "url": "https://www.tribuneindia.com/news/chandigarh/young-dancers-set-the-stage-ablaze-at-jashn-e-punjab",
-   "publishedAt": "2026-12-11T17:32:32.000Z"
-  },
-  {
-   "id": "14143cd61d",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "BBL 2026-27 opener in Chennai rescheduled to 3:20 pm; ticket holders to get free Metro travel",
-   "summary": "The start of the Big Bash League (BBL) 2026-27 season opener between Melbourne Renegades and defending champions Perth Scorchers in Chennai has been pushed back by 40 minutes to 3:20 pm local time on Saturday.",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/bbl-2026-27/bbl-2026-27-opener-in-chennai-rescheduled-to-320-pm-ticket-holders-to-get-free-metro-travel",
-   "publishedAt": "2026-12-11T17:32:27.000Z"
-  },
-  {
    "id": "f8b8c56c3f",
    "paper": "deccan-herald",
    "section": "nation",
@@ -1669,17 +1729,6 @@
    "author": "",
    "url": "https://www.deccanherald.com/india/karnataka/cops-step-up-drive-against-traffic-rule-violators-4251191",
    "publishedAt": "2026-12-11T17:32:09.000Z"
-  },
-  {
-   "id": "7e5be7de67",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Trump announces ‘Holiday Ceasefire’ between Russia and Ukraine after call with Putin",
-   "summary": "US President Donald Trump on Friday announced that Russian President Vladimir Putin had agreed to a “Holiday Ceasefire” between Russia and Ukraine following a telephone conversation between the two leaders, expressing hope that…",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/donald-trump/trump-announces-holiday-ceasefire-between-russia-and-ukraine-after-call-with-putin",
-   "publishedAt": "2026-12-11T17:32:07.000Z"
   },
   {
    "id": "60ba1ed47c",
@@ -2133,17 +2182,6 @@
    "publishedAt": "2026-12-11T17:17:37.000Z"
   },
   {
-   "id": "f15467e23f",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "“I did message MS Dhoni”: Mitch Marsh hopes CSK legend turns up in orange for historic BBL opener in Chennai",
-   "summary": "Australia T20I captain and Perth Scorchers all-rounder Mitchell Marsh has extended a special invitation to former India captain MS Dhoni to attend the historic Big Bash League (BBL) 2026-27 season opener in Chennai, hoping the…",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/australian-domestic-t20/i-did-message-ms-dhoni-mitch-marsh-hopes-csk-legend-turns-up-in-orange-for-historic-bbl-opener-in-chennai",
-   "publishedAt": "2026-12-11T17:17:22.000Z"
-  },
-  {
    "id": "6790e8c449",
    "paper": "hindustan-times",
    "section": "world",
@@ -2188,7 +2226,7 @@
    "publishedAt": "2026-12-11T17:16:16.000Z"
   },
   {
-   "id": "579c1dddab",
+   "id": "639ba3fd26",
    "paper": "indian-express",
    "section": "world",
    "desk": "World",
@@ -2287,17 +2325,6 @@
    "publishedAt": "2026-12-11T17:11:01.000Z"
   },
   {
-   "id": "f5e5bd48b1",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Court allows Manpreet Badal to visit Bhutan for National Day celebrations",
-   "summary": "A court in Bathinda has allowed BJP national vice-president Manpreet Singh Badal, an accused in a corruption case registered by the Vigilance Bureau, to visit Bhutan from December 15 to 20 to attend the country’s National Day…",
-   "author": "Archit Watts",
-   "url": "https://www.tribuneindia.com/news/punjab/court-allows-manpreet-badal-to-visit-bhutan-for-national-day-celebrations",
-   "publishedAt": "2026-12-11T17:10:07.000Z"
-  },
-  {
    "id": "44d9430214",
    "paper": "indian-express",
    "section": "world",
@@ -2386,7 +2413,7 @@
    "publishedAt": "2026-12-11T17:08:48.000Z"
   },
   {
-   "id": "6b52bdbf3a",
+   "id": "09641ec4e6",
    "paper": "indian-express",
    "section": "sport",
    "desk": "Sports",
@@ -2428,17 +2455,6 @@
    "author": "",
    "url": "https://www.thehindu.com/news/international/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/article71805290.ece",
    "publishedAt": "2026-12-11T17:07:59.000Z"
-  },
-  {
-   "id": "61f25ca931",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Indian embassy warns nationals of Schengen Visa fraud, says several detained after illegal border crossings via Bosnia",
-   "summary": "The Embassy of India in Budapest on Friday issued a strong advisory warning Indian nationals against fraudulent agents promising Schengen visas and lucrative jobs in Europe through Bosnia and Herzegovina, revealing that several…",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/bosnia-herzegovina-migration/indian-embassy-warns-nationals-of-schengen-visa-fraud-says-several-detained-after-illegal-border-crossings-via-bosnia",
-   "publishedAt": "2026-12-11T17:07:54.000Z"
   },
   {
    "id": "a810d6c407",
@@ -2485,6 +2501,17 @@
    "publishedAt": "2026-12-11T17:05:18.000Z"
   },
   {
+   "id": "ac50d57b4c",
+   "paper": "indian-express",
+   "section": "nation",
+   "desk": "India",
+   "title": "Wedding photoshoot in Kerala waters turns tragic as boat capsizes, videographer goes missing",
+   "summary": "Police have booked the beach resort near Kovalam, its owner, manager and the boatman after it was found that they had allegedly arranged a dilapidated canoe without any safety measures and life jacket ...",
+   "author": "",
+   "url": "https://indianexpress.com/article/india/kerala-wedding-photoshoot-boat-capsized-videographer-missing-11002036/",
+   "publishedAt": "2026-12-11T17:04:31.000Z"
+  },
+  {
    "id": "a3b394f562",
    "paper": "economic-times",
    "section": "world",
@@ -2529,14 +2556,14 @@
    "publishedAt": "2026-12-11T17:00:12.000Z"
   },
   {
-   "id": "2405db932c",
+   "id": "5da7f9e68d",
    "paper": "tribune",
    "section": "nation",
-   "desk": "Latest",
+   "desk": "India",
    "title": "BJP to hold national executive meeting at Guru Gobind Singh varsity in Delhi",
-   "summary": "The BJP has chosen Guru Gobind Singh Indraprastha University (GGSIPU) in New Delhi as the venue for its first national executive meeting since the election of Nitin Nabin as the party’s national president in January this year.",
-   "author": "Aditi Tandon",
-   "url": "https://www.tribuneindia.com/news/india/bjp-to-hold-national-executive-meeting-at-guru-gobind-singh-varsity-in-delhi",
+   "summary": "The BJP has chosen Guru Gobind Singh Indraprastha University (GGSIPU) in New Delhi as the venue for its first national executive meeting since the election of Nitin Nabin as the party’s national ...",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/india/bjp-to-hold-national-executive-meeting-at-guru-gobind-singh-varsity-in-delhi/",
    "publishedAt": "2026-12-11T16:59:49.000Z"
   },
   {
@@ -2628,17 +2655,6 @@
    "publishedAt": "2026-12-11T16:52:51.000Z"
   },
   {
-   "id": "fcf701fe8a",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Assam pitches itself as gateway for Japanese investments in India, Southeast Asia: CM Himanta Biswa Sarma",
-   "summary": "Assam is positioning itself as a preferred destination for Japanese investments in India and a strategic gateway to Southeast Asia, Chief Minister Himanta Biswa Sarma said on Friday, as he pitched the state's expanding…",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/assam-investment-destination/assam-pitches-itself-as-gateway-for-japanese-investments-in-india-southeast-asia-cm-himanta-biswa-sarma",
-   "publishedAt": "2026-12-11T16:52:43.000Z"
-  },
-  {
    "id": "37aa999b05",
    "paper": "times-of-india",
    "section": "nation",
@@ -2648,17 +2664,6 @@
    "author": "Dipak K Dash",
    "url": "https://timesofindia.indiatimes.com/india/delhi-tops-50-cities-in-road-crashes-deaths-pedestrians-account-for-40-of-fatalities/articleshow/136662462.cms",
    "publishedAt": "2026-12-11T16:51:18.000Z"
-  },
-  {
-   "id": "988063d211",
-   "paper": "hindustan-times",
-   "section": "sport",
-   "desk": "Latest",
-   "title": "Wolvaardt, Candler lead Proteas fightback on Day 3",
-   "summary": "Having conceded a first-innings lead of 181, South Africa went into the final day just 22 runs behind",
-   "author": "",
-   "url": "https://www.hindustantimes.com/cricket/wolvaardt-candler-lead-proteas-fightback-on-day-3-101797007325728.html",
-   "publishedAt": "2026-12-11T16:50:51.000Z"
   },
   {
    "id": "734474047e",
@@ -2727,17 +2732,6 @@
    "publishedAt": "2026-12-11T16:47:25.000Z"
   },
   {
-   "id": "3ae2c2000d",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "India, Saudi Arabia hold bilateral meeting to strengthen cooperation in Haj management",
-   "summary": "Further strengthening the long-standing ties of friendship and cooperation between India and Saudi Arabia, a bilateral meeting was held between Kiren Rijiju, Union Minister of Minority Affairs, and Tawfig bin Fawzan AlRabiah,…",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/bilateral-meeting/india-saudi-arabia-hold-bilateral-meeting-to-strengthen-cooperation-in-haj-management",
-   "publishedAt": "2026-12-11T16:47:14.000Z"
-  },
-  {
    "id": "6442975fc2",
    "paper": "times-of-india",
    "section": "sport",
@@ -2758,6 +2752,17 @@
    "author": "",
    "url": "https://www.business-standard.com/opinion/columns/india-can-shape-trade-regional-diplomacy-and-global-ai-governance-in-2027-126121101325_1.html",
    "publishedAt": "2026-12-11T16:46:53.000Z"
+  },
+  {
+   "id": "a6a54bb7d2",
+   "paper": "telegraph",
+   "section": "world",
+   "desk": "World",
+   "title": "Trump invites new Israeli Prime Minister Gadi Eisenkot to White House",
+   "summary": "The invitation came during their first phone call, a day after Eisenkot took office following the ouster of Benjamin Netanyahu; both leaders face decisions on Iran and Gaza ...",
+   "author": "",
+   "url": "https://www.telegraphindia.com/world/donald-trump-invites-new-israeli-prime-minister-gadi-eisenkot-to-white-house/cid/2193929",
+   "publishedAt": "2026-12-11T16:44:33.000Z"
   },
   {
    "id": "837ae47cb3",
@@ -2804,28 +2809,6 @@
    "publishedAt": "2026-12-11T16:42:49.000Z"
   },
   {
-   "id": "a0f4fc810a",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Governor of Telangana declares KIYG 2026 open as CM Reddy thanks PM Modi for bringing the Games to state",
-   "summary": "Khelo India Youth Games 2026 began with much fanfare on Friday at the Lal Bahadur Shastri Stadium in Hyderabad, Telangana.",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/athletic-competition/governor-of-telangana-declares-kiyg-2026-open-as-cm-reddy-thanks-pm-modi-for-bringing-the-games-to-state",
-   "publishedAt": "2026-12-11T16:42:28.000Z"
-  },
-  {
-   "id": "40e4b553dd",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Israel’s new Defence Minister Liberman moves to reinstate “administrative detention” for Jewish extremists over attacks on Palestinians",
-   "summary": "Israel's newly appointed Defence Minister Avigdor Liberman on Friday announced plans to reinstate administrative detention orders against Jewish extremists suspected of attacking Palestinians in the occupied West Bank, signalling…",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/administrative-detention/israels-new-defence-minister-liberman-moves-to-reinstate-administrative-detention-for-jewish-extremists-over-attacks-on-palestinians",
-   "publishedAt": "2026-12-11T16:42:14.000Z"
-  },
-  {
    "id": "79a199c3d8",
    "paper": "new-indian-express",
    "section": "world",
@@ -2848,17 +2831,6 @@
    "publishedAt": "2026-12-11T16:40:16.000Z"
   },
   {
-   "id": "8b4ab5ca1c",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Fans chant ‘GOAT’ as Diljit Dosanjh gets rock-star welcome at Chandigarh airport",
-   "summary": "Punjabi pop singer Diljit Dosanjh was greeted by enthusiastic fans as he arrived in Punjab on Friday.",
-   "author": "Gaurav Kanthwal",
-   "url": "https://www.tribuneindia.com/news/chandigarh/fans-chant-goat-as-diljit-dosanjh-gets-rock-star-welcome-at-chandigarh-airport",
-   "publishedAt": "2026-12-11T16:40:08.000Z"
-  },
-  {
    "id": "ca8c7e48f3",
    "paper": "telegraph",
    "section": "nation",
@@ -2875,9 +2847,9 @@
    "section": "business",
    "desk": "Companies",
    "title": "A rare recast after an ordeal: Tata Steel's APL Apollo pact eases debt woes",
-   "summary": "",
+   "summary": "A sharp sell-off and regulatory attention forced a scaled-back structure, yet the reworked pact for APL Apollo preserves Tata Steel's downstream push while easing debt worries ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUHM3dXBZc1Rtam9oZy1TZC0zckpRQS1MSFZhM01TcFVYRkJRWTVhdE1ITXRkSTFJOVB2NFV5UWx2OHVBQjh4bGNYVFdFMW1MaTg1SXJxN29xSnZvclVid2h5VmwxTmFkekdockYtb1l4ejU5ZzBsNnVJSzNoQWZ2Q1dUM1pvM1JKWkFnalktWlZOY1FzYVNtV2VlYTVSOUczU3pPU1NocWJDVDJwWHFDT0JObm1EYXh2YVB4MFIyNzdSRm5CZnJlTGYtRlFjY3daUmJWcjF3WFVHa1nSAeABQVVfeXFMUE03VFZJNUVHU18yVWFxM0VxZmRKTnh0TGpQTk9WMzJzZDFjNWpMTVBYSkFxM21RTVlCYkFXWmJIQXRwU0RMX2hxbXhyYTROeW5SMHM2UVdEWi1abDh0dDY2cENjWU5jXzRmSGptZDB4LVpKckR5VkVtckZpTDcxSG9scnNobG1IRGNjSGJYYUxSajhLVGxKcjdYajUyVHhuUll2aFRIT1Y0aDFuUzNtSWxSMmVrWUZ0Qmd1c2dfTk1Xazd1QWFkLVhHUEFiUXZmRWJEN0x2elJmVVFrOVd0ekY?oc=5",
+   "url": "https://www.business-standard.com/companies/news/a-rare-recast-after-an-ordeal-tata-steel-s-apl-apollo-pact-eases-debt-woes-126121101349_1.html",
    "publishedAt": "2026-12-11T16:39:54.000Z"
   },
   {
@@ -2901,17 +2873,6 @@
    "author": "",
    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/11/indian-athletics-calendar-chennai-to-host-federation-competition-2027-neeraj-chopra-classic-likely-on-may",
    "publishedAt": "2026-12-11T16:39:15.000Z"
-  },
-  {
-   "id": "711ed6d9d3",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Stone laid for rooms at school in Abadpura",
-   "summary": "Minister Mohinder Bhagat on Friday laid the foundation stone for the construction of three new classrooms at Government Girls Senior Secondary School, Abadpura, at an outlay of Rs 30 lakh.",
-   "author": "Tribune News Service",
-   "url": "https://www.tribuneindia.com/news/jalandhar/stone-laid-for-rooms-at-school-in-abadpura",
-   "publishedAt": "2026-12-11T16:39:10.000Z"
   },
   {
    "id": "d9857a6d1a",
@@ -2969,17 +2930,6 @@
    "publishedAt": "2026-12-11T16:34:13.000Z"
   },
   {
-   "id": "bafd3ede30",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Congress seeks CCTV footage, call records and jail registers in Bhullar death case",
-   "summary": "Congress on Friday demanded that the “visit register of the Amritsar Central Jail for the past one month be preserved” and that minute-by-minute “recordings of the jail barrack from the night before former Punjab minister and…",
-   "author": "Aman Sood",
-   "url": "https://www.tribuneindia.com/news/patiala/congress-seeks-cctv-footage-call-records-and-jail-registers-in-bhullar-death-case",
-   "publishedAt": "2026-12-11T16:33:04.000Z"
-  },
-  {
    "id": "45d65454c1",
    "paper": "times-of-india",
    "section": "world",
@@ -3008,7 +2958,7 @@
    "desk": "India",
    "title": "CBI arrests ITBP officer in Constable recruitment medical exam bribery racket",
    "summary": "The Central Bureau of Investigation (CBI) on Friday arrested an official of the Indo-Tibetan Border Police (ITBP), earlier posted at Patna, in connection with an alleged bribery racket linked to the ...",
-   "author": "Animesh Singh",
+   "author": "",
    "url": "https://www.tribuneindia.com/news/india/cbi-arrests-itbp-officer-in-constable-recruitment-medical-exam-bribery-racket",
    "publishedAt": "2026-12-11T16:32:26.000Z"
   },
@@ -3068,14 +3018,14 @@
    "publishedAt": "2026-12-11T16:28:40.000Z"
   },
   {
-   "id": "4772dbf3f9",
+   "id": "67658c3618",
    "paper": "tribune",
    "section": "nation",
-   "desk": "Latest",
+   "desk": "India",
    "title": "Royal Enfield kicks off second edition of ‘The Great Indian Crossroads’ in Tamil Nadu",
    "summary": "Royal Enfield’s The Great Indian Crossroads has kicked off its second edition, with Tamil Nadu hosting the Southern Edition of the expedition.",
-   "author": "Mohit Khanna",
-   "url": "https://www.tribuneindia.com/news/india/royal-enfield-kicks-off-second-edition-of-the-great-indian-crossroads-in-tamil-nadu",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/india/royal-enfield-kicks-off-second-edition-of-the-great-indian-crossroads-in-tamil-nadu/",
    "publishedAt": "2026-12-11T16:28:23.000Z"
   },
   {
@@ -3088,17 +3038,6 @@
    "author": "",
    "url": "https://www.thehindubusinessline.com/companies/hll-lifecare-pays-9191-crore-dividend-to-centre-revenue-rises-30-to-5808-cr/article71804992.ece",
    "publishedAt": "2026-12-11T16:28:04.000Z"
-  },
-  {
-   "id": "d74700048d",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Neeraj Chopra returns to training in South Africa after ankle injury, targets 2027 season",
-   "summary": "India's two-time Olympic medallist Neeraj Chopra has returned to training after recovering from an ankle injury and begun preparations for the 2027 athletics season at his familiar training base in Potchefstroom, South Africa",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/2027-athletics-season/neeraj-chopra-returns-to-training-in-south-africa-after-ankle-injury-targets-2027-season",
-   "publishedAt": "2026-12-11T16:27:21.000Z"
   },
   {
    "id": "b936018cee",
@@ -3123,17 +3062,6 @@
    "publishedAt": "2026-12-11T16:25:07.000Z"
   },
   {
-   "id": "4e3871ddb4",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Gujarat’s Dholavira named Best Tourism Village 2026 by UN Tourism",
-   "summary": "Dholavira village in Gujarat has been recognised as the Best Tourism Village 2026 by UN Tourism at the sixth edition of the initiative held in Buenos Aires, Argentina.",
-   "author": "Surya S Pillai",
-   "url": "https://www.tribuneindia.com/news/india/gujarats-dholavira-named-best-tourism-village-2026-by-un-tourism",
-   "publishedAt": "2026-12-11T16:24:49.000Z"
-  },
-  {
    "id": "d5fcbecdee",
    "paper": "tribune",
    "section": "nation",
@@ -3143,17 +3071,6 @@
    "author": "",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQTVhbTR3VURFVHdjVnJpNVN5Mk94eUhuMVVTejJoVUEtUmgwLWI0bFRUS1BNYkh4M25kdDZCQXJ0emtzeHJ1Q19uZU1TLVgzTGtramthVmo2YS0xX3E0bnhyRkFkbEZMV1A1TW9rWTJJMktmVHJfRTZWcGJKRXJqTVd3eDM3RTNzRGc2UzB2b3FkbFA1N3RDTExyVV8wU05aUzJCdXhXZ0fSAawBQVVfeXFMUFNRLU94ZjJGUEJPNERid2U4QW9uWGViVUNTZ1JJMmVtYW9qbEJfa1FkY3VkcGZfRUctNTFZR19oSlltZW9kZWl6RmtLWnNQQ2lGbXNXMjVobHRtdjJWVGpCb2U4YXphbDR0ODl4aHpqN29VUG5wV1dSZi1lYUVRWUtYYVRuMEg4RktjNHIzNVBINmdreFNQQVhYQWttWDJDYUR3UkNKUTYxMVhydQ?oc=5",
    "publishedAt": "2026-12-11T16:24:49.000Z"
-  },
-  {
-   "id": "79dbddfae6",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "Central Administrative Tribunal sets aside PGI doctor’s resignation, orders reinstatement",
-   "summary": "The Central Administrative Tribunal (CAT), Chandigarh Bench, has quashed an order issued by the PGI Director accepting the resignation of former president of the Association of Resident Doctors (ARD), Dr Hariharan, on the basis…",
-   "author": "Ramkrishan Upadhyay",
-   "url": "https://www.tribuneindia.com/news/chandigarh/central-administrative-tribunal-sets-aside-pgi-doctors-resignation-orders-reinstatement",
-   "publishedAt": "2026-12-11T16:23:47.000Z"
   },
   {
    "id": "7a76f91d63",
@@ -3167,14 +3084,14 @@
    "publishedAt": "2026-12-11T16:23:40.000Z"
   },
   {
-   "id": "0224cf6c23",
+   "id": "fbb70f45c3",
    "paper": "tribune",
    "section": "nation",
-   "desk": "Latest",
+   "desk": "India",
    "title": "Supreme Court refuses to entertain PIL for transferable vote system to elect PM, CMs",
    "summary": "The Supreme Court on Friday refused to entertain a PIL seeking a transferable vote system to elect the prime minister and chief ministers, saying it would amount to amending constitutional schemes.",
-   "author": "Satya Prakash",
-   "url": "https://www.tribuneindia.com/news/india/supreme-court-refuses-to-entertain-pil-for-transferable-vote-system-to-elect-pm-cms",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/india/supreme-court-refuses-to-entertain-pil-for-transferable-vote-system-to-elect-pm-cms/",
    "publishedAt": "2026-12-11T16:23:13.000Z"
   },
   {
@@ -3255,6 +3172,17 @@
    "publishedAt": "2026-12-11T16:19:06.000Z"
   },
   {
+   "id": "2dd0dd7c5e",
+   "paper": "financial-express",
+   "section": "markets",
+   "desk": "Markets",
+   "title": "Benchmark indices log gains for second consecutive week",
+   "summary": "Despite witnessing extreme volatility, the benchmark equity indices managed to end the week in positive territory, extending their gains for the second consecutive week. The gains were driven by ...",
+   "author": "",
+   "url": "https://www.financialexpress.com/market/benchmark-indices-log-gains-for-second-consecutive-week-4407760/",
+   "publishedAt": "2026-12-11T16:18:10.000Z"
+  },
+  {
    "id": "ba2b110b83",
    "paper": "new-indian-express",
    "section": "sport",
@@ -3269,23 +3197,12 @@
    "id": "8d01eef197",
    "paper": "times-of-india",
    "section": "world",
-   "desk": "World",
+   "desk": "Top stories",
    "title": "'I regret nothing': 80-year old man who slapped French billionaire outside court",
    "summary": "Michel Bosio, who slapped French billionaire Vincent Bollore outside a Paris courtroom, has said he has no regrets over the incident, which he claimed was not premeditated.",
-   "author": "Pranjal Pandey",
+   "author": "PRANJAL PANDEY",
    "url": "https://timesofindia.indiatimes.com/world/europe/i-regret-nothing-80-year-old-man-who-slapped-french-billionaire-outside-court/articleshow/136660989.cms",
    "publishedAt": "2026-12-11T16:17:38.000Z"
-  },
-  {
-   "id": "2c7a9293aa",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "“Stronger Together”: Toronto’s Sankofa Square dazzles with billboards welcoming PM Modi",
-   "summary": "Toronto's iconic Sankofa Square has lit up with welcoming billboards featuring Prime Minister Narendra Modi ahead of his two-day visit to Canada, with messages highlighting the renewed spirit of friendship and cooperation between…",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/canada-visit/stronger-together-torontos-sankofa-square-dazzles-with-billboards-welcoming-pm-modi",
-   "publishedAt": "2026-12-11T16:17:16.000Z"
   },
   {
    "id": "6998867c05",
@@ -3332,17 +3249,6 @@
    "publishedAt": "2026-12-11T16:15:17.000Z"
   },
   {
-   "id": "6514e70cdf",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "India’s submersible clears first open-ocean trial, dives to 503 metres in Bay of Bengal",
-   "summary": "India has reached a significant milestone in deep-sea exploration, with its indigenous human-rated scientific submersible, Matsya6000, successfully completing uncrewed open-ocean trials and reaching a depth of 503 metres in the…",
-   "author": "Ajay Banerjee",
-   "url": "https://www.tribuneindia.com/news/defence/indias-submersible-clears-first-open-ocean-trial-dives-to-503-metres-in-bay-of-bengal",
-   "publishedAt": "2026-12-11T16:14:11.000Z"
-  },
-  {
    "id": "68a51aacdb",
    "paper": "economic-times",
    "section": "world",
@@ -3352,17 +3258,6 @@
    "author": "",
    "url": "https://economictimes.indiatimes.com/news/international/world-news/blood-clots-developed-after-moderna-shot-witness-makes-explosive-covid-vaccine-injury-claim/videoshow/136661655.cms",
    "publishedAt": "2026-12-11T16:13:35.000Z"
-  },
-  {
-   "id": "8857a03a34",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "Latest",
-   "title": "“Happy that I bowled 140 in the SMAT final”: Nitish Reddy keen to maintain fitness ahead of Sri Lanka ODIs",
-   "summary": "India all-rounder Nitish Kumar Reddy is pleased with the pace he has generated with his bowling, having clocked 140kph during the Syed Mushtaq Ali Trophy (SMAT) final, and is keen to maintain his fitness to remain available for…",
-   "author": "ANI",
-   "url": "https://www.tribuneindia.com/news/140kph-bowling-speed/happy-that-i-bowled-140-in-the-smat-final-nitish-reddy-keen-to-maintain-fitness-ahead-of-sri-lanka-odis",
-   "publishedAt": "2026-12-11T16:12:58.000Z"
   },
   {
    "id": "87573b8bbd",
@@ -3385,17 +3280,6 @@
    "author": "",
    "url": "https://www.financialexpress.com/business/banking-finance/bank-credit-grows-20-highest-in-3-years-rbi-data/4407757/",
    "publishedAt": "2026-12-11T16:11:55.000Z"
-  },
-  {
-   "id": "73333bc0fe",
-   "paper": "business-standard",
-   "section": "markets",
-   "desk": "Markets",
-   "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVVnZ1hubnRWemxONmlxa3JMRFJwRVlndWxjcDFHZ3A1RlRQa3hlSVhVV04tN1ZnV29Da2VrNmx2cW1qaWRfcloxeHR5OUVEU0NHWHJrUWdtMkZoWjBQZVdISXJLVWc1cEJCWUtMQUtHY3JuZW5Kdm1TWElobzluNlVHejUxVUt2eFRWYmdDcjlQWWFpeFFPdGFrSjRob3B1Ni1OeElyNA?oc=5",
-   "publishedAt": "2026-12-11T16:11:09.000Z"
   },
   {
    "id": "f2a2b207ca",
@@ -3442,12 +3326,12 @@
    "publishedAt": "2026-12-11T16:09:54.000Z"
   },
   {
-   "id": "59d508ac04",
+   "id": "33f8a25ddc",
    "paper": "deccan-herald",
    "section": "nation",
-   "desk": "India",
+   "desk": "Latest",
    "title": "Karnataka Forest Department captures wild jumbo 'Pencil Kore'",
-   "summary": "The Karnataka Forest Department captured the rogue elephant Pencil Kore at a coffee estate in Hassan district after a failed attempt earlier.",
+   "summary": "",
    "author": "",
    "url": "https://www.deccanherald.com/india/karnataka/karnataka-forest-department-captures-wild-jumbo-pencil-kore-4251083",
    "publishedAt": "2026-12-11T16:07:48.000Z"
@@ -3654,10 +3538,10 @@
    "id": "4c26290b25",
    "paper": "times-of-india",
    "section": "world",
-   "desk": "World",
+   "desk": "Top stories",
    "title": "Bye bye, Mr American Pie: How Don McLean made us love the US",
    "summary": "",
-   "author": "Nirmalya Dutta",
+   "author": "NIRMALYA DUTTA",
    "url": "https://timesofindia.indiatimes.com/world/us/bye-bye-mr-american-pie-don-mclean-the-bard-who-made-the-world-fall-in-love-with-the-usa/articleshow/136660886.cms",
    "publishedAt": "2026-12-11T15:55:42.000Z"
   },
@@ -3761,17 +3645,6 @@
    "publishedAt": "2026-12-11T15:50:30.000Z"
   },
   {
-   "id": "33c77cea7e",
-   "paper": "times-of-india",
-   "section": "world",
-   "desk": "World",
-   "title": "A child abuser on H-1B visa, a Saudi military officer on diplomatic visa who killed US sailors: Trump orders tougher vetting on US visa applicants, signs new executive order",
-   "summary": "",
-   "author": "TOI World Desk",
-   "url": "https://timesofindia.indiatimes.com/world/us/a-child-abuser-on-h-1b-visa-a-saudi-military-officer-on-diplomatic-visa-who-killed-us-sailors-trump-orders-tougher-vetting-on-us-visa-applicants-signs-new-executive-order/articleshow/136660966.cms",
-   "publishedAt": "2026-12-11T15:50:06.000Z"
-  },
-  {
    "id": "32ce735fee",
    "paper": "mint",
    "section": "business",
@@ -3843,9 +3716,9 @@
    "section": "opinion",
    "desk": "Opinion",
    "title": "Finality is a financial asset",
-   "summary": "Every market rests on a promise that is rarely written down: What was done yesterday will not be undone tomorrow. Indian courts have spent three decades defending that promise. Our legislature and our ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/opinion/finality-is-a-financial-asset/4407744/",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0k3NERQS0lia3VjWHJNMmRvRmI1S29McDVRY25zU1k0cVMxSkJoSDNiY1Q0RlRFSkZvTl9faUhNMWtCNFQ2elNNeXNjWXZuWmJ5REtPWXdSY2tab0lfaEQ3SEliNGJndkdaanFXUkJzX1U0SzhNNzJVejRxXzZSTmNEUFl5QdIBjAFBVV95cUxNZEpBUmpMVFlOZUQwVFVCcDlLUzNlWmRFVTNTMUV1T1ZoSDZ6SzRqY3IxUnBsOXhsRk1CdTFDWlRIVUxrLWRhVEFoZm9LNlNCZnVKcDA2andJLUt3eUplWlVrN1BSN3FISjRneG5XZ0RHWTZ4WW16YTR1bjljS2ZFeVN0OUtpOTFUUDVfVQ?oc=5",
    "publishedAt": "2026-12-11T15:46:02.000Z"
   },
   {
@@ -4151,9 +4024,9 @@
    "section": "opinion",
    "desk": "Opinion",
    "title": "Mind the boundary",
-   "summary": "RBI’s proposed oversight of trustees raises questions of regulatory reach and institutional neutrality ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/opinion/mind-the-boundary/4407733/",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YZFE3bDNsci1KQXZGR1J6bmxiTnMyN2pZWDEtcXZ6SGl3LWlTUVBjeW1xRnZrdGQzdnFtb1IwNTF5LUNveGZ5S0pBcUdWTWdkWDNTNTlmVk1QZWo0UEZScWVzNUY1M3lmUTJqZzZ0bWRVN25YVkHSAXxBVV95cUxQLXVtcGxmcThfU2NZVGhmQzhtM3Z5aDU2eWlxVVZQblFrQkprOWVWRjNsN3p5WGRLN2ZMbVEwYlh4eHVBRDM2dHF3LXN1cmNmSkhHaW4ySE84NGNCQksyT0ZEQ0lISHk5ZnBkVUpkdUd5em5GbEwwUndKekJw?oc=5",
    "publishedAt": "2026-12-11T15:24:17.000Z"
   },
   {
@@ -4239,9 +4112,9 @@
    "section": "opinion",
    "desk": "Opinion",
    "title": "Battling over icons and identities",
-   "summary": "The ability of political parties to deploy historical, cultural, and religious figures will play a decisive role in upcoming the Uttar Pradesh elections ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/opinion/battling-over-icons-and-identities/4407719/",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYkM1eGNlT1FjeUNVcE5xQk45alcwdE8tb09vN0NpVThoSnJqY1Boa0MzSWNUXzd2eFRPV3hlenBhaGItMHZSOUxMQlZUVm9BNWFoZkREZjhrYUFRV2ZTZGstZlBtY0Zud2JaT2VBRkJuazAzWTdjdzlpUFIwdzNFb1Y1R0dxMmZDLXlIUtIBkwFBVV95cUxObzl5WTlrUkc5b3Jtd25pVVQ2YTNhb1VoSXhOUWQwOW4zM3Q4Yl9lWTNDRklybUZoSmVfVGZjRVZVVzZGMU9IWnpuYW9HWk92T1JoVXJXbUl6S09MdTkycWJxVXptQ09xMi1jalg3ZDNaTVJUQWNXMjFSM3h0bjd0UThrdE81UUVxR0FQVXB5NXdpM28?oc=5",
    "publishedAt": "2026-12-11T15:16:35.000Z"
   },
   {
@@ -5053,9 +4926,9 @@
    "section": "nation",
    "desk": "Explained",
    "title": "Punch the Monkey dies: How a lonely macaque became an internet sensation",
-   "summary": "Earlier this year, videos of Punch the monkey clutching an orangutan stuffed toy had endeared it to millions of internet users. We explain why it suffered abandonment and aggressive behaviour from ...",
+   "summary": "",
    "author": "",
-   "url": "https://indianexpress.com/article/explained/explained-global/punch-the-monkey-dies-how-a-lonely-macaque-became-an-internet-sensation-11001875/",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS2tuQkF4b1BlZWpBZHNEcWNFR2F1YjlxLTQ3MjBqekpvYnF5WDJHRzM4RlBfWUVRQTFvalFHNnprQVpMb3REYWVucWdHeWlkaUkza0ZQNHJVTHBNSWNuWG51REJyTlVpX0s5TWJ0LUdZTUk1RGpvbWNGWUNRYkhuYnFEck4za3FUUTIzTWpveTFoSUo1U3BaWkFJdlg0MG9lbWlCUXU4ZmFfaGdPZW1UVkdWT0tzWlhIWHQxcTdsOEt4SXVfeUFiRmZCSDF1WU9kajJxMFVDRU9Rd9IB4AFBVV95cUxPMjVabXQ1ZHJ5VTFNc1JjTjJpZkVqNndNZmloNllZWjZZVEZEcjBobVlpY08tRmFPaExTT2NtZEtNQ2pXcTJuaHZKR1BnNnRvNWpwRXZ5amZMSGthaDlfRUw2MVJjV0xDVXpCaktGRzRZbVMyRE9uY0NsTWNZZjVSWk5iay1yY05zY2NkNjNWN1dPUl9RQ2NMLTJHcFFpNTVnM2FNMUc4Z2pwaVZRWVVLSXM1NUtLbWZnQkNUTXU0Zmp6aWdvM3NRY3NWMVZLREpQbE0wZENmTXpTN2tXZk14Ng?oc=5",
    "publishedAt": "2026-12-11T14:30:35.000Z"
   },
   {
@@ -5284,9 +5157,9 @@
    "section": "world",
    "desk": "World",
    "title": "Russia attacked Ukraine with 36 cruise missiles, used ballistics, military says",
-   "summary": "Ukraine downs 31 cruise and three ballistic missiles after a massive overnight assault involving numerous unmanned aerial vehicles.",
+   "summary": "",
    "author": "",
-   "url": "https://www.deccanherald.com/world/russia-attacked-ukraine-with-36-cruise-missiles-used-ballistics-military-says-4250930",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOUMxSlFCeDdXZVpHRW5zdHZnMDlXdXlId3ozZ3pMaDlTWjdVbF9tZkF1VEV3cUd3TkdZWXRKbGIxV1FXSmRqaUw2YkJWTnhlOGVudlA3ZjdxTFpfbXhNUVJ3ZnpOMzZSbHkxNjBLcGZqQVZCRjQzUWZIZzhQWmlCaXA3UVFWRHFNQ3loOW5KVDF0c2dGMDMxTDU2VEZOUklDQ3hya1dwR251b09JNFplYVB0RHZDeC1MbjZ6dg?oc=5",
    "publishedAt": "2026-12-11T14:13:58.000Z"
   },
   {
@@ -5911,9 +5784,9 @@
    "section": "business",
    "desk": "Business",
    "title": "Fee war simmers in food delivery",
-   "summary": "",
+   "summary": "Ownly shifts to distance-based delivery fees in Bengaluru, raising most order costs while staying below Swiggy and Zomato. See the fee breakdown.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWxjRWdxYzJ6elB6eHBaUG9HNDQ1TG8xODROTldEVnVyeHFPNGx6aGRFaGtCWEtrTGNfN1Zva1dIcnllQXg5d1RoV3pYWUxmbl9teWdZT0VwdDUwcGEyRk5EN1plbDRzemlGS0dwR3JOUUJQc1dIcjYtNl9CNkl0OEh6Y2s2Nm5UYW9zNlFoT2lrQdIBmAFBVV95cUxQcldfV0JnWTFZSHFzem5aYTRIdFdLSGhadEREMXdWOWdoVHM2OFU3ZFEwUXdMVjRmODduSVBFWDhRbGdnRFFtQUFEcHdJbllXeW1rMnNleWo5SkVJd2xQT1BLR2Y1YTBWeEpqSW4teFVYcGc5M29kRW5jeTVmR0VGeThYempKQ05OQ0NESHgzN3lGRkpFZW4tWQ?oc=5",
+   "url": "https://www.financialexpress.com/business/news/fee-war-simmers-in-food-delivery/4407589/",
    "publishedAt": "2026-12-11T13:23:58.000Z"
   },
   {
@@ -6010,9 +5883,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Gauri Khan restaurant row: Congress questions Mundhe, FDA chief says action based on facts",
-   "summary": "Congress MLA Aslam Shaikh says lakhs of people eat at roadside hotels which do not maintain proper hygiene, but the FDA was not paying enough attention to them ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.telegraphindia.com/india/congress-questions-tukaram-mundhe-over-action-against-gauri-khans-restaurant-fda-chief-says-action-based-on-facts-not-name/cid/2193914",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMUU5ZFFXMkc0QWQ0dVpieV9Bcjhtb0FEV0dpSjFkZHVxZWt4QXNDX21fWTdIUzRBeWFQaENsZDNKN2dTbFJCS1BOUmJybmtfeGVzQ0xsM3g4cWlfR3ViRlFzVHRiVldIelhSNTFHOUk1TDEyRGl5QVhmeDBwTEthbHZRVU1EWlVzX21JcFZMYldQVXhYUlJfOVk3X2pKeTZFMGIyZGhkZzdtN2NoVzh2eHRtUE5CVzB0UGZHOEVNQ295OEdqSjRsUlFqQWN4S3laT1FreURISWFjeFE5bXVXVklEUU9IYjZFTFJmLW03N3oxcHVGZFZQR19Sb0JWMDc40gGGAkFVX3lxTE1xdVVrb0NpOGRYN3ZvY2xMNkNpc3dtajhkTUhYR1dnNVZDa2h2TEJ5cW1idDdSYkNBR1B5TDExLWhmWnlST0tFTEpybGZHeVEzSFcySVBIXzlOdDQ3el9NZ1FMR2k2dFV5SVp2M1hTcXdKVTBIRGVWZXpWR3RONUNXc25EQUdTckNLbVFXX1V5cFdOQkJfYUxucjk3eHlrNWtaZmNRUDNHVlNKU3ZBVkZkNHA3UUszYmpWb1lRQ1Raa3lfZ1F3TWh3XzlrcFhDY2d4bzI3Q2VpcUd4ckJjS2pRQ2lrNG9ORTQyWDA5d0lPZFJOcVhrbHRCelI4MTJUZGZ3bnl6WFE?oc=5",
    "publishedAt": "2026-12-11T13:14:31.000Z"
   },
   {
@@ -6065,9 +5938,9 @@
    "section": "business",
    "desk": "Business",
    "title": "Reliance to pay Rs 16,371 crore to government to settle decade-old KG-D6 gas migration dispute",
-   "summary": "",
+   "summary": "Reliance Industries agrees to pay Rs 16,371 crore to the Indian government to resolve a decade-old Krishna-Godavari basin dispute.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlVGeWYwT0d1OHBCLVJGQncxZGdUUjl0dVVrVFdGNG51aFMxa2VMNWRfYkRhS2x0c01IWFNnbV94MGRYZG92VWxxSlFEUk5mRldrZmdpa0FtZUN1emtwV3hFVk9CYVpoZVRhWl96aklfWWhLYml2LUE1MEJXR3VJQ3ZyS0lxQWZaUEJzOFJxWnBnaEFLeXgyQmlyUjdHNlZQM0VDQVBJNjZUNGxISmVyYVhuTy1wQVRSdEVuQVJRUE4yM19YTlc3eDNKZ05ZZ21QVU1LeVlrWlAteWRjLXBDVU8yUQ?oc=5",
+   "url": "https://www.deccanherald.com/business/companies/reliance-to-pay-rs-16371-crore-to-government-to-settle-decade-old-kg-d6-gas-migration-dispute-4250765",
    "publishedAt": "2026-12-11T13:08:52.000Z"
   },
   {
@@ -6131,9 +6004,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Bharatiya Mazdoor Sangh seeks hike in gratuity ceiling to Rs 40 lakh, calculation on 26 days’ wages",
-   "summary": "",
+   "summary": "The Bharatiya Mazdoor Sangh (BMS) has urged the Centre to double the maximum gratuity ceiling from Rs 20 lakh to Rs 40 lakh and increase the calculation period from 15 days to 26 days’ wages for every ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQWpIMUJRQjdDbVdzcWlhZXBLQjk3Wm1ZVXhhU1VocVNhaGtMbEgxX1hpNVJtUllrYjBrMkw5NFY4V19WQVV2YjctUkE2OWdBbEtOUW9abTAxa01KNWxUZlZUbzhDYnc2dm5nUlhGMjZ4bkdLVzRHc3JMZWlxQ0xYakJENUZyWVh2Vm51UTlzYjdaZmMyd3NTc1V3NzJlRm96S2J6dkZJY0tnN3h5TGo3TjZjSUFTMThLVkp0ZEQ0ZjBNWlJIQmNELThkV2VUb3h1LWE2bg?oc=5",
+   "url": "https://www.tribuneindia.com/news/india/bharatiya-mazdoor-sangh-seeks-hike-in-gratuity-ceiling-to-rs-40-lakh-calculation-on-26-days-wages/",
    "publishedAt": "2026-12-11T13:04:03.000Z"
   },
   {
@@ -6522,6 +6395,17 @@
    "publishedAt": "2026-12-11T12:40:27.000Z"
   },
   {
+   "id": "99769e1166",
+   "paper": "financial-express",
+   "section": "markets",
+   "desk": "Markets",
+   "title": "Tieramet Stock Split History - Past Stock Splits, Record Date, Split Ratio & Year-wise History",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CQkRQV3VGc3ZZSm9oVlRVM241Yk9odjJkYjgwQ3d0enJXLWxjZUxWUndTLWItZkFFLTdReTVaTlIwMVNQZ1JTeEpxTlAtVmJUd1VPRm1PVE8xTzNZV2o5Sy03NGtKUERac1VCbGNsM3ZpbHUxYm0xZGFzZnE?oc=5",
+   "publishedAt": "2026-12-11T12:40:25.000Z"
+  },
+  {
    "id": "681081ff9f",
    "paper": "the-hindu",
    "section": "business",
@@ -6531,17 +6415,6 @@
    "author": "",
    "url": "https://www.thehindu.com/business/Industry/gland-pharma-gets-pas-nod-from-us-fda-for-additional-formulation-site/article71804054.ece",
    "publishedAt": "2026-12-11T12:38:59.000Z"
-  },
-  {
-   "id": "c283646a0a",
-   "paper": "financial-express",
-   "section": "markets",
-   "desk": "Markets",
-   "title": "Tieramet Bonus Share History - Announcement Date, Bonus Ratio & Year-wise Issuance",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WQVFBZ3FnbjhCcnJoWHh6THExSnoyOFBfTTRuR0RCNThUemVvNW9lSkZXQU43WFl3a3dBNnpkRFBScUt0ZWpSdFgtOWZWdk41QUs4OFdRb3JfN0h0NVBrWnRDWDZ3NU5BczBkVWRHaENCOVRYT2k2NUp0VQ?oc=5",
-   "publishedAt": "2026-12-11T12:38:50.000Z"
   },
   {
    "id": "2ba78a1736",
@@ -6934,9 +6807,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Karnataka passes cow protection Bill, vigilantism now a punishable offence",
-   "summary": "The Karnataka Assembly on Friday passed a new cattle protection bill that retains the ban on cattle slaughter, increases fines for illegal slaughter and trafficking, and makes private vigilante ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.tribuneindia.com/news/india/karnataka-passes-cattle-protection-bill-makes-vigilantism-punishable-offence/",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnVQeG1Md1RQLWpCS2RlX2ZuVV9hQ1gzNnhhWWNDUXlkSDVDcUNFN1VoNG02MkpKYlgtTmd5eUpNY0ZjSnBoM3pTUldHMDU3RkQwMW5NNV9OU2I2Y0RFYmlQWUhYcG5QSzRLbmZtcDNkaVZsX055N0E2OS1tTUJ3UnFJVE1kMkNPMndPVU9Zb2JBaXBtWGNrbXBSVk9ENmNNNDdicklCbGpDQVJ0amQ2c1pXaFktdmJL0gG8AUFVX3lxTE1LekVGcl9fRnh3WUF3OTctOGIxdW5RblA2SFk1V2hwTWdpVkhxX3lJa19rN09oVlllUS00QWo5QzJOa1dNNFdORHBPcXBLZDVfTUtzOFVVVnRiODNGNnhnWHFVMkk4RWlUX2oyeDVDdlJmVHRlaGl5YVp5Rms3YkRVWkhtajNYSzNwbVNmdmpKV2wxMDFoZ3k3UmF6NUkyN2JyaUE2YlJFdTJCOUoySm4wU0lac2xzYWZ6RkNf?oc=5",
    "publishedAt": "2026-12-11T12:11:31.000Z"
   },
   {
@@ -7099,9 +6972,9 @@
    "section": "markets",
    "desk": "Markets",
    "title": "Atomberg IPO subscribed 2.33 times on Day 1; retail investors lead demand",
-   "summary": "",
+   "summary": "Atomberg IPO drew strong retail demand on Day 1, with bidding open till Dec. 15 and listing slated for Dec. 18. Check details before applying.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbGd1RVVTaUx6VGRHUEpqV0NxSHI4YmwtcS1tX3oyb2NoNkVvVnZBSENxVWp6dmtiajdfeTRxOEVCOFlveXRVekRQcVNhZGJSZEtWRG9tQzlCcEMxTlRTWE8yR3ZZX3NtYXMzRVU2MXItSkFFSmZIQ2puTGxtb0lIaHRDQ1JQaWZ4X3pRUU5Ra05Rd1lIS2E4QXFlbTVWdzV5QUdHWTRWY0xBVGhlVzlSclBKdlpkRkp5eFk0RTZBdTF6Q3hQSjFrMzNn0gHQAUFVX3lxTE9xX3ZmTmhYVVpjYVlLQ21uTXp1ZElxaVFEcEVtS1U2blRMeU9fZnpJbFpMNFh6ejFJdGwydTFnYnhNVlNLX0lVQXZZM0Y0bGI4ajdlX0pGNTRzSlhUTjU4bDFCcS1QV0NPbE5uMXFBVUNzQlNOMVhNaWliMUd2YkI1bFc5YjhkMF8tNFRPYURSQTBRaGtIU3dsTjQ5MlExb2xqWlpRS2N4WllzNnAtenQ4WUxSWHM5eU02djAxTGRwS0UtYVBGQXQyUzVzSjJLazk?oc=5",
+   "url": "https://www.financialexpress.com/market/ipo-news/atomberg-ipo-subscribed-2-33-times-on-day-1-retail-investors-lead-demand/4407480/",
    "publishedAt": "2026-12-11T11:49:49.000Z"
   },
   {
@@ -7886,17 +7759,6 @@
    "publishedAt": "2026-12-11T10:52:42.000Z"
   },
   {
-   "id": "2222699da9",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "Romanian Senate President Mircea Abrudean-led delegation calls on President Murmu in New Delhi",
-   "summary": "A parliamentary delegation from Romania, led by President of the Senate Mircea Abrudean, called on President Droupadi Murmu at Rashtrapati Bhavan, with discussions focusing on strengthening ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/world/romanian-senate-president-mircea-abrudean-led-delegation-calls-on-president-murmu-in-new-delhi/",
-   "publishedAt": "2026-12-11T10:52:15.000Z"
-  },
-  {
    "id": "abba6419bc",
    "paper": "tribune",
    "section": "nation",
@@ -8150,6 +8012,17 @@
    "publishedAt": "2026-12-11T10:35:20.000Z"
   },
   {
+   "id": "6f9019bd87",
+   "paper": "financial-express",
+   "section": "business",
+   "desk": "Business",
+   "title": "Arkam Ventures buoyant on India-centric AI in retail, B2B",
+   "summary": "Arkam Ventures, an early-stage venture capital firm that has backed startups such as Skyroot, Kreditbee and Jar, plans to make five to six investments by the end of FY27 in deeptech — especially space ...",
+   "author": "",
+   "url": "https://www.financialexpress.com/business/news/arkam-ventures-buoyant-on-india-centric-ai-in-retail-b2b/4407884/",
+   "publishedAt": "2026-12-11T10:34:00.000Z"
+  },
+  {
    "id": "e2cd8a8a03",
    "paper": "indian-express",
    "section": "sport",
@@ -8191,6 +8064,17 @@
    "summary": "",
    "author": "",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORV9ldkJnbG5qRE9OaTJ3NDZ4VkNkQm1VY0R2SnpNb1hoSXFyZGxEdEd3aWhubmxjWUZoMjlzcXhJVnY3bm51M3pIMDdvTG1jNjVYMlNLTzZmQU9COG02SThTQmZWMEViV0NxZmVqQmlrdm9GY3V1VXdpbnZaTzN1QTAzX1FCVHFOWDFnRzJ5S3lrdw?oc=5",
+   "publishedAt": "2026-12-11T10:31:00.000Z"
+  },
+  {
+   "id": "9e9ed96541",
+   "paper": "new-indian-express",
+   "section": "opinion",
+   "desk": "Opinion",
+   "title": "Yearning for drama, fenced by failure of imagination",
+   "summary": "There is a delicious, almost Shakespearean symmetry to the latest skirmish in South Asia’s longest-running geopolitical soap opera. On November 30, the Pakistan ...",
+   "author": "",
+   "url": "https://www.newindianexpress.com/opinion/2026/Dec/11/yearning-for-drama-fenced-by-failure-of-imagination",
    "publishedAt": "2026-12-11T10:31:00.000Z"
   },
   {
@@ -8298,9 +8182,9 @@
    "section": "business",
    "desk": "Business",
    "title": "Tata dispute should be resolved internally, says Sitharaman; warns of brand damage",
-   "summary": "Union Finance Minister Nirmala Sitharaman defends the RBI's independence as Tata Sons faces a mandatory listing requirement and political criticism.",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/business/news/nirmala-sitharaman-says-tata-dispute-should-be-resolved-internally-warns-of-brand-damage/4407421/",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTmg4TURGS01ObTNvYXdYZG1na2VMTl9KY0gyUDB2QThac0lqTmxQWTBRY3ByOFh5ZjN4MHo3M1ZPX3pGQXJlSTl3dDNCQXNRQVJLV2pZTnI1eGE0dXQ5ZUQzbk9CaUJrTmdybldlT0Q3Tks2TU5tZERvbnNhNGlRUFZJSm90ODJhRWUtVGk0Y3ZNMGZ4eDJCNDVCSmlLbXV3OC0ybC11MG1FVmZPZ1hYM2k5Vm5NTmRfbDJMeFNPSWFEQXdpbXNabEY4WGR6RE9ubG5nRVBtcUwzVUZM0gHjAUFVX3lxTFBIT3VyeWNPNnhSem1mSUd3cWVLSnpYa3lsQm80dlBlSW5ZQlhERDNQdWNKZVJkeTk1bGtQWkotWWZmdWNmM3BqdTdyR2pHX3JjcDRJLURPbkRRUUlQbklKLUVnYVJwWHRIbkZfTThBRS12YTR6ckFrYkM1ZEw4c3Q1SVhnb1hTZi1Zc1NlR0lqczN6TnZsUXY5VFRwVWM3cTZmcmExbUJqTlRNS19ZQVNIXzM5dzJXejB3N0xsclkwNElmdWlhOGM3dW0yWmhCSW1HZjhCVVZiZ3dTZ3B0WjFIbUpJ?oc=5",
    "publishedAt": "2026-12-11T10:24:35.000Z"
   },
   {
@@ -8335,17 +8219,6 @@
    "author": "",
    "url": "https://www.thehindu.com/news/national/kerala/cbi-secures-deportation-of-wanted-drug-trafficker-from-oman/article71803516.ece",
    "publishedAt": "2026-12-11T10:23:04.000Z"
-  },
-  {
-   "id": "0102c0273d",
-   "paper": "financial-express",
-   "section": "markets",
-   "desk": "Markets",
-   "title": "Govt raises Rs 4,510 crore from SAIL offer for sale",
-   "summary": "SAIL’s 7% OFS closed at ₹155.75 a share for ₹4,510 crore after strong institutional bidding, lifting FY27 disinvestment proceeds to ₹55,757 crore.",
-   "author": "",
-   "url": "https://www.financialexpress.com/market/govt-raises-rs-4510-crore-from-sail-offer-for-sale-4407880/",
-   "publishedAt": "2026-12-11T10:23:00.000Z"
   },
   {
    "id": "a3496db626",
@@ -8606,9 +8479,9 @@
    "section": "business",
    "desk": "Business",
    "title": "$6 Royal Stag outsells Johnnie Walker, lands in India-UK dispute over bulk Scotch",
-   "summary": "",
+   "summary": "It's what most young and middle-class can afford on a regular basis in the country... most people don't realise these whiskies are not aged,' says ex-chairman of the International Spirits and Wines As ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVd4ajJJb25xSFlPVXBxb2JnRUhZMHpuTnRoamtiTmdCV1pwTDNhNlEwaXlUWTNBMmIzYTh2ZGRveGZ3V1dBUC1ZSlphRFFQRm4tbzkwNFJxbTVmaFMyMlhLRDlpb3NGaXJZZUlFdFBsZ3ZFOGpGRWVaZHZKM0JFcVZQRms4TkxieHhDSFpKc2tseWlZWGtxNGpKaFlvU1g1N3BiNTRwaFk1TXdHMDI0LURfN01wUlRiMUlRSEFaVmFQVktXbGNlLdIBzgFBVV95cUxQUllkamFNelpKbnBrZDZVQlJ3T3JFOV9neGlXYjRpUzF4cDczOXRDNk41VG1OLU5zaVdrdlFHNEJoaDlRa3NPTlhMc19CTG1HdjdEaW5hQVk3VGhJQmtJMDVEV19LS3BVQjhGRjNVb3ZuMGZiMVpjVm9CN3dNUHlISGNqelNQQzdJX2YySGhuV2VJZEx3T01BbVo1MDFMandrcEZKbXBrOU1OblNhN3JWS0d5OThMZUttVHNLcV9ual9YVHRNNkcxQTJjTXNKdw?oc=5",
+   "url": "https://www.telegraphindia.com/business/royal-stag-outsells-johnnie-walker-lands-in-india-uk-dispute-over-bulk-scotch/cid/2193891",
    "publishedAt": "2026-12-11T10:03:14.000Z"
   },
   {
@@ -8733,17 +8606,6 @@
    "publishedAt": "2026-12-11T09:57:07.000Z"
   },
   {
-   "id": "160ce80d36",
-   "paper": "indian-express",
-   "section": "world",
-   "desk": "World",
-   "title": "- The Indian Express",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajk2bFZjcW45SGdBSHZBNHltN2haNU1mSmQ5ekFZOG9CVndkRVcxQUpPQnIyMGxIclhFSHRXQ1pnUWpBN25DN3pqTFdxZXV5MWQ1UTdWb2FSNndOQ2VUVUg2dkNRYVV6MTRGWk9Ed0x1WlJXMjhTejEycGFRUk5KQkNHVEpPbzl2Ykd6a3Z2Q05sdWVuSDh6YmJPMU45WW9sM0p0b3JXXy1RUHEyYzdtajVoMVNBcXlUbklqLW5sUTU?oc=5",
-   "publishedAt": "2026-12-11T09:56:35.000Z"
-  },
-  {
    "id": "0bd0b04f43",
    "paper": "indian-express",
    "section": "nation",
@@ -8832,15 +8694,26 @@
    "publishedAt": "2026-12-11T09:49:10.000Z"
   },
   {
-   "id": "6ccb584e3d",
-   "paper": "hindustan-times",
-   "section": "nation",
-   "desk": "India",
-   "title": "‘DGP advised me to hire private bodyguard’: Goa MLA alleges collapse of law and order in state",
-   "summary": "Sardesai claimed he was asked by the state Director General of Police (DGP) himself to hire a private bodyguard.",
+   "id": "ef235289ab",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "\"Exciting time for the relationship:\" Indian Consul General in Toronto says diaspora excited to meet PM Modi",
+   "summary": "Mahaveer Singhvi, Consul General Of India In Toronto says the diaspora is eager to hear from the Prime Minister ...",
    "author": "",
-   "url": "https://www.hindustantimes.com/india-news/dgp-advised-me-to-hire-private-bodyguard-goa-mla-alleges-collapse-of-law-and-order-in-state-101796981444767.html",
-   "publishedAt": "2026-12-11T09:48:13.000Z"
+   "url": "https://www.tribuneindia.com/news/world/exciting-time-for-the-relationship-indian-consul-general-in-toronto-says-diaspora-excited-to-meet-pm-modi/",
+   "publishedAt": "2026-12-11T09:47:00.000Z"
+  },
+  {
+   "id": "50e079e3dd",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "\"Going to see a festival\": Alberta-India Chamber of Commerce Prez on PM Modi's Canada visit, says \"great start to a reset\"",
+   "summary": "Describing Prime Minister Narendra Modis upcoming visit and his engagement with the Indian diaspora in Canada as a festival-like celebration, Anupam Srivastav, President of the Alberta-India Chamber ...",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/world/going-to-see-a-festival-alberta-india-chamber-of-commerce-prez-on-pm-modis-canada-visit-says-great-start-to-a-reset/",
+   "publishedAt": "2026-12-11T09:47:00.000Z"
   },
   {
    "id": "85665275bf",
@@ -8863,17 +8736,6 @@
    "author": "",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQW9YVXJZNHdaWlk2WGZxc1VpUVp0RWh0N0JTQXpQYi10YkllWTZyQ01ISzF5MktwLXJtMkNiMnQzc215Z256VmlwMU5yaGM2RXp2Z2xkQjhSak9QZ0g0R3ByTDZoSV9wNGtJOW5RRmZjSHVhTk9jMHJVY3lGd29FOERMcndKWVNpWjFVQkNBZk9XM2VJX3ZPMmFtZFJTcFpDNVM3MjNTNWRyUVBnMm5xSUR3SHp2SUwzNW1hNkJhcUROUC1ndDRHa2NMUXhVbXJJQ09hZNIB2gFBVV95cUxNT3ZZOFBMWkZFbDZBR2hXN1B0NXpSTm50YzFHa2RjbU42TmYzRGRuWHl3V2dGMUNJWHJLQkNfOEpqM2JXZVVLcWVtRXlEYmJwUEQwWVEtMmxPUDVmX3pfYUxLUHpjZUFWejNNZjV2UFdVZzBsUnpqNlRIbDVNTW43cUhZMUVoa21jenpBbFlxSktXRU9pbDQ1blEzT0F2YmN4eUgwV1dhaDFKd3ZTc3pRcmVnQzNIUjBRdmhlcUtZT3NPMlhBNllMVEY2U1hDR0NZS1ZQeWVXOTBWQQ?oc=5",
    "publishedAt": "2026-12-11T09:43:36.000Z"
-  },
-  {
-   "id": "0a2b0432c4",
-   "paper": "deccan-herald",
-   "section": "nation",
-   "desk": "India",
-   "title": "RTI activist murder case: Special court rejects anticipatory bail for BJP MLA Prabhu Chavan",
-   "summary": "A special court in Bengaluru denied anticipatory bail to BJP MLA Prabhu Chavan, citing potential threats to witnesses and evidence destruction.",
-   "author": "",
-   "url": "https://www.deccanherald.com/india/karnataka/bengaluru/rti-activist-murder-case-special-court-rejects-anticipatory-bail-for-bjp-mla-prabhu-chavan-4251207",
-   "publishedAt": "2026-12-11T09:43:00.000Z"
   },
   {
    "id": "32f1bec446",
@@ -9072,6 +8934,17 @@
    "author": "",
    "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/dubai-gears-up-for-the-32nd-dubai-shopping-festival-as-winter-jewellery-season-commences/articleshow/136649743.cms",
    "publishedAt": "2026-12-11T09:24:38.000Z"
+  },
+  {
+   "id": "cdb3ffbb37",
+   "paper": "indian-express",
+   "section": "nation",
+   "desk": "India",
+   "title": "- The Indian Express",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaW8tVW9CcGJ6QzJwM2ZaV1lSaFh2dkw5d2swd0kzYmNwMU1XUFBmTi02clF0YWdWb0pNUGpuQnozM3paTXZneVc3a3ZOdGlyNmVEZ1Y0QzFqZWdRakJSeWdsbDNFeUNiVnd5WjFRZUUyRmRuekhYRzlSQVExNDRSRnpzRTdnOVhNOVU1dDJkN0l0eW1XZVQyaDBELTlVWkdpWVYtTzFWbEtrOGp6bDJB?oc=5",
+   "publishedAt": "2026-12-11T09:24:24.000Z"
   },
   {
    "id": "dadd10ab15",
@@ -9382,14 +9255,14 @@
    "publishedAt": "2026-12-11T09:07:12.000Z"
   },
   {
-   "id": "dd35183473",
-   "paper": "indian-express",
-   "section": "nation",
-   "desk": "India",
-   "title": "Wedding photoshoot in Kerala waters turns tragic as boat capsizes, videographer goes missing",
-   "summary": "Police have booked the beach resort near Kovalam, its owner, manager and the boatman after it was found that they had allegedly arranged a dilapidated canoe without any safety measures and life jacket ...",
+   "id": "5b379fffe1",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "Indian embassy warns nationals of Schengen Visa fraud, says several detained after illegal border crossings via Bosnia",
+   "summary": "The Embassy of India in Budapest on Friday issued a strong advisory warning Indian nationals against fraudulent agents promising Schengen visas and lucrative jobs in Europe through Bosnia and ...",
    "author": "",
-   "url": "https://indianexpress.com/article/india/kerala-wedding-photoshoot-boat-capsized-videographer-missing-11002036/",
+   "url": "https://www.tribuneindia.com/news/world/indian-embassy-warns-nationals-of-schengen-visa-fraud-says-several-detained-after-illegal-border-crossings-via-bosnia/",
    "publishedAt": "2026-12-11T09:07:00.000Z"
   },
   {
@@ -9420,9 +9293,9 @@
    "section": "markets",
    "desk": "Markets",
    "title": "Astral: Motilal Oswal sees 31% upside on margin recovery, new business revival strategy",
-   "summary": "Motilal Oswal reiterates Buy on Astral, seeing 31% upside as margins and new segments recover; see what investors should watch next.",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/market/astral-motilal-oswal-sees-31-upside-on-margin-recovery-new-business-revival-strategy-4407360/",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaGlDTXBuRU5TTTZMeDRaTzFEbVo4YmlTWEJ5ckpjNjd2cE5tV0FCQnI1SE9TNGpOTE9lTTRWbUJVRWJKUHVCZWtyTlNXZUs3OHNyay1fN2FfUTBYdXJEbGkwUHMwbnRIcWhScURjNm1DNy1rdC10QXhRS3dRM0ZZMHZublJ0bTZDeU5EeTZ6TDVpN191TkJFVWhSbFJuT25yc1dkOFdFbWlqSk1TMjRWVUFxUW1DaEpxR1luQzRaMG41SVctRGZrSUhMbGdHUdIB1AFBVV95cUxPelprcTA2WTdGeUNtbnBSX2lxU1cxaDdodUdRMDRXOVNUMFJKUkctbHJ6anB1ZEZFMnhVMGk5YXFRMTFiNEFxZzh3TVJtZmNqQ09rajhtM0RtaTR2Qm51a2pYeWJCd182RU1Cb3FWUllKUU5Nbi11cVhoVlZILXhaTUREYjAtODkzQnJMc2lwMW9WQWlyVndjMDFQZUNJbnhqc3V6c2dNMi1Vd2k3d0lwZ05FYU9XQk92NFJ2ZW5DcGNwbE1EM0dXa09qMkRraWNxYzVNWA?oc=5",
    "publishedAt": "2026-12-11T09:06:32.000Z"
   },
   {
@@ -9624,6 +9497,17 @@
    "publishedAt": "2026-12-11T08:53:00.000Z"
   },
   {
+   "id": "d08de7fb43",
+   "paper": "business-standard",
+   "section": "business",
+   "desk": "Companies",
+   "title": "कॉरपोरेट आरऐंडडी खर्च का 59.5 फीसदी 10 कंपनियों से आया, टाटा मोटर्स की ...",
+   "summary": "Corporate R&D Spending: सूचीबद्ध कंपनियों ने वित्त वर्ष 2024-25 में शोध और विकास पर करीब 95,400 करोड़ रुपये खर्च किए। खर्च में शीर्ष 10 कंपनियों की हिस्सेदारी 59.5 फीसदी रही। अकेले टाटा मोटर्स का हिस् ...",
+   "author": "",
+   "url": "https://hindi.business-standard.com/companies/industrial/india-corporate-rd-spending-tata-motors-leads-top-ten-id-17950534903/",
+   "publishedAt": "2026-12-11T08:53:00.000Z"
+  },
+  {
    "id": "7795774543",
    "paper": "the-hindu",
    "section": "world",
@@ -9712,6 +9596,17 @@
    "publishedAt": "2026-12-11T08:47:23.000Z"
   },
   {
+   "id": "e8796c1905",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "India, Saudi Arabia hold bilateral meeting to strengthen cooperation in Haj management",
+   "summary": "Further strengthening the long-standing ties of friendship and cooperation between India and Saudi Arabia, a bilateral meeting was held between Kiren Rijiju, Union Minister of Minority Affairs, and ...",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/world/india-saudi-arabia-hold-bilateral-meeting-to-strengthen-cooperation-in-haj-management/",
+   "publishedAt": "2026-12-11T08:47:00.000Z"
+  },
+  {
    "id": "8c23fcb633",
    "paper": "times-of-india",
    "section": "nation",
@@ -9765,6 +9660,17 @@
    "author": "",
    "url": "https://hindi.business-standard.com/companies/news-companies/reliance-to-pay-rs-16371-crore-in-kg-d6-gas-settlement-id-17950534905/",
    "publishedAt": "2026-12-11T08:44:00.000Z"
+  },
+  {
+   "id": "5272448713",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "Israel's new Defence Minister Liberman moves to reinstate \"administrative detention\" for Jewish extremists over attacks on Palestinians",
+   "summary": "Israels newly appointed Defence Minister Avigdor Liberman on Friday announced plans to reinstate administrative detention orders against Jewish extremists suspected of attacking Palestinians in the ...",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/world/israels-new-defence-minister-liberman-moves-to-reinstate-administrative-detention-for-jewish-extremists-over-attacks-on-palestinians/",
+   "publishedAt": "2026-12-11T08:42:00.000Z"
   },
   {
    "id": "0c7e382b69",
@@ -9937,10 +9843,21 @@
    "section": "markets",
    "desk": "Markets",
    "title": "Can Rs 15,000 cr AMCA bid lift Bharat Forge? Nomura sees 12% upside on jet push",
-   "summary": "",
+   "summary": "Bharat Forge’s AMCA bid win could unlock a Rs 66,900 crore revenue opportunity. Nomura sees 12% upside. Here are the projections and key risks.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeGUzbXhiUFExc1IxWWU1S3B3ZHplV2hUUTU0QS1SZVBlYkczdHNFR25JdldsVUdzN2lrbm94Z3NpZkdfOHZpelJVTzB0cDV1TFVtMkRLWk1weUE1Y0xaZkNNdFpfZ0N2bHRLYjVCMC1qZzdIcm1wQU1DU1RoUkVhQ1MyVjVkdHF6SkxDaWtISHNkRTUxOUJwQzlXYUM4WXpWcVBMVzdGYTllNmdjZkh5X1VGRWZrUTFrN3otOTROVmlZTDDSAcoBQVVfeXFMT2t5al83VUZHdzdJaXA4TFBacjhvak94b3FZVmE2WlJSaDJmVXBfR1cxaGZQRFdVUUVUT2ZkeGxRbTJlejBnSm9PSmljQ1Bhck43UU5KTDJfZjRGWnFFUkw3eXhRams4YVY0S1phODRkRURYZ0d2WVFKTzF4Q2tzTmlmMGtta2Q5ODJkc2YxREdOY3BOaGo2Ql8zSHhWbkJFZFBmZTRUMGhiTncydzduSmt0QjFFY3dHdjhNMVNUYkVmLXB0MmtVNGxMdw?oc=5",
+   "url": "https://www.financialexpress.com/market/can-rs-15000-cr-amca-bid-lift-bharat-forge-nomura-sees-12-upside-on-jet-push-4407317/",
    "publishedAt": "2026-12-11T08:26:28.000Z"
+  },
+  {
+   "id": "fcff8038f0",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "India",
+   "title": "Gujarat's Dholavira named Best Tourism Village 2026 by UN Tourism",
+   "summary": "Dholavira village in Gujarat has been recognised as the Best Tourism Village 2026 by UN Tourism at the sixth edition of the initiative held in Buenos Aires, Argentina.",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/india/gujarats-dholavira-named-best-tourism-village-2026-by-un-tourism/",
+   "publishedAt": "2026-12-11T08:25:00.000Z"
   },
   {
    "id": "6e3ed35b2c",
@@ -10025,21 +9942,21 @@
    "section": "business",
    "desk": "Business",
    "title": "Raipur–Visakhapatnam highway to cut travel time from 13 hrs to 5 hrs – When will it open?",
-   "summary": "",
+   "summary": "Visakhapatnam Economic Corridor, a six-lane highway spanning 460 km, will boost regional connectivity, reduce travel time from 13 to 5 hours, and enhance trade and tourism across Chhattisgarh, Odisha, ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdVpzd1Q3MG5iUnRRRlJKcWhLVl9VLTRwVnZlTE1CQmdIalUtVGR2MGptU2ZaNDRfa0VheDg0NGRuTkRNYnBwNGE5M2RqajV6VnlVSTh0bTJnNDZ1MjJDWEtTbWphTERPMG9jYVllMk5aYmZPS3pscEVlMl9TZ2ppZmFoSFpTNWV0YkRpM3VsaEk4NV9QNXJZZ3FEM28yM1d4Slp3REdQYWY2V3pEQ1hHcXFLWU10blV0X00tQ3YyUmhLN05GOXBwMjhhLU0tSlFrVUEyaEJJY0JiRWVxM3fSAeQBQVVfeXFMUGNzMXNNd3llTWVxei1vdnl1VnZIV19Ib2RnRjdNUGhWdEdSeExKWlVlbS12Z0sybGVMT3A5NTRFYjdSWVJaOV9fWHRRc2YtV2R1YnNxTk5BeDVvbFJCVFhNQl9jQmxWRWpOVUJpb3Y0dmNJcnZVMGctOVpsWmppVUtjM294eEotUXJLX1JWWXoyVFlNaGFJOXRGMlFaa29nd0ZRV2hIWk1waVhRdWdMSXNMV0hhaEl1dHBIaDhoMjUwLTk1NlV6cVZiS3pwMWJqc2NZRVgxbG9GYk9mSTdWVDVuVVV0?oc=5",
+   "url": "https://www.financialexpress.com/business/roadways-raipurvisakhapatnam-highway-to-cut-travel-time-from-13-hrs-to-5-hrs-when-will-it-open-4407300/",
    "publishedAt": "2026-12-11T08:18:32.000Z"
   },
   {
-   "id": "9ba0f35cc5",
-   "paper": "financial-express",
-   "section": "markets",
-   "desk": "Markets",
-   "title": "Benchmark indices log gains for second consecutive week",
-   "summary": "Despite witnessing extreme volatility, the benchmark equity indices managed to end the week in positive territory, extending their gains for the second consecutive week. The gains were driven by ...",
+   "id": "247bcca9bf",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "\"Stronger Together\": Toronto's Sankofa Square dazzles with billboards welcoming PM Modi",
+   "summary": "Torontos iconic Sankofa Square has lit up with welcoming billboards featuring Prime Minister Narendra Modi ahead of his two-day visit to Canada, with messages highlighting the renewed spirit of ...",
    "author": "",
-   "url": "https://www.financialexpress.com/market/benchmark-indices-log-gains-for-second-consecutive-week-4407760/",
-   "publishedAt": "2026-12-11T08:18:00.000Z"
+   "url": "https://www.tribuneindia.com/news/world/stronger-together-torontos-sankofa-square-dazzles-with-billboards-welcoming-pm-modi/",
+   "publishedAt": "2026-12-11T08:17:00.000Z"
   },
   {
    "id": "909cd9fd21",
@@ -10113,9 +10030,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Inside CWC meeting: Rahul named Pawar, Misa for betrayal, omitted Akhilesh amid Ekla Chalo calls",
-   "summary": "",
+   "summary": "The three-hour Congress Working Committee meeting held at the partys Indira Bhavan headquarters yesterday was significant for many reasons.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVFY2cmlFTnp1Rk1xRjhuZEVGRWh2a21CNzBaVVNWQnZnMHJZUjQ1NEZYX2x2aEE4bk1LNy1lYTUxWDdFMklKYUZGbW4wNUNtSzRpS3JDbUJpM3ptVHAyX05xYkJUR0toN0ZqT0puaE9WYUJhOHoyUlAxX0RNYjZOcWs2Z09ZWWdqYzlTYkFBdkJ3WGRMSkwyVXlWaFp4eVhxcWdkazBPTVdZZGMtdW5mZkJMRTdjeVJORUlCMjJ3ZG0yR1pILTZHcGFKUlhuUm_SAdMBQVVfeXFMT1Bla3dLam9FNndtZG9EOHFWcmUyemFHclNHQjFvcnp2QmU4Zm02RnoxZzNOVWdtZUo1WHNSaW41YUE5a1ZLU2sxQ3pibm9DbWdYbm9rTGJiQnFlZGFUeGtzTUloVWNoZGVncGt0MUlpYkdkZ1kxZnJsaDFaNERPb2xZOXoxRUpmVGwtZmEyQk5lZzJReUR3eWhLenBtWV94YWctbDdYU3F1UWFUeEs0VG1pdW9jaTRITEdZa3VlaVlxSjRkRENrNEZJVE5BZDRub3NQMA?oc=5",
+   "url": "https://www.tribuneindia.com/news/india/inside-cwc-meeting-rahul-named-pawar-misa-for-betrayal-omitted-akhilesh-amid-ekla-chalo-calls/",
    "publishedAt": "2026-12-11T08:09:58.000Z"
   },
   {
@@ -10240,17 +10157,6 @@
    "publishedAt": "2026-12-11T08:01:24.000Z"
   },
   {
-   "id": "55e1a34c62",
-   "paper": "business-standard",
-   "section": "markets",
-   "desk": "Markets",
-   "title": "Encube Ethicals Share Price",
-   "summary": "What's Encube Ethicals Ltd share price today. Get Encube Ethicals Ltd latest news on BSE/NSE stock price live updates, Encube Ethicals Ltd financial results and overview, Encube Ethicals Ltd stock ...",
-   "author": "",
-   "url": "https://www.business-standard.com/markets/encube-ethicals-ltd-share-price-81443.html",
-   "publishedAt": "2026-12-11T08:01:00.000Z"
-  },
-  {
    "id": "3f0d909cc7",
    "paper": "business-standard",
    "section": "markets",
@@ -10259,6 +10165,17 @@
    "summary": "What's Tmc Transformers India Ltd share price today. Get Tmc Transformers India Ltd latest news on BSE/NSE stock price live updates, Tmc Transformers India Ltd financial results and overview, Tmc ...",
    "author": "",
    "url": "https://www.business-standard.com/markets/tmc-transformers-india-ltd-share-price-97148.html",
+   "publishedAt": "2026-12-11T08:01:00.000Z"
+  },
+  {
+   "id": "55e1a34c62",
+   "paper": "business-standard",
+   "section": "markets",
+   "desk": "Markets",
+   "title": "Encube Ethicals Share Price",
+   "summary": "What's Encube Ethicals Ltd share price today. Get Encube Ethicals Ltd latest news on BSE/NSE stock price live updates, Encube Ethicals Ltd financial results and overview, Encube Ethicals Ltd stock ...",
+   "author": "",
+   "url": "https://www.business-standard.com/markets/encube-ethicals-ltd-share-price-81443.html",
    "publishedAt": "2026-12-11T08:01:00.000Z"
   },
   {
@@ -10405,17 +10322,6 @@
    "publishedAt": "2026-12-11T07:49:50.000Z"
   },
   {
-   "id": "0efbfc472f",
-   "paper": "hindustan-times",
-   "section": "world",
-   "desk": "World",
-   "title": "Four-alarm fire reported on Merriam Avenue in the Bronx, FDNY sends units to scene",
-   "summary": "FDNY units are responding to a four-alarm fire on Merriam Avenue in the Bronx.",
-   "author": "",
-   "url": "https://www.hindustantimes.com/world-news/us-news/fouralarm-fire-reported-on-merriam-avenue-in-the-bronx-fdny-sends-units-to-scene-watch-video-new-york-city-101796974811240.html",
-   "publishedAt": "2026-12-11T07:49:48.000Z"
-  },
-  {
    "id": "13cddd0e54",
    "paper": "economic-times",
    "section": "business",
@@ -10546,17 +10452,6 @@
    "author": "",
    "url": "https://indianexpress.com/article/explained/explained-global/gadi-eisenkot-israel-prime-minister-profile-11000099/",
    "publishedAt": "2026-12-11T07:41:00.000Z"
-  },
-  {
-   "id": "8dc7c61eb9",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "New Israeli PM Gadi Eisenkot visits Western Wall, calls for national unity after taking office",
-   "summary": "Following his swearing-in as Israels 15th Prime Minister after a narrow 58-50 Knesset confidence vote ending Benjamin Netanyahus tenure, Gadi Eisenkot visited Jerusalems Western Wall overnight. Amid ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/world/new-israeli-pm-gadi-eisenkot-visits-western-wall-calls-for-national-unity-after-taking-office/",
-   "publishedAt": "2026-12-11T07:37:15.000Z"
   },
   {
    "id": "4b268e4594",
@@ -10823,17 +10718,6 @@
    "publishedAt": "2026-12-11T07:20:02.000Z"
   },
   {
-   "id": "9210bb8c80",
-   "paper": "hindustan-times",
-   "section": "world",
-   "desk": "World",
-   "title": "Washington DC memorial to war on terrorism to be built by Trump’s White House ballroom architect: Report",
-   "summary": "The Global War on Terrorism Memorial is set for a major redesign as Japanese architect Kengo Kuma is set to be replaced by classical architect James McCrery.",
-   "author": "",
-   "url": "https://www.hindustantimes.com/world-news/us-news/washington-dc-national-mall-memorial-to-war-on-terrorism-to-be-built-by-trump-s-white-house-ballroom-architect-report-101796970932550.html",
-   "publishedAt": "2026-12-11T07:20:00.000Z"
-  },
-  {
    "id": "fe3ff0598e",
    "paper": "telegraph",
    "section": "world",
@@ -10963,17 +10847,6 @@
    "summary": "CEA V Anantha Nageswaran calls for greater focus on trade skills, human-centric services and agro-processing to generate employment, while highlighting the limits of IT and AI ...",
    "author": "",
    "url": "https://www.business-standard.com/economy/news/it-sector-gccs-too-small-to-meet-india-s-growing-employment-needs-cea-126121101079_1.html",
-   "publishedAt": "2026-12-11T07:08:00.000Z"
-  },
-  {
-   "id": "87c6d0c25a",
-   "paper": "financial-express",
-   "section": "opinion",
-   "desk": "Opinion",
-   "title": "Can dialogue bridge India’s social divides?",
-   "summary": "Civil society-led dialogue can build trust across India’s divides and strengthen schools, communities and development outcomes.",
-   "author": "",
-   "url": "https://www.financialexpress.com/opinion/can-dialogue-bridge-indias-social-divides/4407692/",
    "publishedAt": "2026-12-11T07:08:00.000Z"
   },
   {
@@ -11785,9 +11658,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Ahead of PM Modi’s Canada visit, Niagara Falls illuminated in Indian Tricolour",
-   "summary": "In a special gesture ahead of Prime Minister Narendra Modi’s visit to Canada, the world-famous Niagara Falls have been illuminated in the colours of the Indian Tricolour.",
+   "summary": "",
    "author": "",
-   "url": "https://www.tribuneindia.com/news/india/ahead-of-pm-modis-canada-visit-niagara-falls-illuminated-in-indian-tricolour/",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVWgyQVNSQmdCT3phQW5uT0FrNnBxQ2RGOTI0R1ltRVRtVWIzN3V2ZnJVeV9VUmFHOEJLdUIxdW5oY3FWWVJoREFCbE5QLXhDeF9sSDIwaGZpbFpSdklEbFVaRGE2OUJicUtGR1puNHRXanZnN2xwU2Y4OGtvMFlDQ01zeVlqRGhNUW5NQThtUFFBSjB4OWRpSl84c1AxU1d3Yl82WmdsbUZ5aC13ZThUWjNkLWFSc0pW0gG8AUFVX3lxTE9zWlJxMW1oWkJoWlhMNnRNOFFXZHlab0Q2UmhrUjRSWHFDbXZCR2kxamtMNVI4c1d3LWhBZW9IZ0VWc0czWS12QkJGdEpGckpvcGFUalNrZ093TDNJNTBJTjRteHRNUE80SjBJcDB0VlRkQTEyZGhpVHoxUEk0Y21aT2NqNWZ0dmZQdkwtejFHbUdMUVYzVEdKSllfbkZGLUI2eEV4WGJCeFozOW5neDVQRGtqc21LX2VuQWI5?oc=5",
    "publishedAt": "2026-12-11T06:07:15.000Z"
   },
   {
@@ -11899,6 +11772,17 @@
    "author": "",
    "url": "https://www.livemint.com/companies/news/ril-centre-settle-2-8-billion-kg-d6-gas-migration-dispute-through-mediation-11796968315135.html",
    "publishedAt": "2026-12-11T05:59:36.000Z"
+  },
+  {
+   "id": "3bc41b1528",
+   "paper": "deccan-herald",
+   "section": "nation",
+   "desk": "India",
+   "title": "'Mere presence does not prove abetment of rape': Supreme Court acquits man in 1992 case",
+   "summary": "The Supreme Court acquitted Govind alias Govindi in a 1992 Chhattarpur case, setting aside his seven-year rigorous imprisonment sentence.",
+   "author": "",
+   "url": "https://www.deccanherald.com/india/mere-presence-does-not-prove-abetment-of-rape-supreme-court-acquits-man-in-1992-case-4250902",
+   "publishedAt": "2026-12-11T05:59:00.000Z"
   },
   {
    "id": "a21a6e624b",
@@ -12269,9 +12153,9 @@
    "section": "business",
    "desk": "Business",
    "title": "NLC India Renewables to develop 1,000 MW solar power project in Rajasthan",
-   "summary": "NLC India Renewables wins LoAs for a 1,000 MW solar project with battery storage at Rajasthan’s Pugal Solar Park; read key details.",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/business/industry/nlc-india-renewables-to-develop-1000-mw-solar-power-project-in-rajasthan/4407209/",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRDJDOFdmSmlSeW1jUXhjdWw0NG5KcjR6bE9hcUtyN2hXT0ozQ3pJOHBicUF1dC1ISlo1OU1iVGhKYmhISlRYUEhrVllMQlpDSzlpTFh6MHduSUVYdHd1ZGFBNWtZWGNKVUVZLVI0RjNLMXhNeEM3VjRVZHB6UDA5UUtFNnY4cTB1OV82ZVlGM2lFUmo2MGJaUE8zYUtfSm9iRF9iNjZsZU5IcmVla0xyQXE1M24yM3BTS2YwSlB2bThVN2JhSmxPc1RNT1HSAdMBQVVfeXFMTVlhaWRQbDROZHA1RHpsOFV3NjdldHFBSkdTeFl2VDh2UXhZcGlnWjEtVUxhWFlSQnVVVjUzbXRPZFZDWjFjSHl1VXp2b2l5YjFRSTU5YXFqM2o0bks4UVo2dWVzWkZFaXUxVVJCX0Y5djdQNDV4T2R3dGxMdEJrODIzcTk0UlVlX0dFdzZxV2lCT1ZEMk9CdE5KTk9td0tKLTNrSFpsM2tJcWJxOElCbjhSWHN3Z3FSbERKQWIzcTBGUF8yeFBGSlh0R29rMmQ5NzZOSQ?oc=5",
    "publishedAt": "2026-12-11T05:27:23.000Z"
   },
   {
@@ -12814,6 +12698,17 @@
    "publishedAt": "2026-12-11T04:48:53.000Z"
   },
   {
+   "id": "42df2e4757",
+   "paper": "business-standard",
+   "section": "markets",
+   "desk": "Markets",
+   "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUk13bnVoSEp4eEpxSzRtSFVQSThYbndVakozTFl4c3dZTjc0aXVJcXFPNnktclpXeElpUEdrdFZSblYxTE9RSHBMbWRvYVhiTWkyb2h1T0N2V2w4VGZqVUE0TjFQLUVSRFA1Y0dtTVVxT1VQbEhjZ2x4SDI3MW1kQnlMMUd5X2VLRkpjY2ZuTVEyS2s4eFRVTjhOTnNfUi00SWw5bXowUU1jTGpYWnVncHNpbnpNTnZkMjBXZg?oc=5",
+   "publishedAt": "2026-12-11T04:48:00.000Z"
+  },
+  {
    "id": "697b55ce71",
    "paper": "tribune",
    "section": "world",
@@ -12922,6 +12817,17 @@
    "author": "",
    "url": "https://economictimes.indiatimes.com/news/international/world-news/netanyahu-may-face-october-7-reckoning-as-eisenkot-lines-up-state-probe/articleshow/136642269.cms",
    "publishedAt": "2026-12-11T04:40:52.000Z"
+  },
+  {
+   "id": "c637c820bc",
+   "paper": "deccan-herald",
+   "section": "nation",
+   "desk": "India",
+   "title": "Sohrabuddin Shaikh encounter case| ‘Credibility of criminal justice system at stake’: Supreme Court questions CBI over 92 hostile witnesses",
+   "summary": "Chief Justice of India Surya Kant questioned the CBI over 92 hostile witnesses in the Sohrabuddin Shaikh encounter case, as the Supreme Court reserved its verdict on challenging the acquittal of 22 ...",
+   "author": "",
+   "url": "https://www.deccanherald.com/india/sohrabuddin-shaikh-encounter-case-credibility-of-criminal-justice-system-at-stake-supreme-court-questions-cbi-over-92-hostile-witnesses-4250773",
+   "publishedAt": "2026-12-11T04:40:00.000Z"
   },
   {
    "id": "a902307b5e",
@@ -13237,9 +13143,9 @@
    "section": "business",
    "desk": "Business",
    "title": "MTAR Tech to invest Rs 1,000 crore in Telangana; plans to generate 5,000 jobs",
-   "summary": "",
+   "summary": "MTAR Technologies signs MoU with Telangana government to invest Rs 1,000 crore, expand manufacturing capacity and generate 5,000 jobs.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXc3T3h3cE1uN1F1OGhaRF94NGhVX1h5dk9wZkREaGpTNWVlVHR4a0JYOXpVVzYzQjVrM0FLWDZ0bGJBS2NNTkxQTTlFdWtPaDNudUltdVlobFZzYmg3MnRYZV82OW9ZczVXTUk4TENBaWFLUEJ0Q0EtVFRCNHduazE1dnBuckpScWtRUllYN0JqWUJYUmJ0UzhwZFQtMFoyaFRmYUZRWHozUXdnQUpERkQxeGNWYVRPTm81OEFnS04zVVRuNDUzNm9wMGtleFHSAdYBQVVfeXFMUGd3S0hmejBFRmVwUWlTWE5hbF9NMWp2M3hhWTNZbDNESjR0NjY3V2RkZEVHenpOa3JfUFJCamd4d1kyTHlablppV2RUN0pzVlFpWnk4T2NYMzVWSGswN05WSDhBUjNHNnprX3pyNHdkZU1uYnBoMjVGT1puejFJRlY2NjZVODFINnhCLXFQYnZlNkp3eVZyQ0ltRXh3M3VoYWlBZGszOWN6MlFsLTBZaG5KX0pNTTJMY1RfZVVibTFoU0RLa3ktS1B1Slc5RElUMTliM2Ffdw?oc=5",
+   "url": "https://www.financialexpress.com/business/industry/mtar-tech-to-invest-rs-1000-crore-in-telangana-plans-to-generate-5000-jobs/4407136/",
    "publishedAt": "2026-12-11T04:15:37.000Z"
   },
   {
@@ -13815,6 +13721,17 @@
    "publishedAt": "2026-12-11T03:30:09.000Z"
   },
   {
+   "id": "766d02fb42",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "India",
+   "title": "Corruption case: Madras HC grants bail to former Minister Anbil Mahesh",
+   "summary": "The Madras High Court on Friday granted bail to former Minister and DMK leader Anbil Mahesh Poyyamozhi in a corruption case over alleged cash-for-statutory approvals to private schools.",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/india/corruption-case-madras-hc-grants-bail-to-former-minister-anbil-mahesh/",
+   "publishedAt": "2026-12-11T03:30:00.000Z"
+  },
+  {
    "id": "ace03f2508",
    "paper": "economic-times",
    "section": "markets",
@@ -13853,9 +13770,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Tranquiliser dart fired at escaped tiger in Chennai, search enters day 7",
-   "summary": "",
+   "summary": "In a dramatic turn during the ongoing search operation, the 12-year-old male tiger that escaped from the Arignar Anna Zoological Park in Vandalur was darted with a tranquiliser on Friday, but managed ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVp6OTJDQ2FDTUhWVkUwWXBwREZ1UVE1X3U3dkwxRjBJaFBJVkdsZ1d3djhLQ2llYUMtVnJqR1FiaTdXZWw3WHdPUmg0SGFoZ0kydGhuRzlwWXRBUzhZOUxRV1RrcjRFRWtJMno0UnkzMGdZRzFzN1dkVjR1MlJLbUV2UlNTbjhSeUdoN003UkJVNlZtcVgzc0tsbGw4N24wZDEzcndyM3Z2bzVSRGVJa3JB0gG2AUFVX3lxTFBQZU1fb1E3LUY4bFF1WUtXXzUtNm9FM0F6UTFNd0lyYjY3S1hnVThUMVkyaE1lNWxiWVZ2V3ZCX2U4aVlVLUFZc1ZqN21GWmJibktkbzNoWTVPV2pPeWdwNUk3YkhpLWNQQWR0MU92ZVdqNS1DeXRmM2hlRW40SVJlRE5ZaURFSmVhMldVUG53WExCQXI0ejlUVzhEOHNDRVZ2WW5NSjlrblg2ZUU3ZEtaVjdkakJB?oc=5",
+   "url": "https://www.tribuneindia.com/news/india/tranquiliser-dart-fired-at-escaped-tiger-in-chennai-search-enters-day-7/",
    "publishedAt": "2026-12-11T03:27:37.000Z"
   },
   {
@@ -13945,17 +13862,6 @@
    "author": "",
    "url": "https://www.business-standard.com/india-news/rahul-gandhi-calls-forced-tata-sons-listing-a-coerced-transfer-of-control-126121100124_1.html",
    "publishedAt": "2026-12-11T03:19:16.000Z"
-  },
-  {
-   "id": "23c664e88b",
-   "paper": "mint",
-   "section": "markets",
-   "desk": "Markets",
-   "title": "Nvidia stock selloff deepens, falls 5% as Nasdaq drops 3%: Micron, AMD, Nebius drop up to 10%; why are AI stocks down?",
-   "summary": "Nvidia nearly erased their post-reinstatement rally, falling amid regulatory investigations, export-control concerns and a delayed quarterly filing.",
-   "author": "",
-   "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-selloff-deepens-falls-5-as-nasdaq-drops-3-micron-amd-nebius-drop-up-to-10-why-are-ai-stocks-down-11796958086270.html",
-   "publishedAt": "2026-12-11T03:19:00.000Z"
   },
   {
    "id": "8adf6b150e",
@@ -14068,14 +13974,14 @@
    "publishedAt": "2026-12-11T03:12:00.000Z"
   },
   {
-   "id": "38dd27442a",
+   "id": "c573d0d665",
    "paper": "telegraph",
    "section": "nation",
    "desk": "India",
-   "title": "Mathura start to Rahul campaign as Congress launches 2027 Uttar Pradesh poll drive",
-   "summary": "Akhilesh Yadav brings forward Ayodhya visit from December 12 to 8; SP leaders deny link to Congress plans, while observers point to contest over Hindu voters ...",
+   "title": "EC reconstitutes panel to 'double-check' ECINET's legal compliance after Opposition flags curbs on EROs",
+   "summary": "Congress general secretary in-charge Jairam Ramesh had earlier said the ECI’s September 26 press note announcing a committee to review ECINet’s compliance with electoral laws amounted to 'damage contr ...",
    "author": "",
-   "url": "https://www.telegraphindia.com/india/rahul-gandhi-set-to-launch-2027-uttar-pradesh-assembly-election-campaign-from-mathura-prnt/cid/2193761",
+   "url": "https://www.telegraphindia.com/india/ec-reconstitutes-panel-to-review-ecinet-legal-compliance-opposition-flags-curbs-on-ero/cid/2193843",
    "publishedAt": "2026-12-11T03:12:00.000Z"
   },
   {
@@ -14123,6 +14029,17 @@
    "publishedAt": "2026-12-11T03:12:00.000Z"
   },
   {
+   "id": "3412c90958",
+   "paper": "telegraph",
+   "section": "nation",
+   "desk": "India",
+   "title": "Bhupender UP election minder puts Bengal poll strategist in charge of BJP's 2027 push",
+   "summary": "Amit Shah has a decisive say in state strategy, while three co-in-charges assist Yadav; Adityanath welcomes appointment amid reported thaw in ties with Shah ...",
+   "author": "",
+   "url": "https://www.telegraphindia.com/india/bjp-names-bhupender-yadav-uttar-pradesh-election-in-charge-ahead-of-2027-assembly-polls-prnt/cid/2193763",
+   "publishedAt": "2026-12-11T03:12:00.000Z"
+  },
+  {
    "id": "2c48b76e2a",
    "paper": "telegraph",
    "section": "world",
@@ -14131,17 +14048,6 @@
    "summary": "Eisenkot’s 25-member government includes 10 women and secures a 58-50 confidence vote with Arab and ultra-Orthodox support despite dissent over military-service exemptions ...",
    "author": "",
    "url": "https://www.telegraphindia.com/world/gadi-eisenkot-ousts-benjamin-netanyahu-as-israels-prime-minister-after-knesset-vote/cid/2193786",
-   "publishedAt": "2026-12-11T03:12:00.000Z"
-  },
-  {
-   "id": "a509cf1299",
-   "paper": "telegraph",
-   "section": "world",
-   "desk": "World",
-   "title": "Trump invites new Israeli Prime Minister Gadi Eisenkot to White House",
-   "summary": "The invitation came during their first phone call, a day after Eisenkot took office following the ouster of Benjamin Netanyahu; both leaders face decisions on Iran and Gaza ...",
-   "author": "",
-   "url": "https://www.telegraphindia.com/world/donald-trump-invites-new-israeli-prime-minister-gadi-eisenkot-to-white-house/cid/2193929",
    "publishedAt": "2026-12-11T03:12:00.000Z"
   },
   {
@@ -14271,9 +14177,9 @@
    "section": "world",
    "desk": "World",
    "title": "Israel PM Gadi Eisenkot vows to work for all citizens, pledges reforms",
-   "summary": "In his first cabinet meeting, Eisenkot acknowledged concerns and anger among sections of Israeli society, promising his government would serve citizens regardless of their political choices ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.business-standard.com/world-news/israel-pm-gadi-eisenkot-vows-to-work-for-all-citizens-pledges-reforms-126121100083_1.html",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMHVmbDdWaTVSWWNKNnNrZnVIQjhaUHpXRm1ZVXEyVUdVNkc3bmFiRkJOU3ZkVENNZm9OQXNJc0h4UEZNVHRkQ1pyZE9jSkJkRjJzQmFFdTl5QjNGNUNnWlRFX0ZSNmdOYWNHYWh3WXAwbWtJNXcxVG1VbEJra2g4TUhPUU9OY0pzd2NCX0ZHMjRjaTdHbHBkWGpNY284MXpfcndRaUNhOHR3Uko1VnphbmRoeGF3Q1JlUGpaUUhqMENEQ3ZtM3I5UmkwNjE0c2fSAdQBQVVfeXFMTmNUZHlkOG5nWUlBQkJIRW1aaVdncHdVRENNbEZFanZna2ZYdUlscVdJeTR2TzhReHVZUlVIejFPbEQyV1J1SWVLSUFRSzJLT25KU0RDR0pScDBDd08zV1IwMXpseFVCbEoxZW5pWHpRRWdSZldLeVlCY0w3bkEtNHNSYS1feE95M1NYVEk4d0dJcFU3TUthVTFWZXF6VURyX3M2RU4tQnlGQzVhSVFxak4wVDBtNWFBVFdNU2Z1MlNXNTNGSVlnbUxyR2ZHeG5ROV9iME8?oc=5",
    "publishedAt": "2026-12-11T03:05:56.000Z"
   },
   {
@@ -14293,9 +14199,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Why your hospital bill can be 30 times the cost, and no law stops it",
-   "summary": "",
+   "summary": "The minister also clarified that the existing law has no provision requiring hospitals to mention the original procurement cost of medicines and medical equipment on patients’ bills.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVUtkMG5WRDBGVHU1YmJHUjhXZFVFM25ZcDh6NWRjX2dLTVEtOHJvcWVZVl9UalBhMHRRbUVfcFVLR1RZUmVTTUdvSlJZMFhFOWtabzRHT051cmRZa1RqVDhJLVJ3MjdrT3JkLXFiV1RRR2xoYnJCWm5MbnFMVUxWZHpsUUpXbzFiY2pLRF8xMTFDYXdLd01rY2hXTlpOcnlSQkRhWm5FVVZfeXlQdVBOaGpzdG9ZUFVnQkpoSl83dWZEZTZXZDQwcG05MDIwTG_SAdYBQVVfeXFMTkp5NnQ0UG1WYUU3eGRwdGNlbVNWeUlVVUVhN0pTaWVpMlhYdnZnUnE0S1dNMlc1Zlp4ODEtdnRRX19CMWh0QmVJUXVfTlJkQU9oVGVvcjR3NGZ6bU5FMTR3VHZuSmhlRGZwYXZfRjBTRkk0WmI4X1N0dnZKaFR3dkpPR0hhdUhncW5BdkdYTjFvc2REcmpsV0ZWd05ZaVJMLTAzYmNuME9mQ3pyZVVuVWczYjZJdUhpZXFCZTN1akhsUlllTklRN1hsclByakNLb3hZbUQtQQ?oc=5",
+   "url": "https://indianexpress.com/article/india/medical-supplies-sold-up-to-2841-percent-markup-maharashtra-hospitals-narhari-zirwal-11000771/",
    "publishedAt": "2026-12-11T03:05:08.000Z"
   },
   {
@@ -14365,6 +14271,17 @@
    "publishedAt": "2026-12-11T02:56:52.000Z"
   },
   {
+   "id": "9854a2fbd3",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "Romanian Senate President Mircea Abrudean-led delegation calls on President Murmu in New Delhi",
+   "summary": "A parliamentary delegation from Romania, led by President of the Senate Mircea Abrudean, called on President Droupadi Murmu at Rashtrapati Bhavan, with discussions focusing on strengthening ...",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/world/romanian-senate-president-mircea-abrudean-led-delegation-calls-on-president-murmu-in-new-delhi/",
+   "publishedAt": "2026-12-11T02:52:00.000Z"
+  },
+  {
    "id": "bf785ece63",
    "paper": "mint",
    "section": "business",
@@ -14420,6 +14337,17 @@
    "publishedAt": "2026-12-11T02:41:18.000Z"
   },
   {
+   "id": "133f6a746b",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "US House passes 4th Iran war powers resolution in 213-208 vote",
+   "summary": "The US House of Representatives on Thursday (local time) passed its fourth Iran war powers resolution, seeking to restrict President Donald Trump's authority to conduct military operations against Iran without explicit…",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/congressional-authorization/us-house-passes-4th-iran-war-powers-resolution-in-213-208-vote",
+   "publishedAt": "2026-12-11T02:37:07.000Z"
+  },
+  {
    "id": "27d5ced940",
    "paper": "indian-express",
    "section": "nation",
@@ -14440,6 +14368,28 @@
    "author": "",
    "url": "https://www.newindianexpress.com/india/2026/Dec/11/mumbai-ahmedabad-bullet-train-to-get-protection-from-quakes-heavy-rains-strong-winds",
    "publishedAt": "2026-12-11T02:34:12.000Z"
+  },
+  {
+   "id": "52fe5ea9a2",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "IWL 2026/27: Resty Nanziri’s brace powers East Bengal FC to top of the table",
+   "summary": "Defending champions East Bengal FC moved to the top of the table with a 3-0 win over HOPS FC in their Indian Women's League (IWL) 2026/27 encounter at the Tata Football Ground on Thursday.",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/east-bengal-fc/iwl-2026-27-resty-nanziris-brace-powers-east-bengal-fc-to-top-of-the-table",
+   "publishedAt": "2026-12-11T02:32:26.000Z"
+  },
+  {
+   "id": "3b5748690a",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "PVL: Kochi Blue Spikers sweep Delhi Toofans",
+   "summary": "Christoph Marks was named the Most Valuable Player as Kochi secured a straight-set victory. Delhi Toofans made a strong start, with Deepak Kumar leading their attack and capitalising on Kochi's early errors to establish a 5-2…",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/christoph-marks-mvp/pvl-kochi-blue-spikers-sweep-delhi-toofans",
+   "publishedAt": "2026-12-11T02:32:20.000Z"
   },
   {
    "id": "fd54736714",
@@ -14538,17 +14488,6 @@
    "summary": "",
    "author": "",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXlsSXhkMmhHd0p6RWRyRDZTamtUaERxc3FNczZMR09CVUxKc1dfQmYtVEp0ZWUwM1pTSVA2d0JHZ3R0OHNBWEJFWlBRdXkyY0oxRnd3RmhwaU9QNGc4bUtyb0cwQm1wa2U4d2taOVFUN2VwcURqZ21GUS1ERzdWTjlPWUlCZG5QU2FQTWMtbHM2NDRqdkF0R1dNQnJ5VHpEUlNycFd1YkNCNlhHY3MzQ01IWFFMZVRfbS1J0gHCAUFVX3lxTE12VkZLRmF5WlUxV25Cb0hUcXYxWGNnbElWVDNCN2dsR29MUW5tcXpvQnp1U0EzUHItcEUyd1U3cGVxb3RWaHlZQ0ZjMVNDdFoxUHNLSHVYdERVZDZwZlA1ekFCNDBrcldTU1FYT2doTmZhcWhXeTNCdmRpMU8zTEwwS3ZIMUhCbnR5cEdPdWVHWGVidzMxTWVDb3VuWDRPVUc1M1k4Vi1YMS03Z0M0a2ozMTluSlhMY2l5OE8wdEJtZlV3?oc=5",
-   "publishedAt": "2026-12-11T02:30:00.000Z"
-  },
-  {
-   "id": "72b3a365f9",
-   "paper": "deccan-herald",
-   "section": "nation",
-   "desk": "India",
-   "title": "Tamil Nadu man who sexually abused, killed an 8-year-old girl dies in police encounter",
-   "summary": "Inspector Supriya fired in self-defence after Gautham attacked three police personnel with a knife near Needamangalam in Tiruvarur district.",
-   "author": "",
-   "url": "https://www.deccanherald.com/india/tamil-nadu/tamil-nadu-man-who-sexually-abused-killed-an-8-year-old-girl-dies-in-police-encounter-4250575",
    "publishedAt": "2026-12-11T02:30:00.000Z"
   },
   {
@@ -14964,9 +14903,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Modi’s ‘missile man’ to propel MEA",
-   "summary": "",
+   "summary": "Pavan Kapoor, the Indian Foreign Service (IFS) officer chosen by the Government of India to be the next foreign secretary, played a key role in persu ...",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZDhmdUxBbHUxZnJGbXF4TGdyUzZWVHdQN3B5T2dfNG5DUEdTSmVkS05VV0s1dEdzNGU4QzZHbTZSQk9jOW5vOTdhdjBZWGI4RVVuZlNwNjQ1MGRUS3llVUJZekp1SHBsT3AydHFkX0RSdFJwNGJBbjc1NW8zangzRDY4cllydUhBYVHSAZcBQVVfeXFMUEF1cGVhQUJXNWFicFhTVUdERENWUHhDeHZoOEZSdzZ1cWhJbExXRlpFa2VabW1ocXQxVnpaRDIwN1RudzNEZ2VELUlHbURxUUpPWFVrMXhWUUd4NS1lN1Z2LURXaV9DbHd4cDdpc1lKd3RFUDV2NWhmeGp3S1M2TFMzb2NJbFdqcG9va0xsLWg1TXg1MnFoMA?oc=5",
+   "url": "https://www.newindianexpress.com/india/2026/Dec/11/modis-missile-man-to-propel-mea",
    "publishedAt": "2026-12-11T01:49:02.000Z"
   },
   {
@@ -15008,9 +14947,9 @@
    "section": "nation",
    "desk": "Explained",
    "title": "Why India wants to mine uranium in the Aravallis, despite ecological dangers",
-   "summary": "With over 70% of its domestic uranium requirements met through imports, India is pushing to expand production. But mining in the Aravallis raises concerns over water, radioactive waste and ecological ...",
+   "summary": "",
    "author": "",
-   "url": "https://indianexpress.com/article/explained/why-india-wants-to-mine-uranium-in-aravallis-11000356/",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS1BUNzgyczJmRFBYcGYzd3ZNdkgyZEI2VXJxWWJrZm0wQ0dscEVoSU4yRjVoajg0SnJMOEFKYmd0ZDlIR1RxWEZ0ZS1FNXN3Z0RtWUlUVGpCaEh3UzhSdTBCaTdIRzFmY09LckJOenA1dGF3ekxDRlo3dnY3N3FnVFR2RlJTTklGT3FQQ1JkRWEta0Fmb0V2Y0ptYklXRFHSAaYBQVVfeXFMUDNKcldFSWhERHBFbnhXbzRHMnZldzJIdldSYWphUGlOOE5PaUhnREw4SXZPc0RWb04tbnBvRzlNaUpzejZBX2hoekVCWThoM2gtMjRnQ3BpRFNOQ2c4eWhZU1VnNFE4aS1GM3JaV0pRYjdqX2VQSEZlR3hPLTJkVnNIZDJMZk50US1pUEdOTVBQdTBaMk13aWVDYjVRRTZBNEZaNm5MUQ?oc=5",
    "publishedAt": "2026-12-11T01:46:33.000Z"
   },
   {
@@ -15212,6 +15151,17 @@
    "publishedAt": "2026-12-11T01:19:17.000Z"
   },
   {
+   "id": "d805a52cd7",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "US Labour Department significantly raises wage benchmark for H-1B workers",
+   "summary": "The rule mandates pay raises of upto 30% for many positions filled by H-1B workers",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/h-1b-visa/us-labour-department-significantly-raises-wage-benchmark-for-h-1b-workers",
+   "publishedAt": "2026-12-11T01:17:27.000Z"
+  },
+  {
    "id": "9f0cfd00b0",
    "paper": "deccan-herald",
    "section": "world",
@@ -15278,6 +15228,17 @@
    "publishedAt": "2026-12-11T01:13:00.000Z"
   },
   {
+   "id": "18113a4f2d",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "“Indian diaspora has high expectations”: Poet Amaan Haider on PM Modi’s Canada visit",
+   "summary": "Speaking about the Prime Minister's visit, Haider said it was a positive development for the Indian community in Canada, comparing it to the head of a family visiting its members.",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/bilateral-ties/indian-diaspora-has-high-expectations-poet-amaan-haider-on-pm-modis-canada-visit",
+   "publishedAt": "2026-12-11T01:12:42.000Z"
+  },
+  {
    "id": "272bd20108",
    "paper": "mint",
    "section": "business",
@@ -15305,9 +15266,9 @@
    "section": "nation",
    "desk": "Explained",
    "title": "Expert Explains | Why FYUP needs reforms to produce more employable graduates",
-   "summary": "",
+   "summary": "Four-Year Undergraduate Programme (FYUP) aims to promote multidisciplinary learning, research and flexible degree options, but universities face major implementation challenges.",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY0dLMHVXRElDUnVpUWJQd3g5VXlFWVNyeV9wZWNqSXpmWnI1dFpXM0d4bDhINzRqMkEzSzhROEhHNWV1ZFJkUThYQUUtYV9ZSVk3ZERGWEIwd3JHeXNfZzhOd3hLR1BsVExfZlNIcFNDOVEyZENuczMzRl8tdU5vYjJ1SDM4MjFlTkE3cWt2em1XV3Q0Mk5xYzBJY0dxODlzbUR3WjQ1VTJqMUw4U1ViSdIBtwFBVV95cUxQODRvMUFueGZmMEFoMHBNQTB1N2FkY3U3ZHZLVmRPdDBqQ3dUNXhNcjZKQzVFR2E2WUo2bkxVVWpKWFZWM0NZcTNRc3Uybmo4X29xQjZ3enl6dW91SGYxV21rTmN5WFk2SHRjZVNKMG9nbi1FM1Z1SnBwbGNqamJjTUpvVWc2VGJVY29qXzVMZXVmaVJ3VXFFcElUSmZKQlIwUmdGZzlINko1ZV9NV0pMWGFzUXFkc2M?oc=5",
+   "url": "https://indianexpress.com/article/explained/four-year-undergraduate-programme-fyup-challenges-reforms-11000298/",
    "publishedAt": "2026-12-11T01:06:46.000Z"
   },
   {
@@ -15353,6 +15314,17 @@
    "author": "",
    "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-19th-world-chess-champion-playing-style-gukesh-11000208/",
    "publishedAt": "2026-12-11T01:00:33.000Z"
+  },
+  {
+   "id": "bad7c2c91d",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Canada PM Mark Carney launches first Intelligence Strategy, seeks to strengthen strategic autonomy, expand CSIS mandate",
+   "summary": "Canadian Prime Minister Mark Carney launched the country’s first Intelligence Strategy, aimed at modernising intelligence capabilities, broadening the mandate of the Canadian Security Intelligence Service (CSIS), strengthening…",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/canada-intelligence-strategy/canada-pm-mark-carney-launches-first-intelligence-strategy-seeks-to-strengthen-strategic-autonomy-expand-csis-mandate",
+   "publishedAt": "2026-12-11T00:58:01.000Z"
   },
   {
    "id": "4249ed009e",
@@ -15465,6 +15437,17 @@
    "publishedAt": "2026-12-11T00:45:06.000Z"
   },
   {
+   "id": "9203e89716",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "UNICEF: From post-war emergency relief to a global children’s rights institution",
+   "summary": "History In the aftermath of the Second World War, millions of children across Europe and Asia faced famine, disease, and displacement.",
+   "author": "Bhavna Singh",
+   "url": "https://www.tribuneindia.com/news/exam-mentor/unicef-from-post-war-emergency-relief-to-a-global-childrens-rights-institution",
+   "publishedAt": "2026-12-11T00:44:26.000Z"
+  },
+  {
    "id": "65d95ee42f",
    "paper": "economic-times",
    "section": "world",
@@ -15542,6 +15525,28 @@
    "publishedAt": "2026-12-11T00:40:19.000Z"
   },
   {
+   "id": "f1269a0459",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "“We will do everything for all citizens”: Israel PM Eisenkot vows inclusive governance after taking office",
+   "summary": "Newly sworn-in Israeli Prime Minister Gadi Eisenkot pledged to work for all citizens, including those who did not vote for his coalition, describing his government's formation as the beginning of a shared journey.",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/cabinet-meeting/we-will-do-everything-for-all-citizens-israel-pm-eisenkot-vows-inclusive-governance-after-taking-office",
+   "publishedAt": "2026-12-11T00:37:24.000Z"
+  },
+  {
+   "id": "b16eb9ad52",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Earthquake of magnitude 4.3 strikes China",
+   "summary": "In a post shared on X, the NCS said an earthquake of magnitude 4.3 occurred at 4:12 am IST on December 11, at a depth of 150 km. The epicentre was located at latitude 37.804 North and longitude 76.714 East.",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/china-earthquake/earthquake-of-magnitude-4-3-strikes-china",
+   "publishedAt": "2026-12-11T00:37:15.000Z"
+  },
+  {
    "id": "799beeea36",
    "paper": "business-standard",
    "section": "business",
@@ -15580,9 +15585,9 @@
    "section": "business",
    "desk": "Companies",
    "title": "Shravin Bharti Mittal's Unbound leads $30 million Series C round in TBX",
-   "summary": "Corporate banking infrastructure startup TBX, formerly TransBnk, will use the funds to scale its trade finance and commercial cards businesses and expand into the US and Middle East ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.business-standard.com/companies/start-ups/shravin-bharti-mittal-s-unbound-leads-30-million-series-c-round-in-tbx-126121001523_1.html",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWFE2bGllZUJ3SFV4amFCWmtTZ3dfQVhtV3FIa050SVdRcUJ5X1owUzBrX0pPOXZMREVCUzJsYlRQQW1EQjVqcW13ZWo4WXNTZXdWaDdoWHVqOHBSeHQwRHhVdng4SmQ1ZkJnN0ZGa1lzUkVyQ3dnLXVmLVRUV1JyMGlDaDM1bWwyV196RFJJZ19EWU5oNUJEcDE4NllmN0E3QWt2OFZEbDhvbF93T0pya3VmSGM2cVdYTFZndnBqdlk3bW1rQzFSR2hYSEtNVi02UVI3cTJPX2NkaXVH?oc=5",
    "publishedAt": "2026-12-11T00:35:00.000Z"
   },
   {
@@ -15652,15 +15657,15 @@
    "publishedAt": "2026-12-11T00:30:00.000Z"
   },
   {
-   "id": "caace30dbe",
-   "paper": "business-standard",
-   "section": "business",
-   "desk": "Companies",
-   "title": "वेदांत समूह और श्री सीमेंट करेंगे ₹10,000 करोड़ का निवेश, लाखों रोजगार ...",
-   "summary": "कार्यक्रम में वेदांत समूह के चेयरमैन अनिल अग्रवाल ने गुरुवार को राजस्थान में 80,000 करोड़ रुपये के निवेश की घोषणा की। हिंदुस्तान जिंक के निदेशक मंडल ने इस योजना को मंजूरी दे दी है। ...",
-   "author": "",
-   "url": "https://hindi.business-standard.com/companies/industrial/vedanta-group-and-shree-cement-to-invest-rs-10000-crore-lakhs-of-jobs-expected-id-17950534697/",
-   "publishedAt": "2026-12-11T00:26:00.000Z"
+   "id": "dd987acf1a",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Protests on human rights day, nearly 50 detained, AISA chief Bora booked",
+   "summary": "At least 50 people affiliated with student outfits, including the All India Students’ Association (AISA), were detained during protests on Human Rights Day on Thursday in the national capital over various issues, including the…",
+   "author": "Tribune News Service",
+   "url": "https://www.tribuneindia.com/news/delhi/protests-on-human-rights-day-nearly-50-detained-aisa-chief-bora-booked",
+   "publishedAt": "2026-12-11T00:25:17.000Z"
   },
   {
    "id": "4410d6a571",
@@ -15674,26 +15679,92 @@
    "publishedAt": "2026-12-11T00:23:58.000Z"
   },
   {
-   "id": "a239bb79eb",
+   "id": "ce88f0f84d",
    "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "India, Malaysia hold 11th Army-to-Army Staff Talks to deepen defence cooperation",
-   "summary": "India and Malaysia concluded their 11th Army-to-Army Staff Talks in Jaipur, discussing deeper bilateral defence cooperation, joint training, and interoperability while showcasing indigenous Indian ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/world/india-malaysia-hold-11th-army-to-army-staff-talks-to-deepen-defence-cooperation/",
-   "publishedAt": "2026-12-11T00:17:00.000Z"
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Delhi Govt plans 20-min public tour of Kejriwal’s former residence at ₹20",
+   "summary": "In a move that could bring the controversy surrounding former Delhi Chief Minister Arvind Kejriwal’s official residence back into public focus, the BJP-led Delhi government is preparing to open the bungalow at 6, Flagstaff Road,…",
+   "author": "Manikant Mishra",
+   "url": "https://www.tribuneindia.com/news/delhi/delhi-govt-plans-20-min-public-tour-of-kejriwals-former-residence-at-%e2%82%b920",
+   "publishedAt": "2026-12-11T00:22:30.000Z"
   },
   {
-   "id": "24fd5137ea",
+   "id": "c8160cfa95",
    "paper": "tribune",
-   "section": "world",
-   "desk": "World",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "FIRs over trespassing incident: HC grants bail, flags police conduct",
+   "summary": "The Delhi High Court has granted bail to a person accused of attempted trespass and alleged forgery of title documents, observing that the conduct of the concerned police station conveyed a conscious effort to ensure that he…",
+   "author": "Tribune News Service",
+   "url": "https://www.tribuneindia.com/news/delhi/firs-over-trespassing-incident-hc-grants-bail-flags-police-conduct",
+   "publishedAt": "2026-12-11T00:21:18.000Z"
+  },
+  {
+   "id": "d4670ab412",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Delhi Assembly to discuss women’s quota Bill on Dec 11",
+   "summary": "The Delhi Legislative Assembly will hold a special one-day sitting on Friday to deliberate on the Women’s Reservation Bill, with women’s organisations, NGOs and academic institutions expected to attend the proceedings in support…",
+   "author": "Anshita Mehra",
+   "url": "https://www.tribuneindia.com/news/delhi/delhi-assembly-to-discuss-womens-quota-bill-on-dec-11",
+   "publishedAt": "2026-12-11T00:20:58.000Z"
+  },
+  {
+   "id": "4b9d67f8dc",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Faridkot MC demands action in two illegal tree felling cases",
+   "summary": "Alarmed by a recent spurt in illegal felling of trees in public spaces across the town, the Society for Ecological and Environmental Resources (SEER), a prominent local environmental NGO, has launched a campaign against the…",
+   "author": "Balwant Garg",
+   "url": "https://www.tribuneindia.com/news/bathinda/illegal-tree-felling-faridkot-mc-demands-action-in-two-cases",
+   "publishedAt": "2026-12-11T00:17:41.000Z"
+  },
+  {
+   "id": "3e340fb6da",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "DU plans bigger lit fest, seeks wider participation",
+   "summary": "Seeking to make the second edition of the Delhi University Literature Festival (DULF) bigger and more engaging, Vice-Chancellor Yogesh Singh has called for showcasing distinguished university alumni who have made significant…",
+   "author": "Harsh Yadav",
+   "url": "https://www.tribuneindia.com/news/delhi/du-plans-bigger-lit-fest-seeks-wider-participation",
+   "publishedAt": "2026-12-11T00:17:04.000Z"
+  },
+  {
+   "id": "9f6bf6ed2e",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "BPR&D, SaveLIFE Foundation join hands to strengthen police road safety capabilities",
+   "summary": "The Centre of Excellence on Traffic Technology (CoE-TT), Bureau of Police Research & Development (BPR&D), Ministry of Home Affairs, Government of India, and SaveLIFE Foundation (SLF) on Thursday signed a Memorandum of…",
+   "author": "Tribune News Service",
+   "url": "https://www.tribuneindia.com/news/delhi/bprd-savelife-foundation-join-hands-to-strengthen-police-road-safety-capabilities",
+   "publishedAt": "2026-12-11T00:14:03.000Z"
+  },
+  {
+   "id": "25e96f41cf",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
    "title": "India, Czech Republic elevate ties to strategic partnership; agree to double bilateral trade to USD 8 billion by 2030: MEA",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcE9DWUtYSEJsV1Q3dXBQOVlzR1FudTFTUUVibmNpQ3JjV194YzZWQ1BBWkh2ZnF2bGhDa2phNWV6VVpMVXY4R2Z2QWZHZF95aUNDeDQwa1B6ZEtnemxYYkhPMFZBZ1IxSUc3bE03WEQxdDJlN2VaU3JkX01KVVZ6WmFlYjZNbzJWUnNyQXFTRHo0Vy0zVUEwWW52M1QyaHZPUlFKOFNJcjcxZTFSTlhhVjBMaWFHSDhJOTJSUEt5dmRsVFY0WUtmWFdXbTBoZmt6SkpFeU5KSjEyM05wNlVPOTM3bjhIVEpQc1VmY2Ric0hmd9IB9gFBVV95cUxQRHlOSmtmWldmMjlKc0ZmVWR1eXY2OS1nOWEyMkxxR0lYMmhjQ2pBb3VKMDNsUGFpZnNRb18xT1FDQ01VMEhGeXJfNGpseS1pZjJIU24wYXlUWllEZExUTkRLSjA4YnpUQk95Tl9sbWV6SUQ5eDB1RkRQaTNJR2FoM0NfR2RBUEN6ZUtDT2YxcGdJbVNKZnlaZHpseHVPU3ZQYjVGbG8yU1Nncmo4UXNVZ2FQYks0ZnJsTGNYX2hxTDJaZnRaZUJVbHltd3ZFc1Q0YUVneE91ZHgtT0RabzE3Q1NZbk91Q2lVRGhURnZlYmxlV1RlRUE?oc=5",
+   "summary": "India and the Czech Republic have elevated their bilateral relations to a strategic partnership, with both sides agreeing to work towards doubling bilateral trade from USD 4 billion to USD 8 billion by 2030.",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/bilateral-trade/india-czech-republic-elevate-ties-to-strategic-partnership-agree-to-double-bilateral-trade-to-usd-8-billion-by-2030-mea",
    "publishedAt": "2026-12-11T00:12:29.000Z"
+  },
+  {
+   "id": "c0bae94b8f",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Eisenkot speaks with Trump after taking office; both stress “deep friendship,” agree to “maintain close contact”",
+   "summary": "Israeli Prime Minister Gadi Eisenkot spoke with US President Donald Trump shortly after taking office, reaffirming the strategic alliance and commitment to strengthening cooperation between the two countries.",
+   "author": "ANI",
+   "url": "https://www.tribuneindia.com/news/diplomatic-relations/eisenkot-speaks-with-trump-after-taking-office-both-stress-deep-friendship-agree-to-maintain-close-contact",
+   "publishedAt": "2026-12-11T00:12:22.000Z"
   },
   {
    "id": "137fd701a9",
@@ -15718,6 +15789,61 @@
    "publishedAt": "2026-12-11T00:11:47.000Z"
   },
   {
+   "id": "af5b7f04d5",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "PSPCL staff extend mass casual leave by 2 more days in Patiala",
+   "summary": "Punjab State Power Corporation Limited (PSPCL) employees extended their mass casual agitation by two more days after talks between their representatives and the utility CMD failed to yield a breakthrough on Wednesday.",
+   "author": "Aman Sood",
+   "url": "https://www.tribuneindia.com/news/patiala/pspcl-staff-extend-mass-casual-leave-by-2-more-days-in-patiala",
+   "publishedAt": "2026-12-11T00:09:57.000Z"
+  },
+  {
+   "id": "86ac324ec2",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Bawaria gang member held for robbing Air Force official",
+   "summary": "The Delhi Police have arrested an alleged member of Bawaria gang who had been evading arrest for nearly two years in a robbery case involving an Air Force official, an official said.",
+   "author": "Tribune News Service",
+   "url": "https://www.tribuneindia.com/news/delhi/bawaria-gang-member-held-for-robbing-air-force-official",
+   "publishedAt": "2026-12-11T00:09:34.000Z"
+  },
+  {
+   "id": "4476665f7f",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "90 CCTV cameras at 25 sites to up security across Kotkapura",
+   "summary": "Punjab Vidhan Sabha Speaker and Kotkapura MLA Kultar Singh Sandhwan on Thursday formally launched a project to install 90 hi-tech CCTV cameras at 25 locations in the town, aimed at strengthening security and keeping a close watch…",
+   "author": "Balwant Garg",
+   "url": "https://www.tribuneindia.com/news/bathinda/90-cctv-cameras-at-25-sites-to-up-security-across-kotkapura",
+   "publishedAt": "2026-12-11T00:09:27.000Z"
+  },
+  {
+   "id": "ca4c0c6962",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Hindi Kavita Pratiyogita organised",
+   "summary": "The Hindi Department of Career Academy School, Patiala, organised an engaging Hindi Kavita Pratiyogita for students of the Middle Wing.",
+   "author": "Tribune News Service",
+   "url": "https://www.tribuneindia.com/news/schools/hindi-kavita-pratiyogita-organised",
+   "publishedAt": "2026-12-11T00:07:55.000Z"
+  },
+  {
+   "id": "1b50db8e19",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Govt to launch anti-drug campaign, six-day outreach drive from Dec 12",
+   "summary": "The Delhi government will launch a public awareness campaign against substance abuse, titled ‘Samaj Aage, Peechhe Majbooti Se Khadi Hai Sarkar’, with a six-day outreach drive in the Northeast district beginning December 12.",
+   "author": "Anshita Mehra",
+   "url": "https://www.tribuneindia.com/news/delhi/govt-to-launch-anti-drug-campaign-six-day-outreach-drive-from-dec-12",
+   "publishedAt": "2026-12-11T00:06:05.000Z"
+  },
+  {
    "id": "5e1bab29fe",
    "paper": "indian-express",
    "section": "nation",
@@ -15727,6 +15853,28 @@
    "author": "",
    "url": "https://indianexpress.com/article/india/mahadev-app-case-bollywood-producer-arrested-11000579/",
    "publishedAt": "2026-12-11T00:05:14.000Z"
+  },
+  {
+   "id": "d5007cb511",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Early detection key to cervical cancer prevention, says expert",
+   "summary": "An academic programme on women’s health and preventive gynaecology, titled ‘Confluence 2026’, was held at the Senate Hall of Baba Farid University of Health Sciences (BFUHS) here on Thursday.",
+   "author": "Balwant Garg",
+   "url": "https://www.tribuneindia.com/news/bathinda/early-detection-key-to-cervical-cancer-prevention-says-expert",
+   "publishedAt": "2026-12-11T00:04:43.000Z"
+  },
+  {
+   "id": "9f5fc099cd",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Technology key to strategic ties",
+   "summary": "Refer to ‘Take a cue from China’s space diplomacy’; technological strength is now a potent instrument of geopolitical influence.",
+   "author": ".",
+   "url": "https://www.tribuneindia.com/news/letters/technology-key-to-strategic-ties",
+   "publishedAt": "2026-12-11T00:04:33.000Z"
   },
   {
    "id": "0ee6c15606",
@@ -15751,6 +15899,17 @@
    "publishedAt": "2026-12-11T00:02:00.000Z"
   },
   {
+   "id": "c66f0e79cd",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Constitution Day observed",
+   "summary": "St Mary’s School, Mohali, observed Constitution Day by organising various activities to sensitise students to their constitutional rights, duties and democratic responsibilities.",
+   "author": "Tribune News Service",
+   "url": "https://www.tribuneindia.com/news/schools/constitution-day-observed",
+   "publishedAt": "2026-12-11T00:01:50.000Z"
+  },
+  {
    "id": "c2e0180f6d",
    "paper": "indian-express",
    "section": "nation",
@@ -15767,9 +15926,9 @@
    "section": "nation",
    "desk": "India",
    "title": "Narendra Modi in Prague, meets Czech Republic PM; ‘Strategic Partnership’ discussed",
-   "summary": "India and the Czech Republic have decided to elevate the relationship to a full-fledged ‘Strategic Partnership’ — which is an upgrade from ‘Strategic Partnership on Innovation’. They also have agreed ...",
+   "summary": "",
    "author": "",
-   "url": "https://indianexpress.com/article/india/india-czech-republic-strategic-partnership-narendra-modi-visit-11000634/",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTnd2c284ekVWcE5HMnlCZHUyMHMyUFY5Unc3N29McHFVcDVXMXBEQTY0YnZBRGpYTzBFRHkxZ3VIek5ud256eGgweWtrTXhSYzhBbXo1c0dVNkE0NFUwTjI4bXhhNkVqT2JidDVWRHMxSVROWkpaNHBqT3pGWlE4U3BWYWJCdjZCYk1MNEhnWnBrUjZPTHkzRk1Cdm5Vc3BMWmc0Y2ZNdlA3eDJRbFVjbnZR0gG4AUFVX3lxTFBZYW9iS29JMkVqRmFVM3ZjZzhpUHZQU3lwYl9EcHJEWE9scGNmNnpnVzZHSmgzcXJiUEkxN3dfV053T2otaFJJUjBLb1R3aS1xWGhfRjAycWFIRWg4ZVFHbHBLRVlmNENSRmdpb2pyY1RXLU1wbDZPYlVYQkhwVnhyTE5DVkc1eWhaVXd4V2FwYlA1WVQ2Z091MHItMjRkZU41MUZIeEFRd25rXzVkMkQ1aU91OUNjNHA?oc=5",
    "publishedAt": "2026-12-11T00:00:58.000Z"
   },
   {
@@ -15782,6 +15941,28 @@
    "author": "",
    "url": "https://indianexpress.com/article/india/congress-india-bloc-future-after-delimitation-vote-11000648/",
    "publishedAt": "2026-12-11T00:00:57.000Z"
+  },
+  {
+   "id": "d3b1d55873",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Man held for theft at five shops using battery-operated cutter",
+   "summary": "The Bathinda police on Thursday claimed to have arrested a man accused of carrying out a series of thefts by cutting open the locks of five shops with a battery-operated cutter.",
+   "author": "Tribune News Service",
+   "url": "https://www.tribuneindia.com/news/bathinda/man-held-for-theft-at-five-shops-using-battery-operated-cutter",
+   "publishedAt": "2026-12-11T00:00:45.000Z"
+  },
+  {
+   "id": "fac4c2f275",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Delhi civic body to fund zones to transform 869 garbage vulnerable points",
+   "summary": "The Municipal Corporation of Delhi (MCD) will provide funds and resources to all its zones to speed up the transformation of 869 garbage vulnerable points (GVPs) across the Capital under its ongoing 100-day campaign.",
+   "author": "Tribune News Service",
+   "url": "https://www.tribuneindia.com/news/delhi/delhi-civic-body-to-fund-zones-to-transform-869-garbage-vulnerable-points",
+   "publishedAt": "2026-12-11T00:00:31.000Z"
   },
   {
    "id": "cb1c6e4f33",
@@ -15848,6 +16029,28 @@
    "author": "",
    "url": "https://www.financialexpress.com/market/stock-insights/2-microcaps-yield-up-to-3-8-both-grew-h1-profit-45-and-trade-below-8x-earnings/4406596/",
    "publishedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "id": "895ddf50c5",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Dwarka court complex set for expansion with 72 courtrooms",
+   "summary": "The Dwarka District Court Complex will get 72 new courtrooms and 198 chambers for lawyers as part of a Rs 214-crore redevelopment project approved by the Delhi Government’s Expenditure Finance Committee (EFC), chaired by Chief…",
+   "author": "Anshita Mehra",
+   "url": "https://www.tribuneindia.com/news/delhi/dwarka-court-complex-set-for-expansion-with-72-courtrooms",
+   "publishedAt": "2026-12-10T23:58:59.000Z"
+  },
+  {
+   "id": "d89c102b29",
+   "paper": "tribune",
+   "section": "nation",
+   "desk": "Latest",
+   "title": "Delhi L-G Sandhu reiterates zero tolerance to corruption",
+   "summary": "Lieutenant Governor Taranjit Singh Sandhu reviewed the functioning of the Delhi Police vigilance unit and DDA Vigilance Department.",
+   "author": "Tribune News Service",
+   "url": "https://www.tribuneindia.com/news/delhi/delhi-l-g-sandhu-reiterates-zero-tolerance-to-corruption",
+   "publishedAt": "2026-12-10T23:58:17.000Z"
   },
   {
    "id": "8b2cfc5f24",
@@ -15938,17 +16141,6 @@
    "publishedAt": "2026-12-10T23:43:34.000Z"
   },
   {
-   "id": "cb970e72b9",
-   "paper": "business-standard",
-   "section": "business",
-   "desk": "Companies",
-   "title": "TVS परिवार में संपत्ति पर विवाद गहराया, लक्ष्मी वेणु के साथ ...",
-   "summary": "लक्ष्मी के वकील आर्यम सुंदरम ने टीवीएस मोटर, उसकी सहायक कंपनियों और सुंदरम-क्लेटन जैसी कंपनियों में मौजूद लगभग 1 लाख करोड़ रुपये की पारिवारिक हिस्सेदारी के बंटवारे को लेकर भी चिंता जताई है। ...",
-   "author": "",
-   "url": "https://hindi.business-standard.com/companies/industrial/property-dispute-intensifies-within-the-tvs-family-father-and-son-reject-mediation-involving-lakshmi-venu-id-17950534675/",
-   "publishedAt": "2026-12-10T23:40:00.000Z"
-  },
-  {
    "id": "36bedc1bf3",
    "paper": "telegraph",
    "section": "business",
@@ -15968,6 +16160,17 @@
    "summary": "ब्लूमबर्ग और एक्सचेंज के आंकड़ों के अनुसार इस घटनाक्रम से भारत के म्यूचुअल फंडों पर थोड़ा ही असर पड़ेगा। म्यूचुअल फंडों और एक्सचेंज-ट्रेडेड फंडों (ईटीएफ) के पास SpiceJet के केवल लगभग 0.2 प्रतिशत शेयर ...",
    "author": "",
    "url": "https://hindi.business-standard.com/companies/industrial/bse-halts-trading-in-spicejet-shares-over-failure-to-file-results-airline-approaches-sat-id-17950534673/",
+   "publishedAt": "2026-12-10T23:37:00.000Z"
+  },
+  {
+   "id": "ceb38f28d0",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "New Israeli PM Gadi Eisenkot visits Western Wall, calls for national unity after taking office",
+   "summary": "Following his swearing-in as Israels 15th Prime Minister after a narrow 58-50 Knesset confidence vote ending Benjamin Netanyahus tenure, Gadi Eisenkot visited Jerusalems Western Wall overnight. Amid ...",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/world/new-israeli-pm-gadi-eisenkot-visits-western-wall-calls-for-national-unity-after-taking-office/",
    "publishedAt": "2026-12-10T23:37:00.000Z"
   },
   {
@@ -15991,17 +16194,6 @@
    "author": "",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNnVDOGxicGt4WnlyeW1HS2Z6LXpvUmU5WTEyc0tBc1ZWXzFuU1BuN3dUSGc2Z0c4S1RHVlgyc0VaUkwtY2EwSktjdkhXeG1VNVJYdjhsaE1vaW1UblRwcXQxdkxMQ3pYVGxZTllfRHJ6VkpfZmtvdWt1QWgtTG00MDBFaF81a21PLTRUSlNaWlNJY3ZBU2xqNG9xNjU2QjlwS05nVHEzbVVobUNCOTRlM1lVQl9aVXdkWHNYNjMzcFpRVzVmaU5kWnBRNm9QdnNnbk5KODQtSXhPcHPSAeABQVVfeXFMUGNRZTMzRzNBaTlOYV9sTWVESWpCX2FjdU5jZVBUV0FlTlREcFlUa0pVU3pMaElabVNUMGZRdWptamlQQU5KUUwtbmpHV0JqSzhYbHUta0QySzQxMHVCcHBfQzhzRmNMZHptZ0QyLXZ4ZWphSTlPVUJka29FS3Q3RC1OSWVRalZCemNoU1M1bVVUM01jd1A3bGtlZDNmUHY5V2REelBWcV9TREtWeUZFTUxzbkdrQmdUbU5rNUMzQm5mTHJ4OS1jNDRkcU5RdXltQjZIbVhXeGRvc0VIZkM4bVU?oc=5",
    "publishedAt": "2026-12-10T23:30:46.000Z"
-  },
-  {
-   "id": "bcb85dda04",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "Military man and father who knows price of war: Zelenskyy congratulates Eisenkot; EU leaders hope for peace, stronger ties",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOGJHNTdjZ0ROSmNLNlM2QkFKb3pTWVQ0bGR4aHEtSGo2R1BaNzhiOG5mbGxyOWFEd0ZBcHNTcHRlc3hDYXBuVURVVU55a1RidlFyc3NFaGVLdWt3dXRJQUx4WHkzUmFsaDM5UWxDZE1USzRIV0pld3VVWmhPNkFuQU5VQzV0eURkcXBDZl9xRk1KQ1MyV0xTZ3Z2amQ0YklQNnZ2aW1aLTZSMXhpazZlaTh6dlJ5dVk2S1I2ZGJrcXJ0UDg5UkZ1MnFkMFNtQ1BsQnF5cG9TNXA0N1cxS1JBWVlpQmJFaHUxM19XUVRVaHBuZ9IB9gFBVV95cUxON2s0SFVXUmVZbVdsUmwydE5FaWJVQXlMRFRCS2VVUU1rN3hYWW1YN2NSd2ozM1FReVVURU00cm5pOGNrRTlwY0g0T09MTWRkNEZPMmFyeFF5VjhPdThZbnFPUW1uYUlqMXI1YnZXWF9QMFhRMk02WlJyZXllNUNPdVlUUU1MZ2Jxbm5xS1JLQ2VpTjQxa0Y1d04wZUVjd1M2MkQ5ZFFqQmNnZWdqY0YwMURuTEg3UTFJYVA0YjltVGFaOHdzdm9UMnlxYklfbWIwUy1Fd051ZmJLUU5tcE9VM1pXMTJJNlpGSG55a3QzVFlxaFM1VkE?oc=5",
-   "publishedAt": "2026-12-10T23:27:26.000Z"
   },
   {
    "id": "92a1099dfa",
@@ -16037,17 +16229,6 @@
    "publishedAt": "2026-12-10T23:22:00.000Z"
   },
   {
-   "id": "f3d4858bc7",
-   "paper": "telegraph",
-   "section": "nation",
-   "desk": "India",
-   "title": "Bhupender UP election minder puts Bengal poll strategist in charge of BJP's 2027 push",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMm8xX2kxZmI2M3M3RWFhSUQ0cUpxVmtnc04wWFI0WXZVNE5tb1pPSG5YU2RjS2lEYnRnLWNGXzJnQlBabnZCTXFvS2Z5d25GZU1JM2NYbFlMSm9OaGc0WnZvWDI1UkZyQUZlallEOHIzMDZjWFM2aVpmd1RQanVxbnVINnFtbGVZOXVLX2lmSDg4bFpLenoxa2xVQkhYVk83MmllT25pc0ZocWVRNExrcnVaVjVNcVpmdDhjZGd5cVdROFFCOFFydGlwRW1Xd0thamhENXVLVFfSAd4BQVVfeXFMTzJSaEpRMHFNTnBWV1NxcnV1WFpjX1hDY04wZjROSTJmaFJCSmstRFBnZGtLQ1p4VzhNS25kZ1JFbmdtQ3FSTUoxV0tpSXBvZC1BYWtldk53MXJsRjlwNm85TDA0VC14cVRtb1VpYWIwRnJuR3BuaXhfMXNwZUxvdHAxalBULUFySkFsSE9oc08xYVJqd2RIczBDUGt6eUtBVnAtTy1UcEdIblBBcWRWYlNkNXpZTDhjMEctTDU4OENKZDZrQXc0Y2g1UGJabm9hZUROYmlnck8takphb2pB?oc=5",
-   "publishedAt": "2026-12-10T23:20:28.000Z"
-  },
-  {
    "id": "299bc96217",
    "paper": "indian-express",
    "section": "world",
@@ -16079,6 +16260,17 @@
    "author": "GLOBAL SPORTS DESK",
    "url": "https://timesofindia.indiatimes.com/sports/nfl/news/before-patrick-mahomes-three-children-brittany-mahomes-had-steel-and-silver-how-her-dogs-prepared-her-for-motherhood/articleshow/136620431.cms",
    "publishedAt": "2026-12-10T23:12:00.000Z"
+  },
+  {
+   "id": "a5d5819321",
+   "paper": "telegraph",
+   "section": "nation",
+   "desk": "India",
+   "title": "Mathura start to Rahul campaign as Congress launches 2027 Uttar Pradesh poll drive",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVEQxQW5URk4xTmxrYURXSU9YUHRvWms4b252Q3g3bXRtazhaSUo2Z3QtNVpiOFFCWjllUTNWTEdJTHhkbmIySG5EN0E3VzYzRTVJRVlUMGlta1pITU1NSDZGNEZ4N3lGWndlS2VLa3IwbjZtN1oxazhjblZBTWgyMFpoUXRDanVvQ3VqajBtRFIwOExuenlBOHd5Y2RENEJqMG95aXZWYmdvS3k5NzMyb1UydVgxMHNjQVNYMWtydkp1VWFlVTA5TlVZenRqcXgxNGY2SFdR0gHbAUFVX3lxTE93YlBieVlJOGhEczE0RHR0R2FwNWdoZjA0LWI1UGtiUFZxdWpPeFhRSmZ6V29GdE13RFRFLXhtdW05Ujl3SkdmMk1rTEg3RDE0Nkx6cmRhQmVYRWs0ZnktZ1lPRnpGeVNzWnd3czZTSWI5SVdNVnZmdEp0RnE1c1A1SWFiakppdEV0WHlmRVJvYzBWbDhtbGFMNklmMUtZTXlpY0FFOENmN2ZFaTZ1QWllTkpsMWtsWkRmZFIzSkxEYzFMcHNycmc0c21GVzRvVGxhM2x1eG5JbVlUcw?oc=5",
+   "publishedAt": "2026-12-10T23:11:20.000Z"
   },
   {
    "id": "5007ffa063",
@@ -16147,17 +16339,6 @@
    "publishedAt": "2026-12-10T23:02:26.000Z"
   },
   {
-   "id": "07c131d07e",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "Jaishankar congratulates Yair Lapid on becoming Israels Foreign Minister",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2kwYkcwbVZvYjdrUWx1UHc0bmJqTllSOEdUd1I1ZllqcEhTZTlnZ2EydmVza19Sd2QxaGlWWlNwWlVOS3BnS19DUl96WW5oc200R3haenB6N3diWnZ4VG5Pc3FHTXQ0WmQ0WHFNTm1EaTNwOW9ScEFhOVlfeGJ4MXU4N0V0U1Z0NHRtQjBBeUxzeW1xY3YwSnFKREd5VXgtd0YtUktTVEt4SFRGMHc3blZNc9IBtwFBVV95cUxPd0dOZ2YxZ2EwOTVfeHJPVjY2T2V5TWFQelJpbTRJeDN1bV9JaVZuSTdxTkUxbEZyVEFENm1hb0ljM1ZWLUgxQXhTbWJ5U2tpLXJ2WjRuNlVoVlBJb1pPb3RNR09ZZmZCcGtGZDNZZUlhOEJVSFIwMXFZQ05EY2JpaXdjNU1lWGR1X1VLZGs3b1VMRlFaTUtuY19URjBOUFAwcVIwUjVuYzNTSnR6VWlMVTRnSW5xc1k?oc=5",
-   "publishedAt": "2026-12-10T23:02:14.000Z"
-  },
-  {
    "id": "cf928e830b",
    "paper": "the-hindu",
    "section": "world",
@@ -16178,6 +16359,17 @@
    "author": "",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTkJCTFdUUzZZV1NCNFNKVnZIZ0M0cHZ5d3NJdkJ3R0o2VzBmaVZhZTA3NTU0WGJRLUVTUXl2TldnYjJpUHFSSzNfWE5Sc2FCSWd0T09BQXhwVWYyTktYQWpOV1ktN0ZreTBISVR4bl9WaWRQbjdIbjZoelJhQzcwOWJMbHNQeFRtLWlEY1hod3hnU0VPQ25fUEtqc0N3bkQwSkE0MlZXQmIxbnhHbUkzdFBPQ29fRmJPQ0IzYTIxYjRFUzlxdmtlN0ZnSGZIT3JOV1VfV1p0WGN3Q3pU0gHgAUFVX3lxTE9oUmoxV1hlZVI4S3llVTZKbXNpUjlqcW8zTndLekFONE9objg2Zk5UOWhLT3dMcTlxUEg5S2lqdUs4RDJVM3FlRUVMZVlSZm4zNDdNeWpselVoWDBQZ0V5R1JSRW5tN2F2THI3R0NFMTVYY3Y1V2JOYzA0UVNYQnY4cXo3S0w0NmtCYnEtcU8wRjZSam5iNDhtMUJkN0w2Q1ZNNkROb3AtMU1fajhpVFRsQjVleWtHMk1rMmpsVEFDSUNPWW1jaHJ0SVRvWko5Qy1ZelU4Wm0yRXFhQ3pfbkJ5?oc=5",
    "publishedAt": "2026-12-10T22:47:33.000Z"
+  },
+  {
+   "id": "3e91c910d7",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "Israel President Herzog poses with Eisenkot and new cabinet for ceremonial photograph after swearing-in",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeUJKZzNMdURuelZsbVpDZV9nV0FHeUhZZk1ZTTFFeGlQZlNUS0NEbmxCTTFNOXhQTlBEV2RmVTExWmpLbF81aXBBc2VRZ2lnSGRrSGhXaWF3LUdYRnhudUVVZVRvUUlXQzJaeGRVOGlXRHFHaFJFM0puUGN2eFpDYmVtTnBXNmFmb3UzbzNLRzZ1ZVhNU3BGY1BtWVBCaTJrVkNzdHVjdDM4VUt3VFRLc3hpbFZwYzJLTlpYWDAtZXlwSUFpdGRqVW5qSmhVYVhUbEU1OEtTaWJuWnpL0gHgAUFVX3lxTE5yNVJxb2otY2o5Y0NTN2FCU19xTDhOaG1RZEJndWxUX05mTE54TXk4bGdXX0cxSnFpTWFaSzJ2cy1XMzIwTTB3Nkk1WEFENmQzZXU1RlVQMmhRSkt2Q2ZudFBFNDRjUkRmQkJZNTltaEQ2N3FaWjRsZDdUaE5RWW5GcVpIaTVEYXFkXzg5QjlaRGU4SW1SeVZZU0pOdVVOSDE3dk9MV1lNTVpYY1JzSC1GcXJKOWVfaHIzc19nRVhuSnAxNlVxZGFIdVpxLWx3dmROUGxOOHhUTU5wQWhOY054?oc=5",
+   "publishedAt": "2026-12-10T22:47:20.000Z"
   },
   {
    "id": "3aa025aaa0",
@@ -16213,6 +16405,28 @@
    "publishedAt": "2026-12-10T22:28:00.000Z"
   },
   {
+   "id": "0296ac712f",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "PM Modi congratulates Gadi Eisenkot on becoming Israels PM, looks forward to taking India-Israel ties to new heights",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObUVFU1BqZEdDdjV0dVRnbUFGZ3dWVm1VbXY5MFA1cEdSQWVGbnJYMG1xSmxUTjU3bU5FT3BUWHZqcEUydU8tczh2NXIxczEwenBSU1lybG5mUjdGaTlVaFJmSzFkdFY3S0JDLUpmMGRqYUcyZjFQcC0xNkZEUnVhR3p2el8xTmRZOVEwRzl0dkNOTzluMzBxb1RVb2J3NnJOSDJyNHc3VnRNc245LUc2OFhXc1N1dHoxeEdLb1Yzc2ExdGVIdkRNRUpqenFUS3EwclBIUjk2Q1BUTFBHT3l4MWpQUTR1cnNBZ1lBRNIB8AFBVV95cUxQMEl1YUs3Q0JhQm5aS0k0TkYtSHBQX3BIdHRQdTR4UWgtT2xpbzczSE5WSk91bHlaZGppaXVYdGxoQzhXcENRbzNRd0xxbUdIMGhIeTV1SkxGbEV5eVkzRTRDV2JyT1Q2N2xJWnZreU05MmRaZHBlR2ZMdlJmN08xSEsxNXplNmRNdUdRSi00NUFUM3hNREhmRVpxZk9sc0Jwb1huQXZEMHVPanlkZkR2MEptZTl1bmg2NXVfSTdZU1Y3VTVvVUhwYWd6Y0owZ0NnaXFtcVdtdmwtTUpLSy1kVWlDc2thT3ppZUdGMkZFRUQ?oc=5",
+   "publishedAt": "2026-12-10T22:07:45.000Z"
+  },
+  {
+   "id": "6e88ee115e",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "Cyclone Kaani likely to cross Maldives on December 11; US Embassy issues advisory for citizens amid heavy rain, strong winds",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZ0pXMlZLMVVpQ2tBcVVPa2Y2bW9VRnVFNVowTnpHZDFtYk5RMG9ucktWNG5jYkgtMWM0MmZ2OGNlZ3B3WUY1RlZqYmI3RXlFRkRqeVVrVG1yQ2tDZU03MUVwMnpzdWFZX1NQTk1vOGNhcVptYnhCbWJfeU9jaDd5Mmc3UF90TkJmUWs1Y09VQVhncnUwaXBRaVI0cnU1YmFGNUdBaE1SczdsSmZMTTdKc2I0MzcwQ1h0cFZvRmJSYlB6M000U2NCeEJJTTY2N05BQm93ODlHRl9NVkQwMWxCWHpoT0dNWFIwTDBib0Y4Z1UzMjl3X3fSAfoBQVVfeXFMTUJnd3RoTThtT01aRGxpWkNEQ0tGU2xKNzFDVzhQTVdvdEpSenF5M1Z5ZjZxZE8zUDdBMFBQU2xseXQzUVZHYlhLbi0zN3lfOG91djhyQWtmUVh2cTRqTDc3NW82X2NPRVFPakl2cVlETUUzRUV1MjJVWlBselZtZmtTUEJmdzJhQy1hdWthRHNSajB2ZFNvM2ZqaG5CVFZySE5yMUtkWEtlZUxXenlFNVZiVEhaMVMwVHFobEtXZ1VabnRmbUVGX3JIY1FsSWR3X0FQS1dsaU9HQW5hQWdlVDJ1MDFUNHFTSkRuaVJzT2g4ck5qdlREX2xUZw?oc=5",
+   "publishedAt": "2026-12-10T22:07:39.000Z"
+  },
+  {
    "id": "d5f340bee8",
    "paper": "deccan-herald",
    "section": "nation",
@@ -16246,6 +16460,17 @@
    "publishedAt": "2026-12-10T21:33:00.000Z"
   },
   {
+   "id": "abed165a7a",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "Netanyahu out, ex-Army chief Gadi Eisenkot is Israel's new PM",
+   "summary": "Israel’s Knesset voted to approve a new coalition government led by former military chief Gadi Eisenkot, who vowed to start a new chapter of “repair and healing”, ousting veteran Benjamin Netanyahu, ...",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/world/netanyahu-out-ex-army-chief-gadi-eisenkot-is-israels-new-pm",
+   "publishedAt": "2026-12-10T21:32:00.000Z"
+  },
+  {
    "id": "9b71670033",
    "paper": "mint",
    "section": "world",
@@ -16266,6 +16491,17 @@
    "author": "",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZmdoSzdzQ3ZtRkRXNGtxaXotOTNXbXduQVBPVXFrek5aeUFIeUpmVkxqWk9NdlhpUDVPcm83VllVX1dRd0diUExEX3Z0QjdVb0NieHg3eExLNy0ydE9OaEhDTi02X3I5OF81d0NMbDBWV3paUG80QXhqZEQxUUJKZEN4RmYzT19ES0NuUFNQX3lwMy1vaVBCR0RRajB3QVhzX0dJSE8yd3NEellvOXdGdDlqRmtjZEtqcHR6dFpkOFQ3bmk1a2UyMy0wbzc2amI5OEJ6MnR5MHpSZ290Q3hUSzdR?oc=5",
    "publishedAt": "2026-12-10T21:18:45.000Z"
+  },
+  {
+   "id": "614000a071",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "Severe Cyclonic Storm Kaani to cross Maldives by forenoon: IMD",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVmI5RnlOTzBmdG5LMEd4NUhhRmpmemFyV1NxLUgtdFhmYVl6SGF6d2gtZWlIRENjZndtYkxieWdabXFXMEZRRXE1dzYwanluVmtoUmhKRWtZYnUzaURhNFpuQTEydnFaYXo0OWxwSmhIZ2VxOGp1bHpBNXdrcFJQZjhpRGZEeUEyRHpUTDhOZ1doZTB6cExnODFGQURiMFFmWkF3OdIBqAFBVV95cUxPeTkzZ3J1R0dkNW9uckZEVm1ZU0FENFhhbVh6R3lld3hrZm1lQzRKdS1mSmZHcUJoWF93ZVN0Z2hpQllkTmJ3eTBaMmoxSVl0OTlvd29HLXJMV016NkpYRDhNV1JUX2p1NGxDUlE1UHYzWjFrck9hSmxGWDNEanJRNGFiYnlyS1ZJa1l4UHV1QUVMMkFibUNYZzltanF3VENzTTVoREJvVWE?oc=5",
+   "publishedAt": "2026-12-10T21:12:23.000Z"
   },
   {
    "id": "c495f60782",
@@ -16301,17 +16537,6 @@
    "publishedAt": "2026-12-10T21:03:01.000Z"
   },
   {
-   "id": "b4db73ec4f",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "India will support every meaningful effort for peace: PM Modi on Ukraine, West Asia conflicts",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRUU5eVVzTlhuVmpjMzRBYS1yeE1MNVVFS2txRXk4dnJYTEh5SGgtWlBQZEZ4WWltRkdSU0lKMUNZREljUElia0lXblR5cjJCTUNYdVR3Yi1reHI2bUEzLTVWRmVFN01aV2VjZjRGWTNmMUNCb1NIR2xPaVpTcWh4QW5oblZ5dnByQ0FUN0s4eVVBSjhyZDZfMk5kYlhZOFY4RF9Vc0lfaXc3TWEtWnJ0MmpGSGl6MnBhZmw5QURhaGtra0FLbkJTbWlIYWLSAdABQVVfeXFMT0tSaUt0RVJkTkJEWG9rT1NXbXZ3VjhPSFRHdXIwOFM1TktnVzVPbE5iVjhyWnBkSHpyOGpjdGwzaTlGTTlwWDg2MndLbk5iTUE1bk1VMGRmWDBFRXBTbjRMd08wY2phNlRraEQwUnhpNlJiNnBUTDk4QVJ4YzdiRjFzZjVmV0Fxeko2ZldXSkhWQnV0T1ZDOXNpYUNPT05SM2lfSl9SQjRwOTRMUWpRQVM5d1NvQmxSZGEyNkJIQ242R0lKZ3hFRXotaWhIUkpvSA?oc=5",
-   "publishedAt": "2026-12-10T21:02:14.000Z"
-  },
-  {
    "id": "df5872afbf",
    "paper": "mint",
    "section": "nation",
@@ -16323,26 +16548,26 @@
    "publishedAt": "2026-12-10T20:56:33.000Z"
   },
   {
+   "id": "34a9110a64",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "175 years of Sanskrit study at Charles University: PM Modi hails Indology legacy in Prague, announces Joint Declaration on Talent Mobility",
+   "summary": "Prime Minister Narendra Modi highlighted the 175-year tradition of Sanskrit studies at Pragues Charles University and announced steps to strengthen university exchanges and facilitate talent mobility ...",
+   "author": "",
+   "url": "https://www.tribuneindia.com/news/world/175-years-of-sanskrit-study-at-charles-university-pm-modi-hails-indology-legacy-in-prague-announces-joint-declaration-on-talent-mobility/",
+   "publishedAt": "2026-12-10T20:52:55.000Z"
+  },
+  {
    "id": "2ea51eff37",
    "paper": "deccan-herald",
    "section": "world",
    "desk": "World",
    "title": "EU to sanction three Iranians, entity over French supermarket cyber attack",
-   "summary": "EU states agree to penalise three Iranians linked to the Islamic Revolutionary Guards Corps and one entity following refrigeration system disruptions that ruined food.",
-   "author": "",
-   "url": "https://www.deccanherald.com/world/europe/eu-to-sanction-three-iranians-entity-over-french-supermarket-cyber-attack-diplomats-say-4250059",
-   "publishedAt": "2026-12-10T20:42:25.000Z"
-  },
-  {
-   "id": "c7e9f34a79",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "Reliable, long-term defence partner: PM Modi offers Indias co-development, co-production push to Czech Republic",
    "summary": "",
    "author": "",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOXVfS2QtS21Cb081a0djWTUtb19oYUp0U09EVjB5bUtjUkhvRHQzSmVZMklRenBCQjZfRUNpeGh0TkxxaHl1LWFsTFB0eURFOWVXV1I2QmxOQkhPMlpxdF9MSlVyVThiTlNjb3VSWUV5MmYzclRUMW9xcG5GWEVDMDNJcHBoTkpsRk5uV2QzZUF1eWVSSTlRbktaY0tPYlhvck9jUjN6b1VFVnpnNFNtMWtBdWxvUVl5b1JNZFpQaTZmdHZtR2hPeHRBMlJmY1dWTmh5MVVjWDY5ZkdXU2tQQ0hGY9IB5wFBVV95cUxOM2l4bjhXYVl3U1dVOVpOb1dRNENZUHE1NHJxdURVMTZ1VkpxRnhQd1I3QnhGRURWaWp0UzZodzVVSDBtcGNYUWRUUUkyQlRlaVNhZ05lVHJIdXEzZTBNMXRUUEpMdWRkdjhyUFBQNnR0YkV6Z0tEVkxnWEhlaUNCZWNNenlUdWtONnZJZFhzZWR6YlRnMDBnY3d5a2cxMk0wYTUwVmNtTzVjb3ZZWm1ZenprWVVhclFmUElxZ2ZWbzB6Nm9tU3BZVWp3dWNtc2ZLbEgwVlkxQWt2Q0JmZWhmZGIxYnBTbHM?oc=5",
-   "publishedAt": "2026-12-10T20:37:36.000Z"
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb2dYUUxMXzg0UnRZSnpuYU9fOTBtRlg0SmZrTFFqeHBGQlNuT0FYUzRiaWVDU21qQnNjZmhST0ttR1pWTUlNYXBLeG81T2N1VHBWakVISlh5Zk9rMnNyZ3RHU3Juck8wMnU0WlM0MWxVeWYwX1NxdEY1UXYwVlpFRzJZQ09oTGdCYnRLdWpRc2c5bmprWUNUVVdPdk1tUUlrOGtPLUpndDRaR0libE0zblN5OTluSE5GcmVPRV9sME1mMVNuRk9MYlRuM1pkVWt3MzE4?oc=5",
+   "publishedAt": "2026-12-10T20:42:25.000Z"
   },
   {
    "id": "079cb39a12",
@@ -16398,17 +16623,6 @@
    "author": "",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHZxVUdYQ0c2NGlNTnZ5S1BwTTFMLUk3Umhycm12ZlpFaWdnRXRHSzl5SVdNeWp1RlRnMUJNOE9kRURoRDBlaUo1NElUaG5OVTBXcHhCX3JJcXdJSUVTUE5xRWNZc2l6SDhHQmdZT2xGNU8wNk5SRHJKcFh3OVhzdl9iTFBnX2ZxNDdwaUZVSGc2NzNiQUJHMUxCVGxuanM1cWNyanZOV2c5U00wTl9LYVNOdmY4YVJXd0dRbDhSTQ?oc=5",
    "publishedAt": "2026-12-10T20:26:36.000Z"
-  },
-  {
-   "id": "297b253dfc",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "Strategic Partnership: India, Czech Republic decides to elevate bilateral ties",
-   "summary": "",
-   "author": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVGFHeVdNM2J0MHBQeHNZd1U4TUttcFBPakpyV2NBbnVCZG1QMzdsVnE3Z01hdWFFRnJFcldVMllvakk0R1BuMjE4RkU1amx6MFNJbmFkMzdMZTlwd05GMjJOTzcwYWhTT1VURkxCdEEzOVRUMnFvazl1TVZjdkM2Z0xfVTVyVGtmalFVQW45QXhpQUt3WlVralBfbnpKaGlONkZMQmYxX241dWdiRE5ia2NERGxyaXhZ0gG8AUFVX3lxTE9wanJMZ096VXo0cDFZWVRyZmRoZDZlOHBheUJYSzh4eE1mUmI2MGN4aVFWdW5WWHVjMG9HSTJzaE9NblJDQ3J4dk41THVudTViYWF2ZWdPSjVqay1oQnZVLUdGVGM2RG5uWVlQejlQREVPR2FKLXdIaGdrbUVMX0dmTWNlRTk2MXVjeS1TNEk4LWtGU1g5djZWakprVFNfT2VaSEwwV1FlSnVYZGVROVoybEpLckM2QlJtMnZx?oc=5",
-   "publishedAt": "2026-12-10T20:13:10.000Z"
   },
   {
    "id": "5fa901beab",
@@ -16640,6 +16854,17 @@
    "author": "",
    "url": "https://economictimes.indiatimes.com/news/international/world-news/they-were-here-illegally-rubios-blunt-response-over-illegal-aliens-third-country-deportations/videoshow/136635663.cms",
    "publishedAt": "2026-12-10T19:43:01.000Z"
+  },
+  {
+   "id": "4bc4344a83",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "Trade will go up: Czech PM Babiš hails India-EU FTA, says bilateral trade has doubled to $4 billion in 5 years",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLTFsQ0hxVkhwUWs0Y0d1T08zdkxwYnNCUG4tcU92WGc1RE11U0xEc1Z1ZFRpVzFxR3lNTW5ZTjJFWk5ZYWlSbmt6cnJVTUpOazNSYUw5SWZyN1Y4VzE2NXFZdUItd0NwZkd5ckhsWGVPNmZ0dkZqdnhpMkxOc19Yb0VYemd2eEZzeC1QTjVoZjhXSzFPbFFMeTVDcnY4S3dramN6VHYtV3VDRExRWEZXMHh1ek9qUGNaUHdmTDFIQ2RoTF91MnpfZDBqQm90SXplWlRUcmFKY01qNE1hZlEzOTF30gHmAUFVX3lxTE1iVngwQThTQzNqTEVBNlFiWEdYaVZBNzhhblM3YldveXNuQl80NUFXUU95anAtZjJZbnRHNFFmWU9scXhaZ2owZV9BZnR3QVNVdkpWLXlVV2RDYUJoNG1kM3dfTmN0bkdad0RoeHhaWnZpNkZYRE9BY202bTRua2dzUDY5YjFCSXgteTJJZWV1UWtDUkxKZlN3cFFWSXdoVlJsQ21jdUNoMkZnWE5HZDBObFM5cFpKVVgyWS1hOVNBN0NZSjVTV2xXaDVPMURuelQwWFF6TTI5VFp6U3pRYTF6OUJ3TVdB?oc=5",
+   "publishedAt": "2026-12-10T19:42:50.000Z"
   },
   {
    "id": "37f146cae4",
@@ -16917,6 +17142,17 @@
    "publishedAt": "2026-12-10T19:20:28.000Z"
   },
   {
+   "id": "869238dbf0",
+   "paper": "tribune",
+   "section": "world",
+   "desk": "World",
+   "title": "Indian diaspora gives PM Modi rousing welcome on historic Czech visit",
+   "summary": "",
+   "author": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd2ZOUXVobDFCcGhOMFoyRkMxczlTVDN5NU5nUzVFcTdlU2wtcFd5SExnVXhHdkpoeVl1ZnJzbjBDci1kdTlEWWVRT1FPNExqZ203aURkano1YlNHa0ExdkxzVGVLOHhOclluT3VLSHQ2YkZXbXI1R3d4RUhOTlRuYWFyS0czRnBaUXlNVDJjbEI1Y0d6QnlmYWIwMmdtN00wVFpCRmo1bTRMdzB0NURB0gGzAUFVX3lxTE1pY01yb1Exc3FrX0tOclI2MjUwUVpPN2tXM0x0WEFsOXU4ZkhEREFScWZWVTRFd3NnVzN4dFpDZ3M4N0J2cFczelJ5ODNqc21vTUlkUGluSXloYWpUNVluZnptOU5ib3Flc3ZkY0drckI1d29FZE1YTk4xdTJLVExOUWtydTBDSzktaE90Z1RZU1BweGpzbXFkTGVEUGtLVlM5RzN4cmVXWXZJU2xrUV90RUdz?oc=5",
+   "publishedAt": "2026-12-10T19:17:14.000Z"
+  },
+  {
    "id": "a585c46fa7",
    "paper": "the-hindu",
    "section": "world",
@@ -17076,9 +17312,9 @@
    "section": "opinion",
    "desk": "Opinion",
    "title": "RBI mandates board oversight of banks’ AI adoption",
-   "summary": "RBI directs bank boards to approve AI strategies, manage risks, train staff and ensure human oversight—read what the new framework requires.",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/opinion/rbi-mandates-board-oversight-of-banks-ai-adoption/4406929/",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzgtQnVXd3N1TXNlZGU2bkNMNWJNd1JJYksxRjJkZVllb0xnN2IwZkR1aGl1eWdISGhFcUF2VW1sblJId3NYMlZwUi04ZENmcnNzcGRSQ1FSaDd0dmlKeFdPSEZSbTlIcTMwY1V0UnVNMVVhakhOOGNVMlZLZE1wd2duLTh6WVZMRjJsQVlmSEJ3czR1X3ZMM2VlT0o4MlFJ0gGnAUFVX3lxTE9xZ0ZpZVFNZnlzMjhNUUVhdkdGeEJWb3VEZnhJQU15aWtHODRfYWJXR3dodExPbnBxZ2MyVW1PYUR2clhySkZvV1hqaFNLOXg2OWsyTjR4aF9jX29jZzZIYTY3WjNEMW96TjlqSm9UdDNXbnE3VnhvMTFwT2pCb3BzS3lBckZrdXllYlNFMHlIQVNSRVdoZVlYdl9jdzZsYjlUem5Sa1E4?oc=5",
    "publishedAt": "2026-12-10T18:52:02.000Z"
   },
   {
@@ -17109,9 +17345,9 @@
    "section": "opinion",
    "desk": "Opinion",
    "title": "The rising irrelevance of the poor",
-   "summary": "Citing Yuval Noah Harari, wealth gaps, press and rule-of-law indices, and job pressures, this op-ed argues for institutional, tax, and public-service reforms.",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/opinion/the-rising-irrelevance-of-the-poor/4406926/",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLUVrdml6N3VaTTU2eWZXRERYcm9sQkp2ZFRBMWNIemotODZieERpUzc1Sjk1N1ZVSXd0RnIzWFRYSEpQX1lmN01nMks3N3hfcUh6TElQNS1IdXY4M2xLa0Ywak9pd09lNEFROWdUS0NZTmlGRkFkMDFDR05zT0hOdlR5Y0cyUDBlWGU3c9IBkwFBVV95cUxOUjBGS0V5RVRkV0xyRy1DUHE5N05EY2s1SFY1cENtS1pPd3NuU1VUMVpQSnNBNF9Ja2FWME5nUGJ1WnF0WTdFQzZObDVzX1dNem45T255UkJHSGFoZUdNazc0ZW9zc215QXlYYXNPdi1JdGFyQUtfcnB1ZUFkTjI5cGE5cG1WRTllNTFZY1dzM3EzYWc?oc=5",
    "publishedAt": "2026-12-10T18:46:35.000Z"
   },
   {
@@ -17208,9 +17444,9 @@
    "section": "opinion",
    "desk": "Opinion",
    "title": "Rupture to reset",
-   "summary": "Prime Minister Narendra Modi’s two-day trip to Canada—the first bilateral visit by an Indian premier since 2015—reflects the significant improvement in Indo-Canadian relations from a rupture three ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/opinion/rupture-to-reset/4406921/",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sbGhFYkNOd2p6NFdtdnF1MFMyWEl6MzM0MzdOMDU1azZaR2tVZGQyQTBZejdlRjc5cEJkZXBaU0RpWnRXdFZqM0VFc0JfbWoweUNudFppZmxReVM5SmQ1Y09sbWxJX20xUGFvWWVVSXUzR0xT0gF7QVVfeXFMT1h6N043S3gzVkxPOUNWX3UwY1BkVFNQMmF3QlJwc3pvRVNsaGdmMF84Z19aZkczbFl3bV9uUnFJbzl6TGJ0NE9pelpLQnY4X2dMcFVoaml6UUJGTk5SVEd2VG9JbjdDU1Y5ZW94a28yZ1dPMWZFMHFDVWFz?oc=5",
    "publishedAt": "2026-12-10T18:29:02.000Z"
   },
   {
@@ -17230,9 +17466,9 @@
    "section": "opinion",
    "desk": "Opinion",
    "title": "India’s thorium choices",
-   "summary": "Its strategic promise will become credible when India can specify what each successive investment makes possible, and what remains to be proved ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/opinion/indias-thorium-choices/4406918/",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13TXJfd01TVUh2ckhmNWpKUU0wdUo2Q1BLbjg4SVdMTWdVN09ZbzU1UUdWQ2trbFdtZ3ZLOW1qYWRjWll6ZVRxYXBwT2Q3VmlnalNBVnJ0NWttZjh5ajNMeVdCS282WjV1X2xadXVQWDU1X3NOQ2E2cUVBYjjSAYMBQVVfeXFMTWF1eFU0N0VDclJXd0htUzg0V0wzdjdscC1FT3hHWnp5Rlp4dDk0WHVobWdLSTBNVnRfYkh2ZHBGbVFHVzBqbmFLc1FIdjV6dWFCaHFRUXk4ZWxxbDBlME9PWjkwc25NSXh2UTRwc3RkWXRUWVlSWEVkVFlRa0pBN0NpOWM?oc=5",
    "publishedAt": "2026-12-10T18:21:39.000Z"
   },
   {
@@ -17263,9 +17499,9 @@
    "section": "opinion",
    "desk": "Opinion",
    "title": "The great crypto heist of 2026",
-   "summary": "More interestingly, despite their main platform being banned in the USA last year, Binance forged a business relationship with the Trump family’s crypto firm, World Liberty Financial—and Zhao got a ...",
+   "summary": "",
    "author": "",
-   "url": "https://www.financialexpress.com/opinion/the-great-crypto-heist-of-2026/4406915/",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV05PcjJCZ0J0eHdGQWRSNDNkLVNNQ243VWdaOTZtcUR5N1JNdHRRTGl3cXd6UGM5QmFDXzBWRjJ1UVgxTmlLNFRCcEotclRWMXBLQmJTMmxTMTVMMkxpYkhnUzl4LUpPa0lGU1IwNUdqcDN2NnltdHRfazFkdHFQbmpnTmYxS1nSAY4BQVVfeXFMTWhKdGpSYUVteHJ6bG5VUXJEZFlWNXNnZDctRzg5THYtMHBldkRNZXhjNm5qd2trbS1sdzktT1NBTS0wd0RMc0dCY21ka01OUDZrUXMwMWtZV3RrUHdIMGtfRW9BNzBYdDkzeHh0b2M2ZzdzMEdrbmU5akV5aU5pSlRZSXVqSm5JSFV2WXFzdw?oc=5",
    "publishedAt": "2026-12-10T18:12:49.000Z"
   },
   {
@@ -17421,17 +17657,6 @@
    "author": "",
    "url": "https://www.thehindu.com/sport/gukesh-and-sindarov-the-cynosure-of-the-chess-world/article71801186.ece",
    "publishedAt": "2026-12-10T17:54:39.000Z"
-  },
-  {
-   "id": "cf320ddf7d",
-   "paper": "new-indian-express",
-   "section": "nation",
-   "desk": "India",
-   "title": "Phased rollout of SIM binding for messaging apps from January 1",
-   "summary": "The government has decided to allow a phased implementation of mandatory SIM binding for messaging apps from January 1, 2027, giving users time to co ...",
-   "author": "",
-   "url": "https://www.newindianexpress.com/india/2026/Dec/11/phased-rollout-of-sim-binding-for-messaging-apps-from-january-1",
-   "publishedAt": "2026-12-10T17:53:00.000Z"
   },
   {
    "id": "0d5a81e9d1",
@@ -17632,17 +17857,6 @@
    "publishedAt": "2026-12-10T16:58:40.000Z"
   },
   {
-   "id": "719da00af4",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "Canada PM Mark Carney launches first Intelligence Strategy, seeks to strengthen strategic autonomy, expand CSIS mandate",
-   "summary": "Canadian Prime Minister Mark Carney launched the country’s first Intelligence Strategy, aimed at modernising intelligence capabilities, broadening the mandate of the Canadian Security Intelligence ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/world/canada-pm-mark-carney-launches-first-intelligence-strategy-seeks-to-strengthen-strategic-autonomy-expand-csis-mandate/",
-   "publishedAt": "2026-12-10T16:58:00.000Z"
-  },
-  {
    "id": "e96b085a13",
    "paper": "mint",
    "section": "sport",
@@ -17819,17 +18033,6 @@
    "publishedAt": "2026-12-10T16:13:49.000Z"
   },
   {
-   "id": "dfce7bbb63",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "Eisenkot speaks with Trump after taking office; both stress \"deep friendship,\" agree to \"maintain close contact\"",
-   "summary": "Israeli Prime Minister Gadi Eisenkot spoke with US President Donald Trump shortly after taking office, reaffirming the strategic alliance and commitment to strengthening cooperation between the two ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/world/eisenkot-speaks-with-trump-after-taking-office-both-stress-deep-friendship-agree-to-maintain-close-contact/",
-   "publishedAt": "2026-12-10T16:12:00.000Z"
-  },
-  {
    "id": "8a9d241749",
    "paper": "the-hindu",
    "section": "sport",
@@ -17893,17 +18096,6 @@
    "summary": "Get the latest announcements and notices about Encube Ethicals Ltd Stock Split, Bonuses, Rights, Re-Structuring, Dividends, Board Meetings, Quarterly Results, and much more on Business Standard.",
    "author": "",
    "url": "https://www.business-standard.com/markets/encube-ethicals-ltd-share-price-81443/announcements",
-   "publishedAt": "2026-12-10T16:00:00.000Z"
-  },
-  {
-   "id": "b150820fc4",
-   "paper": "tribune",
-   "section": "nation",
-   "desk": "India",
-   "title": "ED arrests Nirmal Bhangoo's daughter Barinder Kaur in PACL case",
-   "summary": "The Directorate of Enforcement (ED) has arrested Barinder Kaur, daughter of late Nirmal Singh Bhangoo, under the provisions of the Prevention of Money Laundering Act (PMLA), 2002, in connection with ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/india/ed-arrests-nirmal-bhangoos-daughter-barinder-kaur-in-pacl-case/",
    "publishedAt": "2026-12-10T16:00:00.000Z"
   },
   {
@@ -18501,6 +18693,17 @@
    "publishedAt": "2026-12-10T13:25:09.000Z"
   },
   {
+   "id": "3586f0eeed",
+   "paper": "deccan-herald",
+   "section": "nation",
+   "desk": "India",
+   "title": "Homestays for women, by women: How SingleSisterz connects hosts and travellers across 25 Indian cities",
+   "summary": "Vandana Suri's platform connects women travellers with single hosts across twenty-five locations in India, offering secure lodging from Rs 2,000.",
+   "author": "",
+   "url": "https://www.deccanherald.com/india/karnataka/bengaluru/homestays-for-women-by-women-how-singlesisterz-connects-hosts-and-travellers-across-25-indian-spots-4249738",
+   "publishedAt": "2026-12-10T13:24:00.000Z"
+  },
+  {
    "id": "d6b50bd2fe",
    "paper": "economic-times",
    "section": "markets",
@@ -18620,17 +18823,6 @@
    "author": "",
    "url": "https://www.thehindu.com/business/markets/gold-and-silver-etfs-outshine-equity-funds-as-mutual-fund-inflows-slump-amfi-data-shows/article71799593.ece",
    "publishedAt": "2026-12-10T12:52:37.000Z"
-  },
-  {
-   "id": "ef60df6a65",
-   "paper": "tribune",
-   "section": "world",
-   "desk": "World",
-   "title": "\"175 years of Sanskrit study at Charles University\": PM Modi hails Indology legacy in Prague, announces Joint Declaration on Talent Mobility",
-   "summary": "Prime Minister Narendra Modi highlighted the 175-year tradition of Sanskrit studies at Pragues Charles University and announced steps to strengthen university exchanges and facilitate talent mobility ...",
-   "author": "",
-   "url": "https://www.tribuneindia.com/news/world/175-years-of-sanskrit-study-at-charles-university-pm-modi-hails-indology-legacy-in-prague-announces-joint-declaration-on-talent-mobility/",
-   "publishedAt": "2026-12-10T12:52:00.000Z"
   },
   {
    "id": "a2729e1b0e",
@@ -19566,17 +19758,6 @@
    "author": "",
    "url": "https://www.deccanherald.com/opinion/the-firewall-is-cracking-4248507",
    "publishedAt": "2026-12-09T10:29:00.000Z"
-  },
-  {
-   "id": "f7123bfbf1",
-   "paper": "financial-express",
-   "section": "opinion",
-   "desk": "Opinion",
-   "title": "How an intelligent grid can power a $10-trn economy",
-   "summary": "India's $10-trillion economy will need an intelligent electricity grid to support data centres, EVs and renewable energy. Smart metering can transform power distribution, improve efficiency and enable ...",
-   "author": "",
-   "url": "https://www.financialexpress.com/opinion/how-an-intelligent-grid-can-power-a-10-trn-economy/4405881/",
-   "publishedAt": "2026-12-09T10:28:00.000Z"
   },
   {
    "id": "6767099384",
